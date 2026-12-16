@@ -1,0 +1,23 @@
+{
+  "name": "axmedova-otorinolaringologiya",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Otorinolaringologiya (50910302 Hamshiralik ishi) — Apple iOS 26 Liquid Glass uslubidagi Next.js RTR platformasi. Muallif: Axmedova Roxila.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "npx serve out",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2"
+  }
+}

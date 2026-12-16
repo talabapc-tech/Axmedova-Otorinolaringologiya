@@ -1,0 +1,136 @@
+"use client";
+
+import React, { useState } from "react";
+import Link from "next/link";
+import { TOPICS } from "@/lib/data";
+import { useApp } from "@/components/AppContext";
+import { VideoCard } from "@/components/VideoCard";
+import { QuizWidget } from "@/components/QuizWidget";
+
+export function TopicClient({ slug }: { slug: string }) {
+  const { t, done, toggleDone } = useApp();
+  const idx = TOPICS.findIndex((x) => x.slug === slug);
+  const topic = TOPICS[idx] || TOPICS[0];
+  const prev = idx > 0 ? TOPICS[idx - 1] : null;
+  const next = idx < TOPICS.length - 1 ? TOPICS[idx + 1] : null;
+  const isDone = done.includes(topic.slug);
+
+  const [tab, setTab] = useState<"video" | "lecture" | "practice" | "quiz">(
+    topic.hasVideo ? "video" : "lecture"
+  );
+
+  return (
+    <>
+      <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10, flexWrap: "wrap" }}>
+        <Link href="/mavzular/" className="pill-btn">
+          ← {t("Mavzular")}
+        </Link>
+        <button
+          type="button"
+          className={`pill-btn ${isDone ? "primary" : ""}`}
+          onClick={() => toggleDone(topic.slug)}
+        >
+          {isDone ? `✓ ${t("O‘zlashtirildi")}` : t("O‘zlashtirildi deb belgilash")}
+        </button>
+      </div>
+
+      <section className="lg-card" style={{ padding: 26, display: "flex", flexDirection: "column", gap: 12 }}>
+        <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
+          <span className={`badge ${topic.kind === "Amaliy" ? "amber" : ""}`}>
+            {topic.code} • {t(topic.kind.toUpperCase())} • {topic.hours} {t("SOAT")}
+          </span>
+          {topic.hasVideo && <span className="badge ok">🎬 1080p VIDEO MAVJUD</span>}
+        </div>
+        <h1 className="page-title" style={{ fontSize: "clamp(24px, 3.2vw, 34px)" }}>{t(topic.title)}</h1>
+      </section>
+
+      <div className="segmented">
+        <button type="button" className={`seg-btn ${tab === "video" ? "active" : ""}`} onClick={() => setTab("video")}>
+          🎬 {t("Video & Audio")}
+        </button>
+        <button type="button" className={`seg-btn ${tab === "lecture" ? "active" : ""}`} onClick={() => setTab("lecture")}>
+          📖 {t("Ma’ruza")}
+        </button>
+        <button type="button" className={`seg-btn ${tab === "practice" ? "active" : ""}`} onClick={() => setTab("practice")}>
+          🩺 {t("Klinika & Mustaqil ish")}
+        </button>
+        <button type="button" className={`seg-btn ${tab === "quiz" ? "active" : ""}`} onClick={() => setTab("quiz")}>
+          ✅ {t("Test")} ({topic.quiz.length})
+        </button>
+      </div>
+
+      {tab === "video" && <VideoCard topic={topic} />}
+
+      {tab === "lecture" && (
+        <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
+          <div className="lg-soft" style={{ padding: 22 }}>
+            <h3 style={{ fontSize: 18, marginBottom: 10 }}>{t("O‘qitish maqsadlari")}</h3>
+            <ul style={{ margin: 0, paddingLeft: 20, display: "flex", flexDirection: "column", gap: 6, color: "var(--ink-soft)" }}>
+              {topic.objectives.map((o, i) => <li key={i}>{t(o)}</li>)}
+            </ul>
+          </div>
+
+          <div className="lg-soft" style={{ padding: 22 }}>
+            <h3 style={{ fontSize: 18, marginBottom: 10 }}>{t("Mavzu rejasi")}</h3>
+            <ol style={{ margin: 0, paddingLeft: 20, display: "flex", flexDirection: "column", gap: 6, color: "var(--ink-soft)" }}>
+              {topic.plan.map((p, i) => <li key={i}>{t(p)}</li>)}
+            </ol>
+          </div>
+
+          {topic.sections.map((sec, i) => (
+            <article key={i} className="lg-card" style={{ padding: 24, display: "flex", flexDirection: "column", gap: 12 }}>
+              <h2 style={{ fontSize: 21 }}>{t(sec.heading)}</h2>
+              {sec.paragraphs.map((p, j) => (
+                <p key={j} style={{ color: "var(--ink-soft)", fontSize: 16 }}>{t(p)}</p>
+              ))}
+              {sec.bullets && (
+                <ul style={{ margin: "4px 0 0", paddingLeft: 20, display: "flex", flexDirection: "column", gap: 6, color: "var(--ink)" }}>
+                  {sec.bullets.map((b, k) => <li key={k}>{t(b)}</li>)}
+                </ul>
+              )}
+            </article>
+          ))}
+        </div>
+      )}
+
+      {tab === "practice" && (
+        <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
+          <div className="pearl-grid">
+            {topic.nursingPearls.map((p, i) => (
+              <div key={i} className={`pearl-card ${p.tone}`}>
+                <span className={`badge ${p.tone === "amber" ? "amber" : p.tone === "rose" ? "rose" : ""}`}>{t(p.tag)}</span>
+                <h3 style={{ fontSize: 18 }}>{t(p.title)}</h3>
+                <p style={{ fontSize: 15, color: "var(--ink-soft)" }}>{t(p.text)}</p>
+              </div>
+            ))}
+          </div>
+
+          <div className="lg-card" style={{ padding: 24, display: "flex", flexDirection: "column", gap: 10 }}>
+            <span className="badge amber" style={{ alignSelf: "flex-start" }}>
+              {t(`MUSTAQIL TA’LIM TOPSHIRIG‘I • ${topic.independentHours} SOAT`)}
+            </span>
+            <h3 style={{ fontSize: 20 }}>{t(topic.independentTask)}</h3>
+            <p style={{ color: "var(--ink-muted)", fontSize: 15 }}>
+              <strong>{t("Baholash shakli:")}</strong> {t(topic.assessment)}
+            </p>
+          </div>
+        </div>
+      )}
+
+      {tab === "quiz" && <QuizWidget items={topic.quiz} title={`${topic.code} • NAZORAT TESTI`} />}
+
+      <div style={{ display: "flex", justifyContent: "space-between", gap: 12, flexWrap: "wrap", paddingTop: 6 }}>
+        {prev ? (
+          <Link href={`/mavzu/${prev.slug}/`} className="pill-btn">
+            ← {prev.code}: {t(prev.shortTitle)}
+          </Link>
+        ) : <span />}
+        {next && (
+          <Link href={`/mavzu/${next.slug}/`} className="pill-btn primary">
+            {next.code}: {t(next.shortTitle)} →
+          </Link>
+        )}
+      </div>
+    </>
+  );
+}

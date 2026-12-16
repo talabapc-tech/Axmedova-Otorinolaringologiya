@@ -1,0 +1,1485 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<title>Otorinolaringologiya — Apple iOS 26 Liquid Glass Motion Engine</title>
+<style>
+  :root {
+    --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
+    --font-text: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+    --glass-bg: rgba(255, 255, 255, 0.085);
+    --glass-bg-strong: rgba(255, 255, 255, 0.125);
+    --glass-border: rgba(255, 255, 255, 0.22);
+    --glass-highlight: rgba(255, 255, 255, 0.42);
+    --ink: #f8fbff;
+    --ink-soft: rgba(235, 244, 255, 0.78);
+    --ink-muted: rgba(210, 226, 245, 0.56);
+    --cyan: #38d9f5;
+    --teal: #2dd4bf;
+    --blue: #4f9cff;
+    --indigo: #818cf8;
+    --amber: #fbbf24;
+    --rose: #fb7185;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 1920px;
+    height: 1080px;
+    overflow: hidden;
+    background: #060d1a;
+    color: var(--ink);
+    font-family: var(--font-text);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: geometricPrecision;
+  }
+
+  #stage {
+    position: relative;
+    width: 1920px;
+    height: 1080px;
+    overflow: hidden;
+    background: radial-gradient(120% 100% at 15% 10%, #0d213d 0%, #071224 48%, #040914 100%);
+  }
+
+  /* Ambient Liquid Mesh Orbs (smooth multi-stop radial gradients — zero CPU blur cost, ultra silky) */
+  .orb {
+    position: absolute;
+    border-radius: 50%;
+    opacity: 0.72;
+    pointer-events: none;
+    will-change: transform;
+  }
+  #orb1 { width: 1050px; height: 1050px; background: radial-gradient(circle, rgba(34,211,238,0.38) 0%, rgba(14,165,233,0.18) 34%, rgba(14,116,144,0.05) 60%, rgba(14,116,144,0) 76%); }
+  #orb2 { width: 1120px; height: 1120px; background: radial-gradient(circle, rgba(59,130,246,0.34) 0%, rgba(37,99,235,0.16) 36%, rgba(30,64,175,0.04) 62%, rgba(30,64,175,0) 78%); }
+  #orb3 { width: 960px; height: 960px; background: radial-gradient(circle, rgba(129,140,248,0.28) 0%, rgba(99,102,241,0.12) 38%, rgba(67,56,202,0) 76%); }
+  #orb4 { width: 880px; height: 880px; background: radial-gradient(circle, rgba(45,212,191,0.24) 0%, rgba(20,184,166,0.10) 38%, rgba(15,118,110,0) 76%); }
+
+  /* Subtle spatial grid */
+  .grid-bg {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+    background-size: 64px 64px;
+    mask-image: radial-gradient(ellipse 85% 75% at 50% 48%, rgba(0,0,0,0.85), transparent 100%);
+    pointer-events: none;
+  }
+
+  /* Authentic Apple iOS 26 Liquid Glass Surface */
+  .glass {
+    background: linear-gradient(155deg, rgba(255,255,255,0.14) 0%, rgba(255,255,255,0.055) 55%, rgba(255,255,255,0.095) 100%);
+    backdrop-filter: blur(18px) saturate(170%);
+    -webkit-backdrop-filter: blur(18px) saturate(170%);
+    border: 1px solid rgba(255,255,255,0.24);
+    box-shadow:
+      0 24px 60px rgba(0, 6, 20, 0.45),
+      inset 0 1px 0 rgba(255, 255, 255, 0.40),
+      inset 0 -1px 0 rgba(255, 255, 255, 0.08);
+    border-radius: 30px;
+  }
+
+  .glass-soft {
+    background: linear-gradient(155deg, rgba(255,255,255,0.105) 0%, rgba(255,255,255,0.042) 100%);
+    backdrop-filter: blur(14px) saturate(155%);
+    -webkit-backdrop-filter: blur(14px) saturate(155%);
+    border: 1px solid rgba(255,255,255,0.17);
+    box-shadow:
+      0 14px 36px rgba(0, 6, 20, 0.34),
+      inset 0 1px 0 rgba(255, 255, 255, 0.30);
+    border-radius: 24px;
+  }
+
+  /* Top Chrome Bar (iOS 26 + Dynamic Island) */
+  #topbar {
+    position: absolute;
+    top: 30px;
+    left: 56px;
+    right: 56px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 30;
+  }
+
+  .brand-pill {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 9px 20px 9px 12px;
+    border-radius: 999px;
+    height: 54px;
+  }
+  .brand-ic {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #38d9f5, #2563eb);
+    display: grid;
+    place-items: center;
+    box-shadow: 0 4px 14px rgba(56, 217, 245, 0.4);
+  }
+  .brand-title {
+    font-family: var(--font-display);
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    line-height: 1.1;
+  }
+  .brand-sub {
+    font-size: 13px;
+    color: var(--ink-muted);
+    font-weight: 500;
+    line-height: 1.2;
+  }
+
+  /* Dynamic Island */
+  #island {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    height: 52px;
+    padding: 0 22px 0 18px;
+    border-radius: 999px;
+    background: linear-gradient(180deg, rgba(12, 16, 26, 0.92), rgba(5, 8, 15, 0.96));
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow:
+      0 14px 38px rgba(0, 0, 0, 0.58),
+      inset 0 1px 0 rgba(255, 255, 255, 0.24),
+      0 0 24px rgba(56, 217, 245, 0.14);
+  }
+  .island-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #38d9f5;
+    box-shadow: 0 0 12px #38d9f5;
+  }
+  #islandLabel {
+    font-family: var(--font-display);
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    color: #f0f9ff;
+    white-space: nowrap;
+  }
+  .island-sep {
+    width: 1px;
+    height: 20px;
+    background: rgba(255,255,255,0.16);
+  }
+  .waveform {
+    display: flex;
+    align-items: center;
+    gap: 3.5px;
+    height: 26px;
+  }
+  .wbar {
+    width: 3.5px;
+    height: 6px;
+    border-radius: 999px;
+    background: linear-gradient(180deg, #67e8f9, #3b82f6);
+  }
+
+  .counter-pill {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 18px 8px 16px;
+    border-radius: 999px;
+    height: 54px;
+  }
+  .counter-txt {
+    font-family: var(--font-display);
+    font-size: 16px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.02em;
+  }
+  .counter-txt span { color: var(--ink-muted); font-weight: 500; }
+
+  /* Main Stage Container */
+  #content {
+    position: absolute;
+    top: 112px;
+    left: 64px;
+    right: 64px;
+    bottom: 168px;
+    z-index: 20;
+  }
+
+  /* Slide Header */
+  .slide-head {
+    margin-bottom: 24px;
+  }
+  .badge-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 16px;
+    border-radius: 999px;
+    background: rgba(56, 217, 245, 0.14);
+    border: 1px solid rgba(56, 217, 245, 0.34);
+    color: #7ee8fa;
+    font-family: var(--font-display);
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    margin-bottom: 12px;
+  }
+  .slide-title {
+    font-family: var(--font-display);
+    font-size: 48px;
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    line-height: 1.1;
+    color: #ffffff;
+  }
+  .slide-sub {
+    margin-top: 8px;
+    font-size: 21px;
+    color: var(--ink-soft);
+    font-weight: 400;
+    letter-spacing: -0.005em;
+  }
+
+  /* Hero Layout (Slide 1) */
+  .hero-wrap {
+    height: 100%;
+    display: grid;
+    grid-template-columns: 1.12fr 0.88fr;
+    gap: 44px;
+    align-items: center;
+  }
+  .hero-left {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    padding: 44px 48px;
+  }
+  .hero-h1 {
+    font-family: var(--font-display);
+    font-size: 66px;
+    font-weight: 800;
+    line-height: 1.04;
+    letter-spacing: -0.03em;
+    background: linear-gradient(180deg, #ffffff 15%, #b8e4ff 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .hero-sub {
+    font-size: 24px;
+    line-height: 1.4;
+    color: var(--ink-soft);
+  }
+  .hero-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 6px;
+  }
+  .hero-chip {
+    padding: 10px 18px;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.09);
+    border: 1px solid rgba(255,255,255,0.2);
+    font-size: 16px;
+    font-weight: 600;
+    color: #e6f4ff;
+  }
+  .hero-meta {
+    margin-top: 10px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(255,255,255,0.14);
+    display: flex;
+    justify-content: space-between;
+    font-size: 16px;
+    color: var(--ink-muted);
+  }
+  .hero-meta strong { color: #ffffff; font-weight: 600; }
+  .hero-right {
+    height: 660px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+  }
+
+  /* Split Diagram Layout (Slides 2, 3, 5) */
+  .split-grid {
+    display: grid;
+    grid-template-columns: 1.06fr 0.94fr;
+    gap: 34px;
+    height: 626px;
+    align-items: stretch;
+  }
+  .diag-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 22px;
+    position: relative;
+    overflow: hidden;
+  }
+  .cards-col {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 18px;
+  }
+  .info-card {
+    padding: 24px 28px;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 20px;
+    align-items: start;
+  }
+  .card-num {
+    min-width: 72px;
+    height: 54px;
+    padding: 0 14px;
+    border-radius: 18px;
+    display: grid;
+    place-items: center;
+    font-family: var(--font-display);
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+  .card-h {
+    font-family: var(--font-display);
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    margin-bottom: 6px;
+    color: #fff;
+  }
+  .card-p {
+    font-size: 19px;
+    line-height: 1.42;
+    color: var(--ink-soft);
+  }
+
+  /* Accent color helpers */
+  .acc-cyan { background: rgba(56,217,245,0.18); border: 1px solid rgba(56,217,245,0.42); color: #7ee8fa; }
+  .acc-teal { background: rgba(45,212,191,0.18); border: 1px solid rgba(45,212,191,0.42); color: #5eead4; }
+  .acc-blue { background: rgba(79,156,255,0.18); border: 1px solid rgba(79,156,255,0.42); color: #93c5fd; }
+  .acc-indigo { background: rgba(129,140,248,0.2); border: 1px solid rgba(129,140,248,0.45); color: #c7d2fe; }
+  .acc-amber { background: rgba(251,191,36,0.18); border: 1px solid rgba(251,191,36,0.44); color: #fde68a; }
+  .acc-rose { background: rgba(251,113,133,0.18); border: 1px solid rgba(251,113,133,0.44); color: #fda4af; }
+
+  /* Metrics Row (Slide 4) */
+  .metrics-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+  }
+  .metric-card {
+    padding: 22px 26px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .metric-val {
+    font-family: var(--font-display);
+    font-size: 52px;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1;
+  }
+  .metric-lbl {
+    font-size: 17px;
+    color: var(--ink-soft);
+    font-weight: 500;
+  }
+
+  /* Pipeline Layout (Slide 6) */
+  .pipe-stage {
+    padding: 36px 34px;
+    margin-bottom: 24px;
+    position: relative;
+  }
+  .pipe-nodes {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    position: relative;
+    z-index: 2;
+  }
+  .pipe-node {
+    padding: 24px 18px;
+    border-radius: 24px;
+    text-align: center;
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.18);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+  .pipe-node.active {
+    background: linear-gradient(160deg, rgba(56,217,245,0.26), rgba(59,130,246,0.22));
+    border-color: rgba(125,211,252,0.72);
+    box-shadow: 0 12px 32px rgba(56,217,245,0.25), inset 0 1px 0 rgba(255,255,255,0.5);
+  }
+  .pipe-circle {
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-family: var(--font-display);
+    font-size: 22px;
+    font-weight: 800;
+    background: linear-gradient(145deg, #103258, #0a1f3a);
+    border: 2px solid rgba(125,211,252,0.65);
+    color: #fff;
+    position: relative;
+    z-index: 4;
+    box-shadow: 0 6px 18px rgba(0, 12, 30, 0.45);
+  }
+  .pipe-node.active .pipe-circle {
+    background: linear-gradient(145deg, #0ea5e9, #2563eb);
+    border-color: #bae6fd;
+    box-shadow: 0 0 22px rgba(56,217,245,0.55);
+  }
+  .pipe-lbl { font-family: var(--font-display); font-size: 21px; font-weight: 700; color: #fff; }
+  .pipe-sub { font-size: 16px; color: var(--ink-soft); }
+
+  .compare-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+  .compare-card {
+    padding: 28px 32px;
+  }
+  .compare-h {
+    font-family: var(--font-display);
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .compare-dot { width: 12px; height: 12px; border-radius: 50%; }
+  .compare-p { font-size: 20px; line-height: 1.45; color: var(--ink-soft); }
+
+  /* Clinical Cards Layout (Slide 7) */
+  .clin-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 26px;
+    height: 560px;
+    align-items: stretch;
+  }
+  .clin-card {
+    padding: 34px 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    position: relative;
+    overflow: hidden;
+  }
+  .clin-foot {
+    margin-top: auto;
+    padding: 14px 18px;
+    border-radius: 18px;
+    background: rgba(255,255,255,0.065);
+    border: 1px solid rgba(255,255,255,0.14);
+    font-size: 16px;
+    font-weight: 600;
+    color: #e2e8f0;
+  }
+  .clin-ic {
+    width: 72px;
+    height: 72px;
+    border-radius: 22px;
+    display: grid;
+    place-items: center;
+  }
+  .clin-tag {
+    font-family: var(--font-display);
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 0.09em;
+  }
+  .clin-h {
+    font-family: var(--font-display);
+    font-size: 29px;
+    font-weight: 800;
+    line-height: 1.18;
+    letter-spacing: -0.02em;
+  }
+  .clin-p {
+    font-size: 21px;
+    line-height: 1.48;
+    color: var(--ink-soft);
+  }
+
+  /* Outro Layout (Slide 8) */
+  .outro-grid {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 36px;
+    height: 610px;
+    align-items: center;
+  }
+  .sum-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .sum-item {
+    padding: 22px 26px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.35;
+  }
+  .sum-check {
+    width: 40px;
+    height: 40px;
+    flex: none;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #2dd4bf, #3b82f6);
+    display: grid;
+    place-items: center;
+    color: #fff;
+    font-weight: 800;
+  }
+  .hw-card {
+    padding: 38px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  .hw-tag {
+    display: inline-flex;
+    align-self: flex-start;
+    padding: 8px 16px;
+    border-radius: 999px;
+    background: rgba(251, 191, 36, 0.16);
+    border: 1px solid rgba(251, 191, 36, 0.42);
+    color: #fde68a;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+  }
+  .hw-topic {
+    font-family: var(--font-display);
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 1.24;
+    letter-spacing: -0.02em;
+  }
+  .hw-eval {
+    font-size: 20px;
+    color: var(--ink-soft);
+    line-height: 1.45;
+  }
+  .hw-sign {
+    margin-top: 12px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,0.16);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 17px;
+    color: var(--ink-muted);
+  }
+  .hw-sign b { color: #fff; }
+
+  /* Apple Music Lyrics Karaoke Subtitle Dock */
+  #subDock {
+    position: absolute;
+    left: 160px;
+    right: 160px;
+    bottom: 34px;
+    min-height: 98px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px 36px;
+    border-radius: 28px;
+    background: linear-gradient(180deg, rgba(10, 18, 34, 0.72), rgba(7, 13, 26, 0.84));
+    backdrop-filter: blur(28px) saturate(180%);
+    -webkit-backdrop-filter: blur(28px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.19);
+    box-shadow: 0 18px 46px rgba(0, 0, 0, 0.46), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+    z-index: 35;
+    text-align: center;
+  }
+  #subText {
+    font-family: var(--font-display);
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 1.32;
+    letter-spacing: -0.01em;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    column-gap: 14px;
+    row-gap: 4px;
+  }
+  .sw {
+    display: inline-block;
+    color: rgba(255, 255, 255, 0.42);
+    transform-origin: center bottom;
+  }
+  .sw.past {
+    color: rgba(255, 255, 255, 0.90);
+  }
+  .sw.now {
+    color: #ffffff;
+    text-shadow: 0 0 22px rgba(56, 217, 245, 0.85), 0 2px 10px rgba(0, 0, 0, 0.5);
+    transform: scale(1.035);
+  }
+
+  /* Bottom Story Progress Bar */
+  #progressTrack {
+    position: absolute;
+    left: 56px;
+    right: 56px;
+    bottom: 12px;
+    height: 6px;
+    display: grid;
+    gap: 8px;
+    z-index: 40;
+  }
+  .pseg {
+    height: 6px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.16);
+    overflow: hidden;
+  }
+  .pfill {
+    height: 100%;
+    width: 0%;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #38d9f5, #60a5fa, #a5b4fc);
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div class="orb" id="orb1"></div>
+  <div class="orb" id="orb2"></div>
+  <div class="orb" id="orb3"></div>
+  <div class="orb" id="orb4"></div>
+  <div class="grid-bg"></div>
+
+  <!-- Top iOS 26 Chrome + Dynamic Island -->
+  <header id="topbar">
+    <div class="brand-pill glass-soft">
+      <div class="brand-ic">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round">
+          <path d="M6 10a6 6 0 1 1 12 0c0 4-3 5-3 8a3 3 0 0 1-5.5 1.6"/>
+          <path d="M10 10a2.5 2.5 0 0 1 5 0c0 2-2 2.5-2 4.5"/>
+        </svg>
+      </div>
+      <div>
+        <div class="brand-title" id="brandModule">Otorinolaringologiya</div>
+        <div class="brand-sub" id="brandTeacher">Axmedova Roxila</div>
+      </div>
+    </div>
+
+    <div id="island">
+      <div class="island-dot" id="islandDot"></div>
+      <div id="islandLabel">N-2 • QULOQ ANATOMIYASI</div>
+      <div class="island-sep"></div>
+      <div class="waveform" id="waveform"></div>
+    </div>
+
+    <div class="counter-pill glass-soft">
+      <svg width="32" height="32" viewBox="0 0 36 36">
+        <circle cx="18" cy="18" r="14" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="3.5"/>
+        <circle id="ringProg" cx="18" cy="18" r="14" fill="none" stroke="#38d9f5" stroke-width="3.5"
+          stroke-linecap="round" stroke-dasharray="87.96" stroke-dashoffset="87.96" transform="rotate(-90 18 18)"/>
+      </svg>
+      <div class="counter-txt" id="slideCounter">01 <span>/ 08</span></div>
+    </div>
+  </header>
+
+  <!-- Dynamic Slide Content -->
+  <main id="content"></main>
+
+  <!-- Karaoke Subtitle Dock -->
+  <div id="subDock">
+    <div id="subText"></div>
+  </div>
+
+  <!-- Segmented Chapter Progress -->
+  <div id="progressTrack"></div>
+</div>
+
+<script>
+let DATA = null;
+let lastSlideIdx = -1;
+
+// Smooth Apple spring curve (0..1 with subtle natural settle)
+function spring(t, delay = 0, dur = 0.65) {
+  const x = Math.max(0, Math.min(1, (t - delay) / dur));
+  if (x === 0 || x === 1) return x;
+  const c4 = (2 * Math.PI) / 4.2;
+  return 1 - Math.pow(2, -9 * x) * Math.cos(x * c4);
+}
+function easeOut(t, delay = 0, dur = 0.5) {
+  const x = Math.max(0, Math.min(1, (t - delay) / dur));
+  return 1 - Math.pow(1 - x, 3);
+}
+function clamp(v, a = 0, b = 1) { return Math.max(a, Math.min(b, v)); }
+
+function initEngine(timeline) {
+  DATA = timeline;
+  document.getElementById("brandModule").textContent = DATA.module;
+  document.getElementById("brandTeacher").textContent = DATA.teacher;
+
+  // Build 9 waveform bars inside Dynamic Island
+  const wf = document.getElementById("waveform");
+  wf.innerHTML = "";
+  for (let i = 0; i < 9; i++) {
+    const b = document.createElement("div");
+    b.className = "wbar";
+    wf.appendChild(b);
+  }
+
+  // Build segmented chapter bar
+  const pt = document.getElementById("progressTrack");
+  pt.style.gridTemplateColumns = `repeat(${DATA.slides.length}, 1fr)`;
+  pt.innerHTML = DATA.slides.map((_, i) => `<div class="pseg"><div class="pfill" id="pfill_${i}"></div></div>`).join("");
+}
+
+/* ================= ANIMATED MEDICAL SVG DIAGRAMS ================= */
+function svgEarHero(t) {
+  const pulse1 = (t * 0.55) % 1;
+  const pulse2 = ((t * 0.55) + 0.33) % 1;
+  const pulse3 = ((t * 0.55) + 0.66) % 1;
+  const floatY = Math.sin(t * 1.4) * 8;
+  return `
+  <svg width="640" height="620" viewBox="0 0 640 620" fill="none">
+    <defs>
+      <radialGradient id="hg1" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#38d9f5" stop-opacity="0.34"/>
+        <stop offset="65%" stop-color="#3b82f6" stop-opacity="0.10"/>
+        <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+      </radialGradient>
+      <linearGradient id="earGrad" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#a5f3fc"/>
+        <stop offset="50%" stop-color="#38d9f5"/>
+        <stop offset="100%" stop-color="#6366f1"/>
+      </linearGradient>
+    </defs>
+    <circle cx="320" cy="310" r="275" fill="url(#hg1)"/>
+    ${[pulse1, pulse2, pulse3].map(p => {
+      const r = 110 + p * 175;
+      const op = (1 - p) * 0.52;
+      return `<circle cx="320" cy="310" r="${r.toFixed(1)}" stroke="#67e8f9" stroke-width="2.2" stroke-opacity="${op.toFixed(3)}"/>`;
+    }).join("")}
+    <!-- Floating Glass Orb Backdrop -->
+    <g transform="translate(0, ${floatY.toFixed(2)})">
+      <circle cx="320" cy="310" r="168" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.28)" stroke-width="2"/>
+      <circle cx="320" cy="310" r="144" fill="rgba(14,165,233,0.09)" stroke="rgba(125,211,252,0.26)" stroke-width="1.5" stroke-dasharray="6 8" transform="rotate(${(t*14)%360} 320 310)"/>
+      <!-- Stylized Anatomical Ear + Cochlea Spiral -->
+      <path d="M275 182 C365 162, 424 222, 412 300 C403 356, 368 380, 355 416 C343 449, 294 456, 266 426 C246 404, 250 374, 272 362"
+            stroke="url(#earGrad)" stroke-width="14" stroke-linecap="round"/>
+      <path d="M286 226 C344 214, 378 256, 368 304 C361 336, 336 350, 326 376 C319 396, 294 400, 282 384"
+            stroke="#e0f2fe" stroke-width="7.5" stroke-linecap="round" stroke-opacity="0.9"/>
+      <!-- Inner Cochlea glowing spiral -->
+      <path d="M298 308 C298 282, 336 280, 338 306 C340 328, 314 338, 304 324 C296 312, 308 298, 319 304"
+            stroke="#fde68a" stroke-width="6.5" stroke-linecap="round"/>
+      <!-- Incoming Acoustic Arcs -->
+      ${[0,1,2].map(i => {
+        const phase = (t * 2.2 - i * 0.25);
+        const op = 0.35 + 0.55 * (0.5 + 0.5 * Math.sin(phase * Math.PI));
+        const x = 192 + i * 24;
+        return `<path d="M${x} ${258 - i*14} Q${x-26} 310 ${x} ${362 + i*14}" stroke="#38d9f5" stroke-width="5" stroke-linecap="round" stroke-opacity="${op.toFixed(3)}"/>`;
+      }).join("")}
+    </g>
+    <!-- Floating iOS glass tags -->
+    <g transform="translate(52, 86)">
+      <rect width="176" height="46" rx="23" fill="rgba(15,28,52,0.72)" stroke="rgba(56,217,245,0.45)" stroke-width="1.5"/>
+      <text x="88" y="29" text-anchor="middle" fill="#a5f3fc" font-size="16" font-weight="700" font-family="Segoe UI, sans-serif">16 – 20 000 Gs</text>
+    </g>
+    <g transform="translate(422, 488)">
+      <rect width="174" height="46" rx="23" fill="rgba(15,28,52,0.72)" stroke="rgba(129,140,248,0.5)" stroke-width="1.5"/>
+      <text x="87" y="29" text-anchor="middle" fill="#c7d2fe" font-size="16" font-weight="700" font-family="Segoe UI, sans-serif">3 ta bo‘lim • 2 vazifa</text>
+    </g>
+  </svg>`;
+}
+
+function svgEarOverview(t, dur) {
+  const frac = t / Math.max(1, dur);
+  const z1 = frac < 0.45 ? 1 : 0.45;
+  const z2 = (frac >= 0.38 && frac < 0.72) ? 1 : 0.45;
+  const z3 = frac >= 0.65 ? 1 : 0.45;
+  const vib = Math.sin(t * 22) * 3.5;
+  const waveX = (t * 165) % 240;
+
+  return `
+  <svg width="860" height="560" viewBox="0 0 860 560" fill="none">
+    <defs>
+      <linearGradient id="canalG" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#38d9f5" stop-opacity="0.28"/>
+        <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.14"/>
+      </linearGradient>
+    </defs>
+
+    <!-- 3 Zone Dividers -->
+    <rect x="28" y="28" width="292" height="444" rx="26" fill="rgba(56,217,245,${(0.05 + z1*0.07).toFixed(3)})" stroke="rgba(56,217,245,${(0.22 + z1*0.45).toFixed(3)})" stroke-width="2"/>
+    <rect x="334" y="28" width="218" height="444" rx="26" fill="rgba(79,156,255,${(0.05 + z2*0.07).toFixed(3)})" stroke="rgba(79,156,255,${(0.22 + z2*0.45).toFixed(3)})" stroke-width="2"/>
+    <rect x="566" y="28" width="266" height="444" rx="26" fill="rgba(129,140,248,${(0.05 + z3*0.07).toFixed(3)})" stroke="rgba(129,140,248,${(0.22 + z3*0.45).toFixed(3)})" stroke-width="2"/>
+
+    <!-- Zone Headers -->
+    <text x="174" y="68" text-anchor="middle" fill="#7ee8fa" font-size="18" font-weight="800" letter-spacing="1.2">TASHQI QULOQ</text>
+    <text x="443" y="68" text-anchor="middle" fill="#93c5fd" font-size="18" font-weight="800" letter-spacing="1.2">O‘RTA QULOQ</text>
+    <text x="699" y="68" text-anchor="middle" fill="#c7d2fe" font-size="18" font-weight="800" letter-spacing="1.2">ICHKI QULOQ</text>
+
+    <!-- Pinna (Quloq suprasi) -->
+    <path d="M98 156 C52 172, 46 250, 68 312 C82 350, 114 374, 144 352 C164 338, 162 308, 142 296"
+          stroke="#67e8f9" stroke-width="9" stroke-linecap="round" fill="rgba(56,217,245,0.12)"/>
+    <path d="M104 196 C82 214, 82 272, 108 308" stroke="#a5f3fc" stroke-width="4.5" stroke-linecap="round" opacity="0.75"/>
+
+    <!-- External Auditory Canal -->
+    <path d="M140 240 C195 232, 248 242, 316 235 L316 296 C248 292, 195 304, 140 294 Z"
+          fill="url(#canalG)" stroke="#67e8f9" stroke-width="3"/>
+
+    <!-- Traveling Soundwaves inside Canal -->
+    ${[0, 1, 2].map(i => {
+      const px = 96 + ((waveX + i * 80) % 210);
+      const op = clamp(1 - Math.abs(px - 200) / 115, 0.1, 0.95);
+      return `<path d="M${px} 248 Q${px+10} 266 ${px} 284" stroke="#67e8f9" stroke-width="4" stroke-linecap="round" stroke-opacity="${op.toFixed(2)}"/>`;
+    }).join("")}
+
+    <!-- Tympanic Membrane (Nog'ora parda) vibrating -->
+    <path d="M320 218 Q${(330 + vib).toFixed(1)} 266 318 314" stroke="#fde68a" stroke-width="7" stroke-linecap="round"/>
+
+    <!-- Middle Ear Cavity + Eustachian Tube (clean clearance above bottom caption) -->
+    <path d="M336 180 C395 158, 488 164, 534 210 L534 316 C490 330, 446 340, 404 388 L374 378 C406 336, 412 316, 336 308 Z"
+          fill="rgba(79,156,255,0.12)" stroke="#60a5fa" stroke-width="2.5"/>
+
+    <!-- 3 Ossicles oscillating slightly -->
+    <g transform="translate(${(vib * 0.5).toFixed(2)}, 0)">
+      <!-- Malleus (Bolg'acha) -->
+      <path d="M327 264 L378 232 L396 248" stroke="#f8fafc" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="386" cy="236" r="11" fill="#93c5fd" stroke="#fff" stroke-width="2.5"/>
+      <!-- Incus (Sandon) -->
+      <path d="M398 236 L448 228 L452 272" stroke="#e0f2fe" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Stapes (Uzangi) -->
+      <path d="M454 268 L522 256 M454 268 L522 280 M524 252 L524 284" stroke="#fde68a" stroke-width="6.5" stroke-linecap="round"/>
+    </g>
+
+    <!-- Semicircular Canals (Yarim doira kanallar) -->
+    <g stroke="#a5b4fc" stroke-width="7" fill="none">
+      <path d="M598 228 C584 152, 650 132, 668 206"/>
+      <path d="M622 232 C648 162, 718 176, 686 242" stroke="#818cf8"/>
+      <path d="M594 252 C558 242, 566 196, 616 218" stroke="#67e8f9" stroke-width="5.5"/>
+    </g>
+
+    <!-- Vestibule & Cochlea Spiral -->
+    <ellipse cx="606" cy="264" rx="28" ry="34" fill="rgba(129,140,248,0.22)" stroke="#c7d2fe" stroke-width="4"/>
+    <path d="M634 274 C676 232, 756 248, 754 314 C752 368, 690 388, 662 346 C644 318, 668 282, 700 290 C724 296, 724 328, 702 332 C686 334, 682 316, 695 312"
+          stroke="#c7d2fe" stroke-width="11" stroke-linecap="round" fill="rgba(129,140,248,0.14)"/>
+    <!-- Animated nerve impulse glow to VIII nerve -->
+    <path d="M740 278 Q786 270 818 276" stroke="#38d9f5" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="${(740 + ((t*120)%76)).toFixed(1)}" cy="276" r="7" fill="#fff" filter="drop-shadow(0 0 8px #38d9f5)"/>
+
+    <!-- Labels bottom row -->
+    <text x="174" y="422" text-anchor="middle" fill="#e0f2fe" font-size="16" font-weight="600">Supra + Eshituv yo‘li</text>
+    <text x="174" y="448" text-anchor="middle" fill="#94a3b8" font-size="14">Tovushni tutadi</text>
+
+    <text x="443" y="422" text-anchor="middle" fill="#e0f2fe" font-size="16" font-weight="600">Suyakchalar + Yevstaxiy</text>
+    <text x="443" y="448" text-anchor="middle" fill="#94a3b8" font-size="14">20× kuchaytiradi</text>
+
+    <text x="699" y="422" text-anchor="middle" fill="#e0f2fe" font-size="16" font-weight="600">Chig‘anoq + Labirint</text>
+    <text x="699" y="448" text-anchor="middle" fill="#94a3b8" font-size="14">Nerv impulsiga aylantiradi</text>
+
+    <!-- Bottom Legend Pill -->
+    <rect x="210" y="492" width="440" height="44" rx="22" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.2)"/>
+    <text x="430" y="520" text-anchor="middle" fill="#e0f2fe" font-size="16" font-weight="600">Tovush to‘lqini → Tebranish → VIII bosh miya nervi</text>
+  </svg>`;
+}
+
+function svgOuterEar(t) {
+  const waveShift = (t * 145) % 140;
+  const drumVib = Math.sin(t * 20) * 4;
+  const p1 = easeOut(t, 0.5, 0.6);
+  const p2 = easeOut(t, 2.5, 0.6);
+  const p3 = easeOut(t, 5.5, 0.6);
+
+  return `
+  <svg width="860" height="560" viewBox="0 0 860 560" fill="none">
+    <!-- Background subtle spotlight -->
+    <ellipse cx="430" cy="280" rx="370" ry="220" fill="rgba(56,217,245,0.06)"/>
+
+    <!-- Pinna Detailed -->
+    <path d="M210 112 C110 112, 74 220, 102 330 C122 410, 180 456, 224 426 C252 406, 250 364, 224 342"
+          stroke="#67e8f9" stroke-width="12" stroke-linecap="round" fill="rgba(56,217,245,0.12)"/>
+    <path d="M196 164 C138 178, 128 264, 152 332 C164 366, 194 376, 210 356"
+          stroke="#a5f3fc" stroke-width="6" stroke-linecap="round" opacity="0.8"/>
+
+    <!-- S-curved Canal: Cartilaginous 1/3 (teal) + Bony 2/3 (blue) -->
+    <path d="M236 244 C312 224, 360 226, 404 238 L404 328 C356 322, 308 336, 236 318 Z"
+          fill="rgba(45,212,191,0.18)" stroke="#2dd4bf" stroke-width="3.5"/>
+    <path d="M404 238 C495 256, 588 242, 684 232 L684 334 C588 326, 495 344, 404 328 Z"
+          fill="rgba(59,130,246,0.16)" stroke="#60a5fa" stroke-width="3.5"/>
+
+    <!-- Cerumen (Oltingugurt) Glands in outer 1/3 -->
+    ${[[282,238],[318,233],[356,236],[292,324],[332,327],[370,324]].map(([x,y], i) => {
+      const r = 6.5 + Math.sin(t*3 + i)*1.2;
+      return `<circle cx="${x}" cy="${y}" r="${r.toFixed(1)}" fill="#fbbf24" fill-opacity="0.85" stroke="#fef3c7" stroke-width="1.5"/>`;
+    }).join("")}
+
+    <!-- Animated Soundwaves -->
+    ${[0,1,2,3].map(i => {
+      const x = 180 + ((waveShift + i * 125) % 480);
+      const op = clamp(1 - Math.abs(x - 420)/270, 0.15, 0.9);
+      return `<path d="M${x} 254 Q${x+14} 283 ${x} 312" stroke="#67e8f9" stroke-width="4.5" stroke-linecap="round" stroke-opacity="${op.toFixed(2)}"/>`;
+    }).join("")}
+
+    <!-- Tympanic Membrane -->
+    <ellipse cx="${(692 + drumVib).toFixed(1)}" cy="283" rx="18" ry="66" fill="rgba(253,230,138,0.28)" stroke="#fde68a" stroke-width="5"/>
+    <polygon points="${(692 + drumVib).toFixed(1)},283 ${(704 + drumVib).toFixed(1)},326 ${(684 + drumVib).toFixed(1)},324" fill="#fff" fill-opacity="0.6"/>
+
+    <!-- Length Bracket (2.5 - 3 cm) -->
+    <path d="M242 384 L682 384 M242 372 L242 396 M682 372 L682 396" stroke="#94a3b8" stroke-width="2.5"/>
+    <rect x="382" y="366" width="160" height="36" rx="18" fill="#0d1e38" stroke="rgba(148,163,184,0.45)"/>
+    <text x="462" y="390" text-anchor="middle" fill="#e2e8f0" font-size="16" font-weight="700">2,5 – 3,0 sm</text>
+
+    <!-- Callout Badges -->
+    <g opacity="${p1.toFixed(2)}">
+      <rect x="44" y="42" width="218" height="44" rx="22" fill="rgba(13,27,48,0.84)" stroke="#38d9f5" stroke-width="1.5"/>
+      <text x="153" y="70" text-anchor="middle" fill="#a5f3fc" font-size="16" font-weight="700">Quloq suprasi (tog‘ay)</text>
+      <line x1="153" y1="86" x2="153" y2="128" stroke="#38d9f5" stroke-width="2" stroke-dasharray="4 4"/>
+    </g>
+    <g opacity="${p2.toFixed(2)}">
+      <rect x="276" y="122" width="246" height="58" rx="20" fill="rgba(13,27,48,0.84)" stroke="#fbbf24" stroke-width="1.5"/>
+      <text x="399" y="148" text-anchor="middle" fill="#fde68a" font-size="16" font-weight="700">1/3 Tog‘ayli + Bezlar</text>
+      <text x="399" y="170" text-anchor="middle" fill="#cbd5e1" font-size="13">Oltingugurt ishlab chiqaradi</text>
+      <line x1="350" y1="180" x2="330" y2="228" stroke="#fbbf24" stroke-width="2" stroke-dasharray="4 4"/>
+    </g>
+    <g opacity="${p3.toFixed(2)}">
+      <rect x="574" y="88" width="234" height="58" rx="20" fill="rgba(13,27,48,0.84)" stroke="#fde68a" stroke-width="1.5"/>
+      <text x="691" y="114" text-anchor="middle" fill="#fef08a" font-size="16" font-weight="700">Nog‘ora parda</text>
+      <text x="691" y="136" text-anchor="middle" fill="#cbd5e1" font-size="13">Sadafsimon-kulrang chegara</text>
+      <line x1="691" y1="146" x2="691" y2="212" stroke="#fde68a" stroke-width="2" stroke-dasharray="4 4"/>
+    </g>
+
+    <!-- Bottom Bony label -->
+    <rect x="430" y="446" width="242" height="44" rx="22" fill="rgba(59,130,246,0.16)" stroke="#60a5fa" stroke-width="1.5"/>
+    <text x="551" y="474" text-anchor="middle" fill="#bfdbfe" font-size="16" font-weight="700">2/3 Suyakli qism</text>
+  </svg>`;
+}
+
+function svgMiddleEar(t) {
+  const osc = Math.sin(t * 14);
+  const angleM = osc * 4.5;
+  const pushS = osc * 5.5;
+  const airY = (t * 75) % 110;
+
+  return `
+  <svg width="860" height="560" viewBox="0 0 860 560" fill="none">
+    <!-- Tympanic Cavity -->
+    <path d="M168 106 C300 72, 540 76, 660 142 L660 356 C575 372, 476 382, 384 510 L316 492 C394 388, 412 356, 168 352 Z"
+          fill="rgba(79,156,255,0.10)" stroke="#60a5fa" stroke-width="3"/>
+
+    <!-- Tympanic Membrane left wall -->
+    <path d="M162 126 Q${(184 + osc*5).toFixed(1)} 234 162 342" stroke="#fde68a" stroke-width="11" stroke-linecap="round"/>
+
+    <!-- Oval Window on right wall -->
+    <ellipse cx="662" cy="244" rx="14" ry="44" fill="rgba(129,140,248,0.34)" stroke="#c7d2fe" stroke-width="4"/>
+
+    <!-- Ossicular Chain (Articulated Lever Animation) -->
+    <!-- 1. Malleus (Bolg'acha) -->
+    <g transform="rotate(${angleM.toFixed(2)} 248 164)">
+      <path d="M174 236 L252 162 L292 178" stroke="#f8fafc" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="264" cy="154" r="24" fill="#38d9f5" fill-opacity="0.35" stroke="#a5f3fc" stroke-width="4"/>
+    </g>
+
+    <!-- 2. Incus (Sandon) -->
+    <g transform="rotate(${(-angleM*0.85).toFixed(2)} 394 176)">
+      <path d="M294 166 C348 134, 416 142, 434 184 L448 264" stroke="#bae6fd" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="386" cy="164" r="18" fill="#60a5fa" fill-opacity="0.35" stroke="#93c5fd" stroke-width="3.5"/>
+    </g>
+
+    <!-- 3. Stapes (Uzangi) -->
+    <g transform="translate(${pushS.toFixed(2)}, 0)">
+      <path d="M454 252 L646 218 M454 252 L646 270" stroke="#fde68a" stroke-width="11" stroke-linecap="round"/>
+      <rect x="642" y="210" width="12" height="68" rx="6" fill="#fef08a"/>
+    </g>
+
+    <!-- Force Amplification Glow -->
+    <circle cx="678" cy="244" r="${(26 + Math.abs(osc)*16).toFixed(1)}" stroke="#c7d2fe" stroke-width="2.5" stroke-opacity="${(0.65 - Math.abs(osc)*0.3).toFixed(2)}"/>
+
+    <!-- Eustachian Tube Pressure Arrows -->
+    ${[0,1].map(i => {
+      const p = ((airY + i*55) % 110) / 110;
+      const x = 352 + p * 82;
+      const y = 486 - p * 116;
+      return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="7" fill="#fbbf24" fill-opacity="${(1 - Math.abs(p-0.5)*1.6).toFixed(2)}"/>`;
+    }).join("")}
+
+    <!-- Clean Floating Labels -->
+    <g>
+      <rect x="34" y="42" width="196" height="44" rx="22" fill="rgba(13,27,48,0.86)" stroke="#fde68a" stroke-width="1.5"/>
+      <text x="132" y="70" text-anchor="middle" fill="#fef08a" font-size="16" font-weight="700">Nog‘ora parda</text>
+      <line x1="132" y1="86" x2="156" y2="128" stroke="#fde68a" stroke-width="2" stroke-dasharray="4 4"/>
+    </g>
+    <g>
+      <rect x="234" y="34" width="160" height="44" rx="22" fill="rgba(13,27,48,0.86)" stroke="#38d9f5" stroke-width="1.5"/>
+      <text x="314" y="62" text-anchor="middle" fill="#a5f3fc" font-size="16" font-weight="700">1. Bolg‘acha</text>
+    </g>
+    <g>
+      <rect x="410" y="34" width="150" height="44" rx="22" fill="rgba(13,27,48,0.86)" stroke="#60a5fa" stroke-width="1.5"/>
+      <text x="485" y="62" text-anchor="middle" fill="#bfdbfe" font-size="16" font-weight="700">2. Sandon</text>
+    </g>
+    <g>
+      <rect x="576" y="34" width="160" height="44" rx="22" fill="rgba(13,27,48,0.86)" stroke="#fde68a" stroke-width="1.5"/>
+      <text x="656" y="62" text-anchor="middle" fill="#fef08a" font-size="16" font-weight="700">3. Uzangi</text>
+    </g>
+    <g>
+      <rect x="656" y="318" width="182" height="58" rx="20" fill="rgba(13,27,48,0.86)" stroke="#a5b4fc" stroke-width="1.5"/>
+      <text x="747" y="344" text-anchor="middle" fill="#c7d2fe" font-size="16" font-weight="700">Oval darcha</text>
+      <text x="747" y="366" text-anchor="middle" fill="#cbd5e1" font-size="13">Ichki quloqqa kirish</text>
+    </g>
+    <g>
+      <rect x="436" y="454" width="322" height="58" rx="20" fill="rgba(251,191,36,0.14)" stroke="#fbbf24" stroke-width="1.5"/>
+      <text x="597" y="480" text-anchor="middle" fill="#fde68a" font-size="16" font-weight="700">Yevstaxiy (eshituv) nayi</text>
+      <text x="597" y="502" text-anchor="middle" fill="#e2e8f0" font-size="13">Burun-halqum bilan bosimni tenglashtiradi</text>
+    </g>
+  </svg>`;
+}
+
+function svgInnerEar(t) {
+  const ang = t * 1.9;
+  const pulse = (t * 0.9) % 1;
+  return `
+  <svg width="860" height="560" viewBox="0 0 860 560" fill="none">
+    <ellipse cx="430" cy="280" rx="355" ry="230" fill="rgba(129,140,248,0.08)"/>
+
+    <!-- Semicircular Canals (3 Spatial Planes) -->
+    <g stroke-linecap="round" fill="none">
+      <!-- Superior canal -->
+      <path d="M242 256 C198 102, 344 74, 356 220" stroke="#2dd4bf" stroke-width="18" stroke-opacity="0.28"/>
+      <path d="M242 256 C198 102, 344 74, 356 220" stroke="#5eead4" stroke-width="6"/>
+      <!-- Posterior canal -->
+      <path d="M274 266 C322 126, 444 156, 382 284" stroke="#38d9f5" stroke-width="18" stroke-opacity="0.26"/>
+      <path d="M274 266 C322 126, 444 156, 382 284" stroke="#67e8f9" stroke-width="6"/>
+      <!-- Lateral canal -->
+      <path d="M246 286 C132 276, 134 190, 266 226" stroke="#818cf8" stroke-width="16" stroke-opacity="0.28"/>
+      <path d="M246 286 C132 276, 134 190, 266 226" stroke="#a5b4fc" stroke-width="5.5"/>
+    </g>
+
+    <!-- Orbiting Endolymph Particles inside Canals -->
+    <circle cx="${(278 + Math.cos(ang)*52).toFixed(1)}" cy="${(162 + Math.sin(ang)*46).toFixed(1)}" r="7" fill="#5eead4"/>
+    <circle cx="${(204 + Math.cos(ang+2)*42).toFixed(1)}" cy="${(242 + Math.sin(ang+2)*22).toFixed(1)}" r="6" fill="#c7d2fe"/>
+
+    <!-- Vestibule (Dahliz) -->
+    <ellipse cx="322" cy="296" rx="64" ry="74" fill="rgba(129,140,248,0.22)" stroke="#c7d2fe" stroke-width="5"/>
+
+    <!-- Cochlea 2.5 Turns Spiral -->
+    <path d="M382 316 C452 214, 616 238, 614 358 C612 464, 488 492, 434 416 C394 360, 446 292, 514 308 C562 320, 562 384, 516 392 C484 396, 474 358, 502 348"
+          stroke="rgba(129,140,248,0.34)" stroke-width="34" stroke-linecap="round"/>
+    <path d="M382 316 C452 214, 616 238, 614 358 C612 464, 488 492, 434 416 C394 360, 446 292, 514 308 C562 320, 562 384, 516 392 C484 396, 474 358, 502 348"
+          stroke="#c7d2fe" stroke-width="7" stroke-linecap="round"/>
+
+    <!-- Glowing Wave Inside Cochlea -->
+    <circle cx="512" cy="348" r="${(18 + pulse*46).toFixed(1)}" stroke="#fde68a" stroke-width="3" stroke-opacity="${(1-pulse).toFixed(2)}"/>
+
+    <!-- VIII Cranial Nerve Bundle -->
+    <path d="M582 264 C662 248, 728 248, 804 256" stroke="#38d9f5" stroke-width="18" stroke-linecap="round" stroke-opacity="0.32"/>
+    <path d="M582 264 C662 248, 728 248, 804 256" stroke="#67e8f9" stroke-width="5" stroke-linecap="round"/>
+    ${[0,1,2].map(i => {
+      const px = 590 + ((t*190 + i*75) % 210);
+      return `<circle cx="${px.toFixed(1)}" cy="254" r="6.5" fill="#fff"/>`;
+    }).join("")}
+
+    <!-- Magnified Organ of Corti Hair Cells Inset -->
+    <g transform="translate(562, 50)">
+      <rect width="260" height="128" rx="22" fill="rgba(12,24,46,0.88)" stroke="rgba(125,211,252,0.45)" stroke-width="1.5"/>
+      <text x="130" y="30" text-anchor="middle" fill="#a5f3fc" font-size="15" font-weight="800">KORTIY A’ZOSI</text>
+      <text x="130" y="50" text-anchor="middle" fill="#94a3b8" font-size="12">Tukli retseptor hujayralar</text>
+      ${[0,1,2,3,4,5].map(i => {
+        const bx = 46 + i * 34;
+        const sway = Math.sin(t*10 + i*0.7) * 5;
+        return `
+          <rect x="${bx-9}" y="86" width="18" height="28" rx="6" fill="rgba(129,140,248,0.5)" stroke="#c7d2fe" stroke-width="1.5"/>
+          <line x1="${bx}" y1="86" x2="${(bx+sway).toFixed(1)}" y2="62" stroke="#fde68a" stroke-width="3.5" stroke-linecap="round"/>
+        `;
+      }).join("")}
+    </g>
+
+    <!-- Labels -->
+    <rect x="44" y="54" width="248" height="56" rx="20" fill="rgba(13,27,48,0.86)" stroke="#2dd4bf" stroke-width="1.5"/>
+    <text x="168" y="80" text-anchor="middle" fill="#5eead4" font-size="16" font-weight="700">3 yarim doira kanal</text>
+    <text x="168" y="100" text-anchor="middle" fill="#cbd5e1" font-size="13">Muvozanat (vestibulyar)</text>
+
+    <rect x="64" y="454" width="230" height="56" rx="20" fill="rgba(13,27,48,0.86)" stroke="#c7d2fe" stroke-width="1.5"/>
+    <text x="179" y="480" text-anchor="middle" fill="#e0e7ff" font-size="16" font-weight="700">Chig‘anoq (2,5 o‘ram)</text>
+    <text x="179" y="500" text-anchor="middle" fill="#cbd5e1" font-size="13">Eshitish retseptorlari</text>
+
+    <rect x="642" y="290" width="188" height="44" rx="22" fill="rgba(56,217,245,0.16)" stroke="#38d9f5" stroke-width="1.5"/>
+    <text x="736" y="318" text-anchor="middle" fill="#a5f3fc" font-size="16" font-weight="700">VIII bosh miya nervi</text>
+  </svg>`;
+}
+
+function clinicalIconSvg(kind, t) {
+  const pulse = 0.5 + 0.5 * Math.sin(t * 5);
+  if (kind === "otoscopy") {
+    return `<svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#7ee8fa" stroke-width="2.2" stroke-linecap="round">
+      <path d="M6 10a6 6 0 1 1 12 0c0 4-3 5-3 8a3 3 0 0 1-5.5 1.6"/>
+      <path d="M16 4l4-1-1 4" stroke="#fff" opacity="${(0.55+pulse*0.45).toFixed(2)}"/>
+    </svg>`;
+  }
+  if (kind === "pediatric") {
+    return `<svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#fde68a" stroke-width="2.2" stroke-linecap="round">
+      <circle cx="12" cy="12" r="9"/>
+      <path d="M12 8v5"/>
+      <circle cx="12" cy="16.5" r="0.8" fill="#fde68a"/>
+    </svg>`;
+  }
+  return `<svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#fda4af" stroke-width="2.2" stroke-linecap="round">
+    <path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/>
+    <path d="M9.5 9.5l5 5M14.5 9.5l-5 5"/>
+  </svg>`;
+}
+
+/* ================= SLIDE RENDERERS ================= */
+function buildSlideDOM(slide) {
+  const root = document.getElementById("content");
+  if (slide.layout === "hero") {
+    root.innerHTML = `
+      <div class="hero-wrap">
+        <div class="hero-left glass" id="heroLeft">
+          <div><span class="badge-pill">${slide.badge}</span></div>
+          <h1 class="hero-h1">${slide.title}</h1>
+          <p class="hero-sub">${slide.subtitle}</p>
+          <div class="hero-pills">
+            ${slide.pills.map((p, i) => `<span class="hero-chip" id="hp_${i}">${p}</span>`).join("")}
+          </div>
+          <div class="hero-meta">
+            <span><strong>${DATA.spec}</strong></span>
+            <span>O‘qituvchi: <strong>${DATA.teacher}</strong></span>
+          </div>
+        </div>
+        <div class="hero-right" id="heroRight"></div>
+      </div>`;
+  } else if (slide.layout === "split_diagram") {
+    root.innerHTML = `
+      <div class="slide-head" id="sHead">
+        <div class="badge-pill">${slide.badge}</div>
+        <h2 class="slide-title">${slide.title}</h2>
+        <div class="slide-sub">${slide.subtitle}</div>
+      </div>
+      <div class="split-grid">
+        <div class="diag-box glass" id="diagBox"></div>
+        <div class="cards-col">
+          ${slide.cards.map((c, i) => `
+            <div class="info-card glass-soft" id="ic_${i}">
+              <div class="card-num acc-${c.accent}">${c.num}</div>
+              <div>
+                <div class="card-h">${c.heading}</div>
+                <div class="card-p">${c.text}</div>
+              </div>
+            </div>`).join("")}
+        </div>
+      </div>`;
+  } else if (slide.layout === "split_metrics") {
+    root.innerHTML = `
+      <div class="slide-head" id="sHead">
+        <div class="badge-pill">${slide.badge}</div>
+        <h2 class="slide-title">${slide.title}</h2>
+        <div class="slide-sub">${slide.subtitle}</div>
+      </div>
+      <div class="split-grid">
+        <div class="diag-box glass" id="diagBox"></div>
+        <div class="cards-col">
+          <div class="metrics-row">
+            ${slide.metrics.map((m, i) => `
+              <div class="metric-card glass-soft" id="mc_${i}">
+                <div class="metric-val" style="color:${m.accent === 'blue' ? '#93c5fd' : '#7ee8fa'}">${m.value}</div>
+                <div class="metric-lbl">${m.label}</div>
+              </div>`).join("")}
+          </div>
+          ${slide.cards.map((c, i) => `
+            <div class="info-card glass-soft" id="ic_${i}">
+              <div class="card-num acc-${c.accent}">${c.num}</div>
+              <div>
+                <div class="card-h">${c.heading}</div>
+                <div class="card-p">${c.text}</div>
+              </div>
+            </div>`).join("")}
+        </div>
+      </div>`;
+  } else if (slide.layout === "pipeline") {
+    root.innerHTML = `
+      <div class="slide-head" id="sHead">
+        <div class="badge-pill">${slide.badge}</div>
+        <h2 class="slide-title">${slide.title}</h2>
+        <div class="slide-sub">${slide.subtitle}</div>
+      </div>
+      <div class="pipe-stage glass" id="pipeStage">
+        <svg id="pipeRail" width="1720" height="12" style="position:absolute;top:76px;left:34px;z-index:1">
+          <line x1="80" y1="6" x2="1640" y2="6" stroke="rgba(255,255,255,0.16)" stroke-width="4" stroke-linecap="round"/>
+          <line id="pipeBeam" x1="80" y1="6" x2="80" y2="6" stroke="#38d9f5" stroke-width="5" stroke-linecap="round"/>
+        </svg>
+        <div class="pipe-nodes">
+          ${slide.steps.map((st, i) => `
+            <div class="pipe-node" id="pn_${i}">
+              <div class="pipe-circle">${st.num}</div>
+              <div class="pipe-lbl">${st.label}</div>
+              <div class="pipe-sub">${st.sub}</div>
+            </div>`).join("")}
+        </div>
+      </div>
+      <div class="compare-grid">
+        ${slide.compare.map((cp, i) => `
+          <div class="compare-card glass-soft" id="cc_${i}">
+            <div class="compare-h">
+              <span class="compare-dot" style="background:${cp.accent === 'cyan' ? '#38d9f5' : '#818cf8'}"></span>
+              ${cp.title}
+            </div>
+            <div class="compare-p">${cp.desc}</div>
+          </div>`).join("")}
+      </div>`;
+  } else if (slide.layout === "clinical") {
+    const footers = [
+      "Kattalar: yuqoriga-orqaga  •  Bolalar: pastga-orqaga",
+      "Xavf guruhi: erta yoshdagi bolalar (0–5 yosh)",
+      "Tavsiya: faqat tashqi quloq suprasini yumshoq artish"
+    ];
+    root.innerHTML = `
+      <div class="slide-head" id="sHead">
+        <div class="badge-pill">${slide.badge}</div>
+        <h2 class="slide-title">${slide.title}</h2>
+        <div class="slide-sub">${slide.subtitle}</div>
+      </div>
+      <div class="clin-grid">
+        ${slide.alerts.map((al, i) => `
+          <div class="clin-card glass" id="cl_${i}">
+            <div class="clin-ic acc-${al.accent}" id="clic_${i}"></div>
+            <div class="clin-tag" style="color:${al.accent==='cyan'?'#7ee8fa':al.accent==='amber'?'#fde68a':'#fda4af'}">${al.tag}</div>
+            <div class="clin-h">${al.heading}</div>
+            <div class="clin-p">${al.text}</div>
+            <div class="clin-foot">${al.foot || footers[i] || ""}</div>
+          </div>`).join("")}
+      </div>`;
+  } else if (slide.layout === "outro") {
+    root.innerHTML = `
+      <div class="slide-head" id="sHead">
+        <div class="badge-pill">${slide.badge}</div>
+        <h2 class="slide-title">${slide.title}</h2>
+        <div class="slide-sub">${slide.subtitle}</div>
+      </div>
+      <div class="outro-grid">
+        <div class="sum-list">
+          ${slide.summary.map((txt, i) => `
+            <div class="sum-item glass-soft" id="si_${i}">
+              <div class="sum-check">✓</div>
+              <div>${txt}</div>
+            </div>`).join("")}
+        </div>
+        <div class="hw-card glass" id="hwCard">
+          <div class="hw-tag">${slide.homework.label}</div>
+          <div class="hw-topic">${slide.homework.topic}</div>
+          <div class="hw-eval">${slide.homework.eval}</div>
+          <div class="hw-sign">
+            <span><b>${DATA.module}</b> • ${DATA.code}</span>
+            <span>O‘qituvchi: <b>${DATA.teacher}</b></span>
+          </div>
+        </div>
+      </div>`;
+  }
+}
+
+/* ================= SUBTITLE KARAOKE ENGINE ================= */
+function renderSubtitles(slide, localT) {
+  const words = slide.words || [];
+  const subEl = document.getElementById("subText");
+  if (!words.length) { subEl.innerHTML = ""; return; }
+
+  // Split words into comfortable 9-word phrases
+  const CHUNK = 9;
+  let activeIdx = -1;
+  for (let i = 0; i < words.length; i++) {
+    if (localT >= words[i].start - 0.04) activeIdx = i;
+  }
+  if (activeIdx < 0) activeIdx = 0;
+
+  const chunkIdx = Math.floor(activeIdx / CHUNK);
+  const startW = chunkIdx * CHUNK;
+  const endW = Math.min(words.length, startW + CHUNK);
+
+  let html = "";
+  for (let i = startW; i < endW; i++) {
+    const w = words[i];
+    let cls = "sw";
+    if (localT >= w.start - 0.04 && localT <= w.end + 0.14) cls = "sw now";
+    else if (localT > w.end + 0.14) cls = "sw past";
+    const cleanWord = w.text.replace(/'/g, "‘");
+    html += `<span class="${cls}">${cleanWord}</span>`;
+  }
+  subEl.innerHTML = html;
+}
+
+/* ================= MASTER FRAME RENDERER ================= */
+window.renderFrame = function(frameIdx) {
+  const fps = DATA.fps;
+  const globalT = frameIdx / fps;
+  const totalDur = DATA.totalDuration;
+
+  // Locate active slide
+  let sIdx = DATA.slides.length - 1;
+  for (let i = 0; i < DATA.slides.length; i++) {
+    const s = DATA.slides[i];
+    if (globalT >= s.startTime && globalT < s.startTime + s.duration) {
+      sIdx = i;
+      break;
+    }
+  }
+  const slide = DATA.slides[sIdx];
+  const localT = Math.max(0, globalT - slide.startTime);
+  const localFrame = Math.min(slide.rms.length - 1, Math.max(0, Math.floor(localT * fps)));
+  const rms = slide.rms[localFrame] || 0;
+
+  // Rebuild DOM only on slide change
+  if (sIdx !== lastSlideIdx) {
+    buildSlideDOM(slide);
+    lastSlideIdx = sIdx;
+  }
+
+  // 1. Animate ambient liquid orbs
+  const orb1 = document.getElementById("orb1");
+  const orb2 = document.getElementById("orb2");
+  const orb3 = document.getElementById("orb3");
+  const orb4 = document.getElementById("orb4");
+  orb1.style.transform = `translate(${(-120 + Math.sin(globalT*0.22)*110).toFixed(1)}px, ${(-140 + Math.cos(globalT*0.18)*80).toFixed(1)}px)`;
+  orb2.style.transform = `translate(${(1160 + Math.cos(globalT*0.20)*120).toFixed(1)}px, ${(360 + Math.sin(globalT*0.17)*90).toFixed(1)}px)`;
+  orb3.style.transform = `translate(${(580 + Math.sin(globalT*0.15 + 1.5)*140).toFixed(1)}px, ${(-180 + Math.cos(globalT*0.21)*70).toFixed(1)}px)`;
+  orb4.style.transform = `translate(${(120 + Math.cos(globalT*0.25)*90).toFixed(1)}px, ${(560 + Math.sin(globalT*0.19)*80).toFixed(1)}px)`;
+
+  // 2. Dynamic Island + Live Voice Waveform + Ring Progress
+  const cleanBadge = slide.badge.replace(/^(?:N-\d+|A-\d+|\d+)\s*•\s*/, "");
+  document.getElementById("islandLabel").textContent = `${DATA.code} • ${cleanBadge}`;
+  document.getElementById("slideCounter").innerHTML = `${String(sIdx + 1).padStart(2, "0")} <span>/ ${String(DATA.slides.length).padStart(2, "0")}</span>`;
+  const prog = clamp(globalT / totalDur, 0, 1);
+  document.getElementById("ringProg").setAttribute("stroke-dashoffset", (87.96 * (1 - prog)).toFixed(2));
+  const dotGlow = 8 + rms * 14;
+  document.getElementById("islandDot").style.boxShadow = `0 0 ${dotGlow.toFixed(1)}px #38d9f5`;
+
+  const bars = document.getElementById("waveform").children;
+  const weights = [0.42, 0.72, 0.95, 1.0, 0.85, 1.0, 0.88, 0.65, 0.45];
+  for (let i = 0; i < bars.length; i++) {
+    const waveMod = 0.55 + 0.45 * Math.sin(globalT * 13 + i * 1.15);
+    const h = 5 + rms * 20 * weights[i] * waveMod;
+    bars[i].style.height = `${h.toFixed(1)}px`;
+  }
+
+  // 3. Segmented chapter bars
+  for (let i = 0; i < DATA.slides.length; i++) {
+    const el = document.getElementById(`pfill_${i}`);
+    if (i < sIdx) el.style.width = "100%";
+    else if (i > sIdx) el.style.width = "0%";
+    else el.style.width = `${(clamp(localT / slide.duration, 0, 1) * 100).toFixed(2)}%`;
+  }
+
+  // 4. Slide entrance / exit transition
+  const fadeIn = easeOut(localT, 0, 0.42);
+  const fadeOut = slide.duration - localT < 0.35 ? clamp((slide.duration - localT) / 0.35, 0, 1) : 1;
+  const contentEl = document.getElementById("content");
+  contentEl.style.opacity = (fadeIn * fadeOut).toFixed(3);
+  contentEl.style.transform = `translateY(${((1 - fadeIn) * 18).toFixed(2)}px)`;
+
+  // 5. Per-layout spring choreography + live SVG diagram updates
+  if (slide.layout === "hero") {
+    const sp = spring(localT, 0.1, 0.85);
+    const hl = document.getElementById("heroLeft");
+    hl.style.opacity = clamp(sp, 0, 1).toFixed(3);
+    hl.style.transform = `translateY(${((1 - sp) * 28).toFixed(2)}px) scale(${(0.97 + sp * 0.03).toFixed(4)})`;
+    slide.pills.forEach((_, i) => {
+      const p = spring(localT, 0.55 + i * 0.16, 0.65);
+      const chip = document.getElementById(`hp_${i}`);
+      chip.style.opacity = clamp(p, 0, 1).toFixed(3);
+      chip.style.transform = `translateY(${((1 - p) * 14).toFixed(2)}px)`;
+    });
+    document.getElementById("heroRight").innerHTML = svgEarHero(localT);
+  } else if (slide.layout === "split_diagram") {
+    const dBox = document.getElementById("diagBox");
+    if (slide.diagram === "ear_overview") dBox.innerHTML = svgEarOverview(localT, slide.duration);
+    else if (slide.diagram === "outer_ear") dBox.innerHTML = svgOuterEar(localT);
+    else if (slide.diagram === "inner_ear") dBox.innerHTML = svgInnerEar(localT);
+
+    const stepDelay = Math.min(3.2, (slide.speechDuration || 12) / (slide.cards.length + 1.2));
+    slide.cards.forEach((_, i) => {
+      const p = spring(localT, 0.45 + i * stepDelay, 0.72);
+      const el = document.getElementById(`ic_${i}`);
+      el.style.opacity = clamp(p, 0, 1).toFixed(3);
+      el.style.transform = `translateX(${((1 - p) * 32).toFixed(2)}px) scale(${(0.97 + p * 0.03).toFixed(4)})`;
+    });
+  } else if (slide.layout === "split_metrics") {
+    document.getElementById("diagBox").innerHTML = svgMiddleEar(localT);
+    slide.metrics.forEach((_, i) => {
+      const p = spring(localT, 0.35 + i * 0.25, 0.7);
+      const el = document.getElementById(`mc_${i}`);
+      el.style.opacity = clamp(p, 0, 1).toFixed(3);
+      el.style.transform = `translateY(${((1 - p) * 20).toFixed(2)}px)`;
+    });
+    slide.cards.forEach((_, i) => {
+      const p = spring(localT, 1.4 + i * 3.8, 0.72);
+      const el = document.getElementById(`ic_${i}`);
+      el.style.opacity = clamp(p, 0, 1).toFixed(3);
+      el.style.transform = `translateX(${((1 - p) * 28).toFixed(2)}px)`;
+    });
+  } else if (slide.layout === "pipeline") {
+    const activeStep = Math.min(4, Math.floor((localT / Math.max(1, slide.speechDuration * 0.78)) * 5));
+    const beamProg = clamp(localT / Math.max(1, slide.speechDuration * 0.72), 0, 1);
+    document.getElementById("pipeBeam").setAttribute("x2", (80 + beamProg * 1560).toFixed(1));
+    slide.steps.forEach((_, i) => {
+      const el = document.getElementById(`pn_${i}`);
+      const p = spring(localT, 0.25 + i * 0.22, 0.65);
+      el.style.opacity = clamp(p, 0, 1).toFixed(3);
+      el.style.transform = `translateY(${((1 - p) * 18).toFixed(2)}px)`;
+      el.classList.toggle("active", i <= activeStep);
+    });
+    slide.compare.forEach((_, i) => {
+      const el = document.getElementById(`cc_${i}`);
+      const p = spring(localT, 4.5 + i * 2.2, 0.75);
+      el.style.opacity = clamp(p, 0, 1).toFixed(3);
+      el.style.transform = `translateY(${((1 - p) * 22).toFixed(2)}px)`;
+    });
+  } else if (slide.layout === "clinical") {
+    const gap = Math.min(4.8, (slide.speechDuration || 16) / 3.4);
+    slide.alerts.forEach((al, i) => {
+      const el = document.getElementById(`cl_${i}`);
+      const p = spring(localT, 0.45 + i * gap, 0.75);
+      el.style.opacity = clamp(p, 0, 1).toFixed(3);
+      el.style.transform = `translateY(${((1 - p) * 28).toFixed(2)}px) scale(${(0.96 + p * 0.04).toFixed(4)})`;
+      document.getElementById(`clic_${i}`).innerHTML = clinicalIconSvg(al.icon, localT);
+    });
+  } else if (slide.layout === "outro") {
+    slide.summary.forEach((_, i) => {
+      const el = document.getElementById(`si_${i}`);
+      const p = spring(localT, 0.35 + i * 0.55, 0.72);
+      el.style.opacity = clamp(p, 0, 1).toFixed(3);
+      el.style.transform = `translateX(${((1 - p) * -28).toFixed(2)}px)`;
+    });
+    const hw = document.getElementById("hwCard");
+    const ph = spring(localT, 2.2, 0.85);
+    hw.style.opacity = clamp(ph, 0, 1).toFixed(3);
+    hw.style.transform = `translateY(${((1 - ph) * 26).toFixed(2)}px) scale(${(0.97 + ph * 0.03).toFixed(4)})`;
+  }
+
+  // 6. Karaoke Subtitles
+  renderSubtitles(slide, localT);
+  return true;
+};
+
+window.initEngine = initEngine;
+</script>
+</body>
+</html>

@@ -1,0 +1,232 @@
+{
+  "slug": "n2",
+  "code": "N-2",
+  "type": "Nazariy",
+  "hours": "2 soat",
+  "module": "Otorinolaringologiya",
+  "spec": "50910302 • Hamshiralik ishi",
+  "teacher": "Axmedova Roxila",
+  "org": "Shahrisabz Abu Ali ibn Sino nomidagi jamoat salomatligi texnikumi",
+  "title": "Quloqning tuzilishi va vazifalari",
+  "subtitle": "Tashqi, o‘rta va ichki quloqning anatomik-fiziologik xususiyatlari",
+  "voice": "uz-UZ-MadinaNeural",
+  "rate": "-4%",
+  "slides": [
+    {
+      "id": 1,
+      "layout": "hero",
+      "badge": "N-2 • NAZARIY MASHG‘ULOT • 2 SOAT",
+      "title": "Quloqning tuzilishi va vazifalari",
+      "subtitle": "Tashqi, o‘rta va ichki quloqning anatomiyasi hamda eshitish-muvozanat fiziologiyasi",
+      "diagram": "ear_hero",
+      "pills": [
+        "Tashqi quloq",
+        "O‘rta quloq",
+        "Ichki quloq",
+        "Hamshiralik amaliyoti"
+      ],
+      "narration": "Assalomu alaykum! Bugungi otorinolaringologiya darsimizning mavzusi: Quloqning tuzilishi va vazifalari. Ushbu videoda tashqi, o'rta va ichki quloqning anatomik tuzilishi, tovushni o'tkazish mexanizmi hamda hamshiralik amaliyotida eng muhim klinik qoidalar bilan tanishamiz."
+    },
+    {
+      "id": 2,
+      "layout": "split_diagram",
+      "badge": "01 • UMUMIY TUZILISH",
+      "title": "Quloqning uchta asosiy bo‘limi",
+      "subtitle": "Eshitish va muvozanat organining yaxlit tizimi",
+      "diagram": "ear_overview",
+      "cards": [
+        {
+          "num": "01",
+          "accent": "cyan",
+          "heading": "Tashqi quloq",
+          "text": "Quloq suprasi va tashqi eshituv yo‘li tovush to‘lqinlarini tutib, nog‘ora pardaga yo‘naltiradi."
+        },
+        {
+          "num": "02",
+          "accent": "blue",
+          "heading": "O‘rta quloq",
+          "text": "Nog‘ora bo‘shlig‘i, uchta eshitish suyakchasi va Yevstaxiy nayi tovushni kuchaytirib ichki quloqqa o‘tkazadi."
+        },
+        {
+          "num": "03",
+          "accent": "indigo",
+          "heading": "Ichki quloq",
+          "text": "Chig‘anoq va vestibulyar apparat mexanik tebranishlarni nerv impulsiga aylantiradi va muvozanatni saqlaydi."
+        }
+      ],
+      "narration": "Inson qulog'i bir vaqtning o'zida ikkita muhim vazifani bajaradi: eshitish va tana muvozanatini saqlash. Anatomik jihatdan quloq uchta bo'limdan iborat: tashqi quloq tovushni tutadi va yo'naltiradi, o'rta quloq uni kuchaytirib o'tkazadi, ichki quloq esa eshitish va muvozanat signallarini qabul qilib bosh miyaga uzatadi."
+    },
+    {
+      "id": 3,
+      "layout": "split_diagram",
+      "badge": "02 • TASHQI QULOQ",
+      "title": "Tashqi quloq va tashqi eshituv yo‘li",
+      "subtitle": "Tovush to‘lqinlarini yig‘ish va himoya tizimi",
+      "diagram": "outer_ear",
+      "cards": [
+        {
+          "num": "2,5–3 sm",
+          "accent": "cyan",
+          "heading": "Tashqi eshituv yo‘li",
+          "text": "S-simon egilgan kanal: tashqi 1/3 qismi tog‘ayli, ichki 2/3 qismi suyakli tuzilishga ega."
+        },
+        {
+          "num": "Himoya",
+          "accent": "teal",
+          "heading": "Oltingugurt bezlari",
+          "text": "Terida joylashgan bezlar chang va mikroblardan himoya qiluvchi oltingugurt ishlab chiqaradi."
+        },
+        {
+          "num": "Chegara",
+          "accent": "blue",
+          "heading": "Nog‘ora parda",
+          "text": "Sadafsimon-kulrang yupqa parda tashqi quloqni o‘rta quloqdan ajratib turadi va tovush ta’sirida tebranadi."
+        }
+      ],
+      "narration": "Tashqi quloq quloq suprasi va tashqi eshituv yo'lidan tashkil topgan. Elastik tog'ayli quloq suprasi tovush manbaini aniqlashga yordam beradi. Tashqi eshituv yo'li taxminan ikki yarim, uch santimetr uzunlikda bo'lib, egilgan shaklda joylashadi. Uning oltingugurt bezlari quloqni chang va mikroblardan himoya qiladi. Kanal oxirida sadafsimon-kulrang nog'ora parda joylashgan."
+    },
+    {
+      "id": 4,
+      "layout": "split_metrics",
+      "badge": "03 • O‘RTA QULOQ",
+      "title": "Eshitish suyakchalari va Yevstaxiy nayi",
+      "subtitle": "Tovush energiyasini mexanik kuchaytirish tizimi",
+      "diagram": "middle_ear",
+      "metrics": [
+        {
+          "value": "20×",
+          "label": "Tovush bosimini kuchaytirish",
+          "accent": "blue"
+        },
+        {
+          "value": "3 ta",
+          "label": "Bolg‘acha • Sandon • Uzangi",
+          "accent": "cyan"
+        }
+      ],
+      "cards": [
+        {
+          "num": "Zanjir",
+          "accent": "blue",
+          "heading": "Eshitish suyakchalari",
+          "text": "Inson tanasidagi eng kichik suyakchalar nog‘ora parda tebranishini ichki quloq oval darchasiga uzatadi."
+        },
+        {
+          "num": "Bosim",
+          "accent": "amber",
+          "heading": "Yevstaxiy (eshituv) nayi",
+          "text": "O‘rta quloqni burun-halqum bilan bog‘laydi, yutinish paytida ochilib atmosfera bosimini tenglashtiradi."
+        }
+      ],
+      "narration": "O'rta quloq chakka suyagi ichidagi nog'ora bo'shlig'ida joylashadi. Bu yerda inson tanasidagi eng kichik uchta suyakcha: bolg'acha, sandon va uzangi zanjir hosil qiladi. Ular nog'ora pardadan kelgan tebranishni taxminan yigirma marta kuchaytirib, ichki quloqning oval darchasiga uzatadi. Yevstaxiy nayi esa o'rta quloqdagi havo bosimini tashqi muhit bosimi bilan tenglashtirib turadi."
+    },
+    {
+      "id": 5,
+      "layout": "split_diagram",
+      "badge": "04 • ICHKI QULOQ",
+      "title": "Chig‘anoq va vestibulyar apparat",
+      "subtitle": "Eshitish retseptorlari va fazodagi muvozanat markazi",
+      "diagram": "inner_ear",
+      "cards": [
+        {
+          "num": "2,5×",
+          "accent": "indigo",
+          "heading": "Chig‘anoq va Kortiy a’zosi",
+          "text": "2,5 aylanmali spiral kanal perilimfa va endolimfa bilan to‘la; Kortiy a’zosi tebranishni nerv impulsiga aylantiradi."
+        },
+        {
+          "num": "3 o‘q",
+          "accent": "teal",
+          "heading": "Dahliz va yarim doira kanallar",
+          "text": "Uch tekislikda joylashgan yarim doira kanallar bosh harakati, tezlanish va tana muvozanatini nazorat qiladi."
+        },
+        {
+          "num": "VIII nerv",
+          "accent": "cyan",
+          "heading": "Dahliz-chig‘anoq nervi",
+          "text": "Hosil bo‘lgan bioelektrik signallar VIII juft bosh miya nervi orqali chakka bo‘lagidagi eshitish markaziga boradi."
+        }
+      ],
+      "narration": "Ichki quloq murakkab labirint tuzilishiga ega. Chig'anoq ikki yarim marta o'ralgan bo'lib, uning ichidagi Kortiy a'zosi suyuqlik tebranishlarini elektr nerv impulslariga aylantiradi. Dahliz va uch tekislikda joylashgan yarim doira kanallar esa vestibulyar apparatni tashkil etib, insonning fazodagi muvozanatini saqlaydi. Barcha signallar sakkizinchi juft bosh miya nervi orqali bosh miya po'stlog'iga yetkaziladi."
+    },
+    {
+      "id": 6,
+      "layout": "pipeline",
+      "badge": "05 • ESHITISH FIZIOLOGIYASI",
+      "title": "Tovush to‘lqinidan nerv impulsigacha",
+      "subtitle": "Inson qulog‘i 16 dan 20 000 Gs gacha chastotalarni eshitadi",
+      "diagram": "signal_flow",
+      "steps": [
+        { "num": "1", "label": "Tashqi quloq", "sub": "Tovushni tutish" },
+        { "num": "2", "label": "Nog‘ora parda", "sub": "Mexanik tebranish" },
+        { "num": "3", "label": "Suyakchalar", "sub": "20× kuchaytirish" },
+        { "num": "4", "label": "Kortiy a’zosi", "sub": "Nerv impulsiga o‘tish" },
+        { "num": "5", "label": "Chakka bo‘lagi", "sub": "Tovushni anglash" }
+      ],
+      "compare": [
+        {
+          "title": "Havo o‘tkazuvchanligi",
+          "accent": "cyan",
+          "desc": "Asosiy yo‘l: tovush tashqi eshituv yo‘li, nog‘ora parda va eshitish suyakchalari orqali ichki quloqqa o‘tadi."
+        },
+        {
+          "title": "Suyak o‘tkazuvchanligi",
+          "accent": "indigo",
+          "desc": "Tebranish bosh suyagi orqali to‘g‘ridan-to‘g‘ri chig‘anoqqa yetib boradi — kamerton sinamalari (Rinne, Veber) asosi."
+        }
+      ],
+      "narration": "Tovush qanday eshitiladi? O'n oltidan yigirma ming gersgacha bo'lgan tovush to'lqinlari tashqi quloq orqali kirib, nog'ora pardani tebratadi. Suyakchalar zanjiri tebranishni kuchaytirib chig'anoq suyuqligiga o'tkazadi. Kortiy a'zosi uni nerv impulsiga aylantiradi va bosh miyaning chakka bo'lagi tovushni anglaydi. Amaliyotda havo va suyak o'tkazuvchanligini solishtirish eshitish buzilishini aniqlashda muhim ahamiyatga ega."
+    },
+    {
+      "id": 7,
+      "layout": "clinical",
+      "badge": "06 • HAMSHIRALIK AMALIYOTI",
+      "title": "Klinik parvarishda 3 ta oltin qoida",
+      "subtitle": "Anatomik xususiyatlarni bilish — xavfsiz muolaja garovi",
+      "diagram": "clinical_cards",
+      "alerts": [
+        {
+          "icon": "otoscopy",
+          "accent": "cyan",
+          "tag": "OTOSKOPIYA VA TOMCHI",
+          "heading": "Quloq suprasini to‘g‘ri tortish",
+          "text": "Kattalarda quloq suprasi yuqoriga va orqaga, chaqaloq va yosh bolalarda esa pastga va orqaga tortilib eshituv yo‘li tekislanadi."
+        },
+        {
+          "icon": "pediatric",
+          "accent": "amber",
+          "tag": "BOLALAR XUSUSIYATI",
+          "heading": "O‘rta otit rivojlanish xavfi",
+          "text": "Bolalarda Yevstaxiy nayi kalta, keng va gorizontal joylashgan. Shu sababli rinit yoki angina tezda o‘rta quloq yallig‘lanishiga o‘tishi mumkin."
+        },
+        {
+          "icon": "safety",
+          "accent": "rose",
+          "tag": "XAVFSIZLIK QOIDASI",
+          "heading": "Qattiq buyumlar taqiqlanadi",
+          "text": "Eshituv yo‘lini paxtali cho‘p yoki qattiq asbob bilan chuqur tozalash oltingugurt tiqini va nog‘ora parda jarohatiga olib keladi."
+        }
+      ],
+      "narration": "Hamshiralik amaliyotida quloq anatomiyasini bilish hayotiy muhim. Birinchidan, otoskopiya yoki dori tomizishda kattalarda quloq suprasi yuqoriga va orqaga, yosh bolalarda esa pastga va orqaga tortiladi. Ikkinchidan, bolalarda Yevstaxiy nayi kalta va keng bo'lgani uchun shamollashda o'rta otit tez rivojlanadi. Uchinchidan, quloqni qattiq buyum bilan chuqur tozalash nog'ora pardani jarohatlashi mumkin."
+    },
+    {
+      "id": 8,
+      "layout": "outro",
+      "badge": "07 • XULOSA VA TOPSHIRIQ",
+      "title": "Dars xulosasi va mustaqil ta’lim",
+      "subtitle": "Bilimlarni mustahkamlash uchun asosiy tayanch nuqtalar",
+      "diagram": "outro_rings",
+      "summary": [
+        "3 bo‘lim: tashqi, o‘rta va ichki quloq yaxlit ishlaydi",
+        "2 asosiy vazifa: eshitish (chig‘anoq) va muvozanat (vestibulyar apparat)",
+        "16–20 000 Gs diapazon, 20× mexanik kuchaytirish, VIII bosh miya nervi"
+      ],
+      "homework": {
+        "label": "MUSTAQIL TA’LIM TOPSHIRIG‘I (1 SOAT)",
+        "topic": "Eshitish va muvozanat analizatorlarining yoshga xos anatomik-fiziologik xususiyatlari",
+        "eval": "Baholash: anatomik jadvallar va mulyajlar bilan ishlash, tezkor test."
+      },
+      "narration": "Xulosa qilib aytganda, tashqi, o'rta va ichki quloqning uyg'un ishlashi insonning eshitish va muvozanat qobiliyatini ta'minlaydi. Mustaqil ta'lim topshirig'i sifatida eshitish va muvozanat analizatorlarining yoshga xos anatomik-fiziologik xususiyatlarini o'rganing va mulyajlar hamda tezkor testga tayyorlaning. E'tiboringiz uchun rahmat!"
+    }
+  ]
+}
