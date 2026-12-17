@@ -102,7 +102,7 @@ async function captureElement(cdp, selector, outName, pad = 28) {
 
 async function main() {
   const t0 = Date.now();
-  const { proc: chromeProc, wsUrl } = await launchChrome(9488);
+  const { proc: chromeProc, wsUrl } = await launchChrome(Number(process.env.CDP_PORT || 9488));
   const cdp = new CDP(wsUrl);
 
   try {
@@ -147,7 +147,16 @@ async function main() {
       const sm = { id: s.id, layout: s.layout, diagram: s.diagram, items: [] };
       const addItem = async (role, sel, fname, pad = 28) => {
         const info = await captureElement(cdp, sel, fname, pad);
-        if (info) sm.items.push({ role, ...info });
+        if (info) {
+          if (role === "diagram" || role === "hero_right") {
+            const r = await cdp.send("Runtime.evaluate", {
+              returnByValue: true,
+              expression: `(() => { const sv = document.querySelector(${JSON.stringify(sel + " svg")}); if (!sv) return null; const b = sv.getBoundingClientRect(); const vb = sv.viewBox.baseVal; return { x: b.left, y: b.top, w: b.width, h: b.height, vw: vb.width, vh: vb.height }; })()`
+            });
+            info.svgRect = r.result?.value || null;
+          }
+          sm.items.push({ role, ...info });
+        }
       };
 
       const pfx = `s${String(s.id).padStart(2, "0")}`;

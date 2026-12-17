@@ -1,0 +1,420 @@
+{
+  "module": "Otorinolaringologiya",
+  "spec": "50910302 • Hamshiralik ishi",
+  "teacher": "Axmedova Roxila",
+  "org": "Shahrisabz Abu Ali ibn Sino nomidagi jamoat salomatligi texnikumi",
+  "voice": "uz-UZ-MadinaNeural",
+  "rate": "-4%",
+  "slug": "n5",
+  "code": "N-5",
+  "type": "Nazariy",
+  "hours": "2 soat",
+  "title": "Rinitlar: o‘tkir va surunkali",
+  "subtitle": "Sabablari, klinik belgilari, tekshirish va davolash",
+  "slides": [
+    {
+      "layout": "hero",
+      "badge": "N-5 • NAZARIY MASHG‘ULOT • 2 SOAT",
+      "title": "O‘tkir va surunkali rinitlar",
+      "subtitle": "Burun shilliq qavati yallig‘lanishining sabablari, belgilari va davosi",
+      "diagram": "nose_hero",
+      "pills": [
+        "O‘tkir rinit",
+        "Surunkali",
+        "Allergik",
+        "Profilaktika"
+      ],
+      "narration": "Assalomu alaykum! Bugun burun kasalliklarining eng ko'p uchraydigani, rinitlar haqida gaplashamiz. O'tkir rinitning uch bosqichi, surunkali kataral, gipertrofik va atrofik rinitlar, allergik va vazomotor rinitlar, medikamentoz rinit hamda tekshirish va davolash usullari bilan tanishamiz.",
+      "fx": [
+        {
+          "type": "pulse",
+          "x": 320,
+          "y": 310,
+          "r": 118,
+          "grow": 170,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 0.45
+        }
+      ],
+      "tags": [
+        "Tumov va uning turlari",
+        "Davolash"
+      ],
+      "id": 1
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "02 • TASNIF",
+      "title": "Rinit tasnifi",
+      "subtitle": "Sabablariga va kechishiga ko‘ra",
+      "diagram": "concept_map",
+      "cards": [
+        {
+          "num": "01",
+          "accent": "cyan",
+          "heading": "O‘tkir rinit",
+          "text": "Ko‘pincha virusli infeksiya belgisi; 7–10 kun davom etadi."
+        },
+        {
+          "num": "02",
+          "accent": "blue",
+          "heading": "Surunkali turlar",
+          "text": "Kataral, gipertrofik, atrofik; chekish, chang, adenoid sabab bo‘ladi."
+        },
+        {
+          "num": "03",
+          "accent": "indigo",
+          "heading": "Allergik va vazomotor",
+          "text": "Allergen yoki vegetativ buzilish tufayli; ajralma suvsimon."
+        }
+      ],
+      "narration": "Rinit burun shilliq qavatining yallig'lanishi, ya'ni tumovdir. Kechishiga ko'ra o'tkir va surunkali rinitlar farqlanadi. Sababiga ko'ra infeksion, allergik, vazomotor, medikamentoz va kasbiy rinitlar bo'ladi. Surunkali rinitning kataral, gipertrofik va atrofik turlari bor. O'tkir rinit ko'pincha virusli infeksiya belgisi bo'lib, burun nafasini buzadi, hid bilishni pasaytiradi, bosh og'rig'i va uyqu buzilishiga olib keladi.",
+      "fx": [
+        {
+          "type": "pulse",
+          "x": 430,
+          "y": 280,
+          "r": 86,
+          "grow": 60,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 0.5
+        }
+      ],
+      "center": "Rinit",
+      "nodes": [
+        {
+          "label": "O‘tkir",
+          "sub": "virusli, 7–10 kun"
+        },
+        {
+          "label": "Kataral",
+          "sub": "surunkali"
+        },
+        {
+          "label": "Gipertrofik",
+          "sub": "chig‘anoq kattalashgan"
+        },
+        {
+          "label": "Atrofik",
+          "sub": "ozena"
+        },
+        {
+          "label": "Allergik",
+          "sub": "IgE, aksirish"
+        },
+        {
+          "label": "Vazomotor",
+          "sub": "neyrovegetativ"
+        }
+      ],
+      "id": 2
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "03 • O‘TKIR RINIT",
+      "title": "O‘tkir rinitning uch bosqichi",
+      "subtitle": "Quruq, seroz va shilliq-yiringli",
+      "diagram": "timeline",
+      "cards": [
+        {
+          "num": "1",
+          "accent": "amber",
+          "heading": "Quruq bosqich",
+          "text": "Qichish, quruqlik, aksirish, bosh og‘irligi — 1–2 kun."
+        },
+        {
+          "num": "2",
+          "accent": "blue",
+          "heading": "Seroz ajralma",
+          "text": "Ko‘p suvsimon ajralma, burun bitishi, hid yo‘qoladi — 2–3 kun."
+        },
+        {
+          "num": "3",
+          "accent": "cyan",
+          "heading": "Shilliq-yiringli",
+          "text": "Quyuq sarg‘ish ajralma, nafas tiklanadi — 4–10 kun."
+        }
+      ],
+      "narration": "O'tkir rinit uch bosqichda kechadi. Birinchi bosqich quruq: burunda qichish, quruqlik, aksirish va bosh og'irligi, bir ikki kun davom etadi. Ikkinchi bosqichda ko'p suvsimon ajralma, burun bitishi va hid bilishning yo'qolishi kuzatiladi. Uchinchi bosqichda ajralma quyuqlashadi, sarg'ish yashil tusga kiradi, burun nafasi tiklanadi. Kasallik umumiy hisobda yetti o'n kun davom etadi. Chaqaloqlarda rinit og'ir kechadi, chunki ular burun orqali nafas oladi va emishi qiyinlashadi.",
+      "fx": [],
+      "nodes": [
+        {
+          "label": "1-bosqich",
+          "sub": "Quruq, qichish, aksirish"
+        },
+        {
+          "label": "2-bosqich",
+          "sub": "Ko‘p seroz ajralma"
+        },
+        {
+          "label": "3-bosqich",
+          "sub": "Shilliq-yiringli"
+        },
+        {
+          "label": "Sog‘ayish",
+          "sub": "7–10 kun"
+        }
+      ],
+      "id": 3
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "04 • SURUNKALI RINITLAR",
+      "title": "Surunkali kataral, gipertrofik va atrofik rinit",
+      "subtitle": "Doimiy burun bitishidan quruqlikkacha",
+      "diagram": "nose_sinus",
+      "cards": [
+        {
+          "num": "Kataral",
+          "accent": "cyan",
+          "heading": "Surunkali kataral",
+          "text": "O‘zgarib turuvchi burun bitishi va shilliq ajralma."
+        },
+        {
+          "num": "Gipertrofik",
+          "accent": "amber",
+          "heading": "Chig‘anoq kattalashgan",
+          "text": "Doimiy bitish; samarasiz bo‘lsa vazotomiya yoki lazer."
+        },
+        {
+          "num": "Atrofik",
+          "accent": "rose",
+          "heading": "Atrofik va ozena",
+          "text": "Quruqlik, qobiqlar, hidning yo‘qolishi; vazokonstriktor mumkin emas."
+        }
+      ],
+      "narration": "Surunkali kataral rinitda burun nafasi o'zgarib turadi, shilliq ajralma bo'ladi. Gipertrofik rinitda pastki chig'anoq kattalashib, burun nafasi doimiy qiyin bo'ladi; konservativ davo samarasiz bo'lsa vazotomiya, lazer yoki radiochastotali koagulyatsiya qo'llanadi. Atrofik rinitda shilliq qavat yupqalashadi, burun quruq, qobiqlar hosil bo'ladi va hid yo'qoladi. Ozena atrofik rinitning og'ir turi, uni yoqimsiz hid va kengaygan burun bo'shlig'i bilan farqlaymiz. Atrofik rinitda vazokonstriktor tomchilar qo'llanmaydi.",
+      "fx": [
+        {
+          "type": "flow",
+          "pts": [
+            [
+              420,
+              232
+            ],
+            [
+              418,
+              330
+            ],
+            [
+              420,
+              432
+            ]
+          ],
+          "n": 4,
+          "color": [
+            103,
+            232,
+            249
+          ]
+        },
+        {
+          "type": "flow",
+          "pts": [
+            [
+              442,
+              232
+            ],
+            [
+              444,
+              330
+            ],
+            [
+              442,
+              432
+            ]
+          ],
+          "n": 4,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 0.3
+        }
+      ],
+      "id": 4
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "05 • ALLERGIK RINIT",
+      "title": "Allergik va vazomotor rinit",
+      "subtitle": "Aksirish, qichish va suvsimon ajralma",
+      "diagram": "concept_map",
+      "cards": [
+        {
+          "num": "IgE",
+          "accent": "cyan",
+          "heading": "Allergik rinit",
+          "text": "Allergen ta’sirida; ajralmada eozinofillar topiladi."
+        },
+        {
+          "num": "ARIA",
+          "accent": "blue",
+          "heading": "Tasnif",
+          "text": "Intermittirlovchi yoki persistlovchi; yengil yoki o‘rtacha-og‘ir."
+        },
+        {
+          "num": "Davo",
+          "accent": "amber",
+          "heading": "Birinchi qator",
+          "text": "Allergenni bartaraf etish va intranazal kortikosteroid."
+        }
+      ],
+      "narration": "Allergik rinit allergen ta'sirida rivojlanadi: chang, gul changi, uy kanalari, hayvon junlari. Bemorda aksirish xurujlari, burun va ko'zlar qichishi, ko'p suvsimon ajralma va burun bitishi kuzatiladi, ajralmada eozinofillar ko'payadi. Tasnif ARIA bo'yicha: intermittirlovchi va persistlovchi, yengil va o'rtacha og'ir. Davolashning birinchi qatori allergenni bartaraf etish va intranazal kortikosteroidlar. Vazomotor rinitda allergik sinamalar manfiy, sababi vegetativ boshqaruv buzilishi.",
+      "fx": [
+        {
+          "type": "pulse",
+          "x": 430,
+          "y": 280,
+          "r": 86,
+          "grow": 60,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 0.5
+        }
+      ],
+      "center": "Allergik rinit",
+      "nodes": [
+        {
+          "label": "Aksirish",
+          "sub": "xurujlar"
+        },
+        {
+          "label": "Qichish",
+          "sub": "burun va ko‘z"
+        },
+        {
+          "label": "Suvsimon ajralma",
+          "sub": "ko‘p"
+        },
+        {
+          "label": "Burun bitishi",
+          "sub": "doimiy yoki navbat"
+        },
+        {
+          "label": "Eozinofillar",
+          "sub": "ajralmada"
+        },
+        {
+          "label": "ASIT",
+          "sub": "immunoterapiya"
+        }
+      ],
+      "id": 5
+    },
+    {
+      "layout": "pipeline",
+      "badge": "06 • DAVOLASH",
+      "title": "Rinitni davolash bosqichlari",
+      "subtitle": "Sababni bartaraf etishdan immunoterapiyagacha",
+      "diagram": "signal_flow",
+      "steps": [
+        {
+          "num": "1",
+          "label": "Sababni bartaraf",
+          "sub": "Allergen, chang, tutun"
+        },
+        {
+          "num": "2",
+          "label": "Burunni yuvish",
+          "sub": "Izotonik eritma"
+        },
+        {
+          "num": "3",
+          "label": "Steroid purkagich",
+          "sub": "Intranazal"
+        },
+        {
+          "num": "4",
+          "label": "Antigistamin",
+          "sub": "Allergik rinitda"
+        },
+        {
+          "num": "5",
+          "label": "Immunoterapiya",
+          "sub": "ASIT"
+        }
+      ],
+      "compare": [
+        {
+          "title": "Vazokonstriktor — 5–7 kun",
+          "accent": "cyan",
+          "desc": "Uzoq qo‘llash medikamentoz rinitga, qaramlik va «qaytish» shishiga olib keladi; chaqaloqda faqat shifokor buyrug‘i bilan."
+        },
+        {
+          "title": "Medikamentoz rinit",
+          "accent": "indigo",
+          "desc": "Vazokonstriktorni asta-sekin to‘xtatish, intranazal steroid va burunni yuvish bilan davolanadi."
+        }
+      ],
+      "narration": "Rinitni davolash sababni bartaraf etishdan boshlanadi. Burunni izotonik eritma bilan yuvish shilliq qavatni tozalaydi. Intranazal kortikosteroidlar allergik va vazomotor rinitning asosiy davosi, antigistaminlar allergik belgilarni kamaytiradi, allergenga xos immunoterapiya esa uzoq muddatli samara beradi. Tomir toraytiruvchi tomchilar besh yetti kundan ortiq qo'llanmaydi, aks holda medikamentoz rinit rivojlanadi va bemor tomchisiz nafas ololmay qoladi.",
+      "id": 6
+    },
+    {
+      "layout": "clinical",
+      "badge": "07 • HAMSHIRALIK AMALIYOTI",
+      "title": "Hamshira uchun muhim qoidalar",
+      "subtitle": "Rinitli bemorni parvarishlash",
+      "diagram": "clinical_cards",
+      "alerts": [
+        {
+          "icon": "drop",
+          "accent": "amber",
+          "tag": "FARMAKOPARVARISH",
+          "heading": "Tomchi muddati 5–7 kun",
+          "text": "Ksilometazolin va oksimetazolinni 7 kundan ortiq uzluksiz qo‘llash medikamentoz rinitga olib keladi.",
+          "foot": "Qaramlik xavfi"
+        },
+        {
+          "icon": "hand",
+          "accent": "cyan",
+          "tag": "TEXNIKA",
+          "heading": "Tomchi tomizish",
+          "text": "Burunni tozalang, boshni tomizilayotgan tomonga egib tomizing va 1–2 daqiqa shu holatda qoldiring.",
+          "foot": "Pipetka shilliq qavatga tegmasin"
+        },
+        {
+          "icon": "alert",
+          "accent": "rose",
+          "tag": "CHAQALOQLAR",
+          "heading": "Burun bitishi — xavfli",
+          "text": "Chaqaloq burun orqali nafas oladi: emizishdan oldin burunni izotonik eritma bilan yumshatib tozalang.",
+          "foot": "Shifokor buyrug‘isiz vazokonstriktor yo‘q"
+        }
+      ],
+      "narration": "Rinitli bemorni parvarishlashda uchta qoida. Birinchi, tomir toraytiruvchi tomchilarni besh yetti kundan ortiq uzluksiz qo'llash medikamentoz rinitga olib keladi. Ikkinchi, tomchi tomizishdan oldin burunni tozalang, boshni tomizilayotgan tomonga biroz egib tomizing va bir ikki daqiqa shu holatda qoldiring. Uchinchi, chaqaloqlarda burun bitishi xavfli: emizishdan oldin burunni izotonik eritma bilan yumshatib tozalang va vazokonstriktorni faqat shifokor buyrug'i bilan bering.",
+      "id": 7
+    },
+    {
+      "layout": "outro",
+      "badge": "08 • XULOSA VA TOPSHIRIQ",
+      "title": "Dars xulosasi va mustaqil ta’lim",
+      "subtitle": "Bilimlarni mustahkamlash uchun asosiy tayanch nuqtalar",
+      "diagram": "outro_rings",
+      "summary": [
+        "O‘tkir rinit 3 bosqichda kechadi va 7–10 kun davom etadi",
+        "Allergik rinit: aksirish, qichish, suvsimon ajralma; birinchi qator — allergenni bartaraf etish va intranazal steroid",
+        "Vazokonstriktor 5–7 kundan oshmasin — medikamentoz rinit xavfi"
+      ],
+      "homework": {
+        "label": "MUSTAQIL TA’LIM TOPSHIRIG‘I (1 SOAT)",
+        "topic": "Vazomotor va allergik rinitlarning zamonaviy profilaktikasi va parvarishi",
+        "eval": "Baholash: klinik masalalar tahlili, qisqa yozma nazorat."
+      },
+      "narration": "Xulosa. O'tkir rinit uch bosqichda kechadi va yetti o'n kun davom etadi. Allergik rinitda aksirish, qichish va suvsimon ajralma bo'ladi, davoning birinchi qatori allergenni bartaraf etish va intranazal steroiddir. Vazokonstriktorlar besh yetti kundan oshmasligi kerak, aks holda medikamentoz rinit rivojlanadi. Mustaqil ta'lim: vazomotor va allergik rinitlarning zamonaviy profilaktikasi va parvarishi haqida tayyorlaning.",
+      "id": 8
+    }
+  ]
+}

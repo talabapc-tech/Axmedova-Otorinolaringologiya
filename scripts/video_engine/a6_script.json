@@ -1,0 +1,390 @@
+{
+  "module": "Otorinolaringologiya",
+  "spec": "50910302 • Hamshiralik ishi",
+  "teacher": "Axmedova Roxila",
+  "org": "Shahrisabz Abu Ali ibn Sino nomidagi jamoat salomatligi texnikumi",
+  "voice": "uz-UZ-MadinaNeural",
+  "rate": "-4%",
+  "slug": "a6",
+  "code": "A-6",
+  "type": "Amaliy",
+  "hours": "4 soat",
+  "title": "Halqum kasalliklarida parvarish",
+  "subtitle": "Paratonzillyar abssess, tonzillektomiyadan keyingi kuzatuv, yot jism va kuyish",
+  "slides": [
+    {
+      "layout": "hero",
+      "badge": "A-6 • AMALIY MASHG‘ULOT • 4 SOAT",
+      "title": "Halqum kasalliklarida hamshiralik ishi",
+      "subtitle": "Abssesslar, operatsiyaga tayyorgarlik, qon ketish nazorati va yot jism",
+      "diagram": "throat_hero",
+      "pills": [
+        "Abssess",
+        "Tayyorgarlik",
+        "Qon ketish",
+        "Yot jism"
+      ],
+      "narration": "Assalomu alaykum! Bugungi amaliy mashg'ulot halqum kasalliklari bilan og'rigan bemorlarni parvarishlashga bag'ishlanadi. Siz paratonzillyar va halqum orti abssessining belgilarini, adenotomiya va tonzillektomiyaga tayyorgarlikni, operatsiyadan keyingi kuzatuv va qon ketish belgilarini, shuningdek halqumdagi yot jism va kuyishda birinchi yordamni o'rganasiz.",
+      "fx": [
+        {
+          "type": "pulse",
+          "x": 320,
+          "y": 310,
+          "r": 118,
+          "grow": 170,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 0.45
+        }
+      ],
+      "tags": [
+        "Klinik keyslar",
+        "Parvarish"
+      ],
+      "id": 1
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "02 • PARATONZILLIT",
+      "title": "Paratonzillyar abssess",
+      "subtitle": "Anginaning xavfli asorati",
+      "diagram": "tonsils",
+      "cards": [
+        {
+          "num": "3–5 kun",
+          "accent": "amber",
+          "heading": "Anginadan keyin",
+          "text": "Yaxshilangandan so‘ng yana yomonlashadi: harorat va bir tomonlama og‘riq."
+        },
+        {
+          "num": "Trizm",
+          "accent": "rose",
+          "heading": "Og‘iz ochilmaydi",
+          "text": "Chaynov mushaklari spazmi; so‘lak yutolmaydi, ovoz yopiq."
+        },
+        {
+          "num": "Uvula",
+          "accent": "cyan",
+          "heading": "Sog‘lom tomonga siljiydi",
+          "text": "Tanglay yoyi bir tomonlama bo‘rtgan va qizargan."
+        }
+      ],
+      "narration": "Paratonzillyar abssess angina o'tgandan uch besh kun keyin, bemor yaxshilangandan so'ng yana yomonlashishi bilan boshlanadi. Bir tomonlama kuchli tomoq og'rig'i quloqqa tarqaladi, so'lak yutish qiyin, og'iz ochilmaydi, bu trizm, ovoz yopiq bo'ladi. Faringoskopiyada tanglay yoyi bir tomonlama bo'rtgan, uvula sog'lom tomonga siljigan. Davolash statsionarda: abssess ochiladi, antibiotik beriladi. Takroriy abssessda tonzillektomiya qilinadi.",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 316,
+          "y": 290,
+          "r": 60,
+          "color": [
+            251,
+            113,
+            133
+          ]
+        },
+        {
+          "type": "glow",
+          "x": 544,
+          "y": 290,
+          "r": 60,
+          "color": [
+            251,
+            113,
+            133
+          ]
+        }
+      ],
+      "mode": "abscess",
+      "caption": "Bir tomonlama abssess",
+      "id": 2
+    },
+    {
+      "layout": "pipeline",
+      "badge": "03 • OPERATSIYAGA TAYYORGARLIK",
+      "title": "Adenotomiya va tonzillektomiya",
+      "subtitle": "Tayyorgarlik bosqichlari",
+      "diagram": "signal_flow",
+      "steps": [
+        {
+          "num": "1",
+          "label": "Tushuntirish",
+          "sub": "Yozma rozilik"
+        },
+        {
+          "num": "2",
+          "label": "Tekshiruvlar",
+          "sub": "Qon, ivish, EKG"
+        },
+        {
+          "num": "3",
+          "label": "Ko‘rik",
+          "sub": "Anesteziolog"
+        },
+        {
+          "num": "4",
+          "label": "Och qoringa",
+          "sub": "Ovqat 6–8 soat"
+        },
+        {
+          "num": "5",
+          "label": "Operatsiya kuni",
+          "sub": "Protezsiz, ro‘yxat"
+        }
+      ],
+      "compare": [
+        {
+          "title": "Qarshi ko‘rsatma",
+          "accent": "cyan",
+          "desc": "O‘tkir infeksiya, qon kasalliklari, dekompensatsiyalangan surunkali kasalliklar; bolada oxirgi 3 haftada kasallik."
+        },
+        {
+          "title": "Bolalarda",
+          "accent": "indigo",
+          "desc": "Ota-onaga ruhiy tayyorgarlik va qo‘llab-quvvatlash; vaktsinatsiya kartasi tekshiriladi."
+        }
+      ],
+      "narration": "Adenotomiya yoki tonzillektomiyadan oldin bemor va ota-onasiga operatsiya tushuntiriladi va yozma rozilik olinadi. Umumiy qon va siydik tahlili, koagulogramma, qon guruhi va EKG topshiriladi, anesteziolog ko'rigi o'tkaziladi. Operatsiya kuni bemor och qoringa keladi, ovqat olti sakkiz soat oldin to'xtatiladi, protezlar va zargarlik buyumlari olinadi. O'tkir infeksiya va qon kasalliklari qarshi ko'rsatma hisoblanadi.",
+      "id": 3
+    },
+    {
+      "layout": "pipeline",
+      "badge": "04 • OPERATSIYADAN KEYIN",
+      "title": "Operatsiyadan keyingi parvarish",
+      "subtitle": "Dastlabki soatlar va qon ketish nazorati",
+      "diagram": "signal_flow",
+      "steps": [
+        {
+          "num": "1",
+          "label": "Yon holat",
+          "sub": "Tiklanish holati"
+        },
+        {
+          "num": "2",
+          "label": "Tupuk yutmaslik",
+          "sub": "Sochiqqa chiqarish"
+        },
+        {
+          "num": "3",
+          "label": "Kuzatuv",
+          "sub": "Nabz, bosim, nafas"
+        },
+        {
+          "num": "4",
+          "label": "Sovuq ichimlik",
+          "sub": "4–6 soatdan keyin"
+        },
+        {
+          "num": "5",
+          "label": "Yumshoq ovqat",
+          "sub": "Ertasi kuni"
+        }
+      ],
+      "compare": [
+        {
+          "title": "Qon ketish belgisi",
+          "accent": "cyan",
+          "desc": "Tez-tez yutinish, oqarish, nabz tezlashishi, qizil so‘lak — darhol shifokorni chaqiring."
+        },
+        {
+          "title": "Xavfli muddat",
+          "accent": "indigo",
+          "desc": "Birinchi 24 soat va 5–10-kunlar; aspirin va aspirinli dorilar qo‘llanmaydi."
+        }
+      ],
+      "narration": "Operatsiyadan keyin bemor yon holatda yotqiziladi. Tupukni yutmasdan sochiqqa chiqarishi tushuntiriladi, bu yashirin qon ketishni erta aniqlashga yordam beradi. Nabz, bosim va nafas dastlabki soatlarda tez tez o'lchanadi. To'rt olti soatdan keyin sovuq suyuqliklar, ertasi kuni yumshoq sovuq ovqat beriladi. Tez tez yutinish, oqarish, nabz tezlashishi va qizil so'lak qon ketish belgisi, darhol shifokorni chaqiring. Aspirin qo'llanmaydi.",
+      "id": 4
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "05 • HALQUM ORTI",
+      "title": "Halqum orti abssessi",
+      "subtitle": "Kichik bolalarda xavfli holat",
+      "diagram": "pharynx",
+      "cards": [
+        {
+          "num": "4–5 yosh",
+          "accent": "amber",
+          "heading": "Kimlarda",
+          "text": "Halqum orti bo‘shlig‘ida limfa tugunlari bor bolalarda."
+        },
+        {
+          "num": "Belgi",
+          "accent": "rose",
+          "heading": "Yutish va nafas",
+          "text": "Ovqatdan bosh tortish, majburiy bosh holati, shovqinli nafas."
+        },
+        {
+          "num": "Chora",
+          "accent": "cyan",
+          "heading": "Shoshilinch statsionar",
+          "text": "Bolani qo‘zg‘atmang, tik holatda saqlang, kislorod."
+        }
+      ],
+      "narration": "Halqum orti abssessi asosan to'rt besh yoshgacha bolalarda uchraydi, chunki halqum orti bo'shlig'ida limfa tugunlari bor. Belgilari: yutishning qiyinlashishi, ovqatdan bosh tortish, boshning majburiy holati, shovqinli nafas va harorat. Bu holat nafas yo'llari obstruksiyasi va mediastinit xavfi tufayli shoshilinch. Bolani qo'zg'atmasdan tik holatda ushlab, kislorod berib, statsionarga yuborish kerak.",
+      "fx": [
+        {
+          "type": "flow",
+          "pts": [
+            [
+              200,
+              255
+            ],
+            [
+              330,
+              250
+            ],
+            [
+              470,
+              236
+            ],
+            [
+              545,
+              300
+            ],
+            [
+              535,
+              400
+            ],
+            [
+              528,
+              515
+            ]
+          ],
+          "n": 6,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 0.28
+        }
+      ],
+      "tonsil": false,
+      "id": 5
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "06 • SHOSHILINCH YORDAM",
+      "title": "Yot jism va kuyish",
+      "subtitle": "Birinchi yordam qoidalari",
+      "diagram": "concept_map",
+      "cards": [
+        {
+          "num": "Yot jism",
+          "accent": "amber",
+          "heading": "Baliq suyagi",
+          "text": "Ovqat va ichimlik bermang; non bilan itarishga urinmang."
+        },
+        {
+          "num": "Kuyish",
+          "accent": "rose",
+          "heading": "Kislota, ishqor",
+          "text": "Qusdirmang, neytrallovchi bermang; toza suv bilan chaying."
+        },
+        {
+          "num": "Obstruksiya",
+          "accent": "cyan",
+          "heading": "Geymlix",
+          "text": "To‘liq bo‘g‘ilishda qorin bosimi usuli va tez yordam."
+        }
+      ],
+      "narration": "Halqumda yot jism, masalan baliq suyagi tiqilib qolsa, bemorni tinchlantiring, ovqat va ichimlik bermang, non bo'lagini yutishni tavsiya qilmang, chunki u yot jismni chuqurga itaradi. Bemorni shifokorga yuboring. Agar nafas yo'li to'liq bekilsa, Geymlix usuli qo'llanadi. Kimyoviy kuyishda bemorni qusdirmang va neytrallovchi bermang, og'izni toza suv bilan chayib, shoshilinch shifoxonaga yuboring.",
+      "fx": [
+        {
+          "type": "pulse",
+          "x": 430,
+          "y": 280,
+          "r": 86,
+          "grow": 60,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 0.5
+        }
+      ],
+      "center": "Halqum shoshilinch",
+      "nodes": [
+        {
+          "label": "Yot jism",
+          "sub": "ovqat/ichimlik yo‘q"
+        },
+        {
+          "label": "Kimyoviy kuyish",
+          "sub": "qusdirmang"
+        },
+        {
+          "label": "To‘liq obstruksiya",
+          "sub": "Geymlix"
+        },
+        {
+          "label": "Qon ketish",
+          "sub": "yon holat"
+        },
+        {
+          "label": "Abssess",
+          "sub": "shoshilinch"
+        }
+      ],
+      "id": 6
+    },
+    {
+      "layout": "clinical",
+      "badge": "07 • HAMSHIRALIK AMALIYOTI",
+      "title": "Hamshira uchun muhim qoidalar",
+      "subtitle": "Operatsiyadan keyingi nazorat",
+      "diagram": "clinical_cards",
+      "alerts": [
+        {
+          "icon": "bleed",
+          "accent": "rose",
+          "tag": "OPERATSIYADAN KEYINGI NAZORAT",
+          "heading": "Tez-tez yutinish — qon ketish!",
+          "text": "Uxlab yotganida ham tez-tez yutinish, nabz tezlashishi va oqarish yashirin qon ketishdan darak beradi.",
+          "foot": "Darhol shifokor"
+        },
+        {
+          "icon": "shield",
+          "accent": "amber",
+          "tag": "DORI",
+          "heading": "Aspirin berilmaydi",
+          "text": "Aspirin qon ketish xavfini oshiradi; og‘riq uchun shifokor buyurgan vositalar beriladi.",
+          "foot": "Sovuq ichimlik og‘riqni kamaytiradi"
+        },
+        {
+          "icon": "heart",
+          "accent": "cyan",
+          "tag": "OVQATLANISH",
+          "heading": "Sovuq va yumshoq",
+          "text": "Dastlabki kunlarda yogurt, pyure, muzqaymoq; achchiq, qattiq, issiq ovqat 1–2 hafta yo‘q.",
+          "foot": "Oq-sariq karash — me’yor"
+        }
+      ],
+      "narration": "Operatsiyadan keyingi nazoratda uchta qoida. Birinchi, bemor uxlab yotganida ham tez tez yutinsa, nabzi tezlashsa va rangi oqarsa, bu yashirin qon ketish belgisi, darhol shifokorni chaqiring. Ikkinchi, aspirin va aspirinli dorilar berilmaydi. Uchinchi, dastlabki kunlarda sovuq va yumshoq ovqat beriladi, achchiq, qattiq va issiq ovqat bir ikki hafta taqiqlanadi. Tomoqdagi oq sariq karash me'yoriy hodisa.",
+      "id": 7
+    },
+    {
+      "layout": "outro",
+      "badge": "08 • XULOSA VA TOPSHIRIQ",
+      "title": "Dars xulosasi va mustaqil ta’lim",
+      "subtitle": "Bilimlarni mustahkamlash uchun asosiy tayanch nuqtalar",
+      "diagram": "outro_rings",
+      "summary": [
+        "Paratonzillyar abssess: bir tomonlama og‘riq, trizm, uvula siljishi",
+        "Operatsiyadan keyin yon holat, tupukni sochiqqa chiqarish, qon ketish nazorati",
+        "Yot jism: ovqat va ichimlik yo‘q; kuyish: qusdirmang, neytrallovchi bermang"
+      ],
+      "homework": {
+        "label": "MUSTAQIL TA’LIM TOPSHIRIG‘I (1 SOAT)",
+        "topic": "Paratonzillyar abssessda bemorni parvarishlash va operatsiyadan keyingi kuzatuv",
+        "eval": "Baholash: klinik keys tahlili, parvarish standartlarini bajarish."
+      },
+      "narration": "Xulosa. Paratonzillyar abssessda bir tomonlama og'riq, trizm va uvula siljishi kuzatiladi. Operatsiyadan keyin bemor yon holatda yotadi, tupukni sochiqqa chiqaradi, tez tez yutinish qon ketish belgisi. Aspirin berilmaydi. Yot jism va kuyishda ovqat, ichimlik va neytrallovchi berilmaydi. Mustaqil ta'lim: paratonzillyar abssessda bemorni parvarishlash va operatsiyadan keyingi kuzatuv standartini yozing.",
+      "id": 8
+    }
+  ]
+}

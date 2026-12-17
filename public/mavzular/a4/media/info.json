@@ -1,0 +1,38 @@
+{
+ "slug": "a4",
+ "duration": 253.226,
+ "chapters": [
+  {
+   "time": 0,
+   "label": "Sinusitlarda hamshiralik parvarishi"
+  },
+  {
+   "time": 26,
+   "label": "Sinusit turlari va og‘riq joyi"
+  },
+  {
+   "time": 63,
+   "label": "Hamshiralik jarayoni"
+  },
+  {
+   "time": 95,
+   "label": "Burunga tomchi tomizish"
+  },
+  {
+   "time": 126,
+   "label": "Gaymor bo‘shlig‘i punksiyasi"
+  },
+  {
+   "time": 161,
+   "label": "Fizioterapiya va ingalyatsiya"
+  },
+  {
+   "time": 193,
+   "label": "Hamshira uchun muhim qoidalar"
+  },
+  {
+   "time": 222,
+   "label": "Dars xulosasi va mustaqil ta’lim"
+  }
+ ]
+}

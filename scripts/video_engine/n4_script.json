@@ -1,0 +1,435 @@
+{
+  "module": "Otorinolaringologiya",
+  "spec": "50910302 • Hamshiralik ishi",
+  "teacher": "Axmedova Roxila",
+  "org": "Shahrisabz Abu Ali ibn Sino nomidagi jamoat salomatligi texnikumi",
+  "voice": "uz-UZ-MadinaNeural",
+  "rate": "-4%",
+  "slug": "n4",
+  "code": "N-4",
+  "type": "Nazariy",
+  "hours": "2 soat",
+  "title": "Burun va yondosh bo‘shliqlar",
+  "subtitle": "Burunning tuzilishi, yondosh bo‘shliqlar va fiziologik vazifalari",
+  "slides": [
+    {
+      "layout": "hero",
+      "badge": "N-4 • NAZARIY MASHG‘ULOT • 2 SOAT",
+      "title": "Burun va yondosh bo‘shliqlar",
+      "subtitle": "Anatomiya, qon bilan ta’minlanish va fiziologik funksiyalar",
+      "diagram": "nose_hero",
+      "pills": [
+        "Tashqi burun",
+        "Chig‘anoqlar",
+        "4 juft sinus",
+        "Kisselbax"
+      ],
+      "narration": "Assalomu alaykum! Bugungi darsda burun va uning yondosh bo'shliqlarining tuzilishi va vazifalarini o'rganamiz. Tashqi burun, burun to'sig'i, chig'anoqlar va burun yo'llari, to'rt juft yondosh bo'shliq, qon bilan ta'minlanish, Kisselbax sohasi hamda burunning nafas olish, himoya, hid bilish va rezonator funksiyalari haqida gaplashamiz.",
+      "fx": [
+        {
+          "type": "pulse",
+          "x": 320,
+          "y": 310,
+          "r": 118,
+          "grow": 170,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 0.45
+        }
+      ],
+      "tags": [
+        "Burun + sinuslar",
+        "Anatomiya"
+      ],
+      "id": 1
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "02 • YONDOSH BO‘SHLIQLAR",
+      "title": "Burun yondosh bo‘shliqlari",
+      "subtitle": "To‘rt juft havo bo‘shlig‘i",
+      "diagram": "nose_sinus",
+      "cards": [
+        {
+          "num": "01",
+          "accent": "cyan",
+          "heading": "Gaymor (yuqori jag‘)",
+          "text": "Eng katta; teshigi yuqorida, shuning uchun yiring chiqishi qiyin."
+        },
+        {
+          "num": "02",
+          "accent": "blue",
+          "heading": "Peshona va g‘alvirsimon",
+          "text": "Peshona sinusi ko‘z usti yoyi ortida; g‘alvirsimon katakchalar ko‘z kosasi yonida."
+        },
+        {
+          "num": "03",
+          "accent": "indigo",
+          "heading": "Ponasimon bo‘shliq",
+          "text": "Yonida ko‘rish nervi, uyqu arteriyasi va gipofiz joylashgan."
+        }
+      ],
+      "narration": "Burun yondosh bo'shliqlari to'rt juft: yuqori jag' yoki gaymor, peshona, g'alvirsimon va ponasimon bo'shliqlar. Gaymor bo'shlig'i eng katta, uning teshigi yuqorida joylashgani uchun yiring chiqishi qiyin. Yuqori katta oziq tishlarning ildizlari gaymor tubiga yaqin, shuning uchun tish infeksiyasi sinusitga olib kelishi mumkin. Peshona bo'shlig'i ko'z usti yoyi ortida, g'alvirsimon katakchalar esa ko'z kosasi yonida joylashgan. Ponasimon bo'shliq yonida ko'rish nervi va uyqu arteriyasi bor.",
+      "fx": [
+        {
+          "type": "flow",
+          "pts": [
+            [
+              420,
+              232
+            ],
+            [
+              418,
+              330
+            ],
+            [
+              420,
+              432
+            ]
+          ],
+          "n": 4,
+          "color": [
+            103,
+            232,
+            249
+          ]
+        },
+        {
+          "type": "flow",
+          "pts": [
+            [
+              442,
+              232
+            ],
+            [
+              444,
+              330
+            ],
+            [
+              442,
+              432
+            ]
+          ],
+          "n": 4,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 0.3
+        }
+      ],
+      "id": 2
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "03 • CHIG‘ANOQ VA YO‘LLAR",
+      "title": "Chig‘anoqlar va burun yo‘llari",
+      "subtitle": "Har bir yo‘lga nima ochiladi",
+      "diagram": "concept_map",
+      "cards": [
+        {
+          "num": "Pastki",
+          "accent": "cyan",
+          "heading": "Pastki burun yo‘li",
+          "text": "Ko‘z yoshi-burun kanali ochiladi."
+        },
+        {
+          "num": "O‘rta",
+          "accent": "blue",
+          "heading": "O‘rta burun yo‘li",
+          "text": "Gaymor, peshona va old g‘alvirsimon katakchalar — osteomeatal kompleks."
+        },
+        {
+          "num": "Yuqori",
+          "accent": "indigo",
+          "heading": "Yuqori burun yo‘li",
+          "text": "Orqa g‘alvirsimon katakchalar ochiladi; hid sohasi shu yerda."
+        }
+      ],
+      "narration": "Burun bo'shlig'ining yon devorida uchta chig'anoq bor: pastki, o'rta va yuqori. Ular ostida burun yo'llari joylashgan. Pastki yo'lga ko'z yoshi burun kanali ochiladi. O'rta yo'lga gaymor, peshona bo'shliqlari va old g'alvirsimon katakchalar ochiladi, bu soha osteomeatal kompleks deyiladi va sinusitlarda juda muhim. Yuqori yo'lga orqa g'alvirsimon katakchalar ochiladi, yuqorida hid bilish sohasi joylashgan.",
+      "fx": [
+        {
+          "type": "pulse",
+          "x": 430,
+          "y": 280,
+          "r": 86,
+          "grow": 60,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 0.5
+        }
+      ],
+      "center": "Burun yo‘llari",
+      "nodes": [
+        {
+          "label": "Pastki yo‘l",
+          "sub": "ko‘z yoshi kanali"
+        },
+        {
+          "label": "O‘rta yo‘l",
+          "sub": "gaymor, peshona"
+        },
+        {
+          "label": "Yuqori yo‘l",
+          "sub": "orqa g‘alvirsimon"
+        },
+        {
+          "label": "Umumiy yo‘l",
+          "sub": "to‘siq oralig‘i"
+        },
+        {
+          "label": "Hid sohasi",
+          "sub": "yuqori chig‘anoq"
+        }
+      ],
+      "id": 3
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "04 • QON BILAN TA’MINLASH",
+      "title": "Qon bilan ta’minlanish va Kisselbax",
+      "subtitle": "Epistaksisning eng ko‘p manbai",
+      "diagram": "nose_septum",
+      "cards": [
+        {
+          "num": "90%",
+          "accent": "amber",
+          "heading": "Kisselbax sohasi",
+          "text": "To‘siqning old-pastki qismi: qon ketishlarning taxminan 90 foizi shu yerdan."
+        },
+        {
+          "num": "Orqa",
+          "accent": "blue",
+          "heading": "Vudruf chigali",
+          "text": "Orqa qon ketish og‘irroq; tomoqqa oqib tushadi."
+        },
+        {
+          "num": "Tomir",
+          "accent": "indigo",
+          "heading": "Ikki arteriya tizimi",
+          "text": "Tashqi va ichki uyqu arteriyalari tarmoqlari anastomoz hosil qiladi."
+        }
+      ],
+      "narration": "Burun ikki arteriya tizimidan qon oladi: tashqi uyqu arteriyasidan sfenopalatina arteriya orqali, ichki uyqu arteriyasidan esa g'alvirsimon arteriyalar orqali. Burun to'sig'ining old pastki qismida bu tomirlar zich chigal hosil qiladi, uni Kisselbax sohasi deyiladi. Burundan qon ketishlarning taxminan to'qson foizi shu sohadan boshlanadi. Orqa qon ketish Vudruf chigalidan bo'lib, og'irroq kechadi va ko'pincha keksalarda uchraydi.",
+      "fx": [
+        {
+          "type": "pulse",
+          "x": 262,
+          "y": 326,
+          "r": 30,
+          "grow": 46,
+          "color": [
+            251,
+            113,
+            133
+          ]
+        },
+        {
+          "type": "glow",
+          "x": 600,
+          "y": 300,
+          "r": 30,
+          "color": [
+            251,
+            191,
+            36
+          ]
+        }
+      ],
+      "id": 4
+    },
+    {
+      "layout": "split_metrics",
+      "badge": "05 • FIZIOLOGIYA",
+      "title": "Burunning fiziologik vazifalari",
+      "subtitle": "Nafas, himoya, hid va rezonator",
+      "diagram": "nose_sinus",
+      "metrics": [
+        {
+          "value": "32–34°",
+          "label": "Havo burunda shu haroratgacha isiydi",
+          "accent": "cyan"
+        },
+        {
+          "value": "70–80%",
+          "label": "Namlik darajasigacha namlanadi",
+          "accent": "blue"
+        }
+      ],
+      "cards": [
+        {
+          "num": "Himoya",
+          "accent": "cyan",
+          "heading": "Mukotsiliar klirens",
+          "text": "Kiprikchalar shilliqni choana tomon suradi, chang va mikroblar tozalanadi."
+        },
+        {
+          "num": "Hid",
+          "accent": "amber",
+          "heading": "Hid va rezonans",
+          "text": "Hid retseptorlari yuqori yo‘lda; sinuslar ovoz tembrini hosil qiladi."
+        }
+      ],
+      "narration": "Burunning to'rt asosiy vazifasi bor. Nafas olish vazifasida havo burun orqali o'tadi. Himoya vazifasida havo o'ttiz ikki, o'ttiz to'rt darajagacha isiydi, yetmish, sakson foizgacha namlanadi va chang bilan mikroblardan tozalanadi. Kiprikchali epiteliy shilliqni choana tomon suradi, bu mukotsiliar klirens. Hid bilish retseptorlari yuqori burun yo'lida joylashgan. Rezonator vazifasida burun va sinuslar ovoz tembrini hosil qiladi.",
+      "fx": [
+        {
+          "type": "flow",
+          "pts": [
+            [
+              420,
+              232
+            ],
+            [
+              418,
+              330
+            ],
+            [
+              420,
+              432
+            ]
+          ],
+          "n": 4,
+          "color": [
+            103,
+            232,
+            249
+          ]
+        },
+        {
+          "type": "flow",
+          "pts": [
+            [
+              442,
+              232
+            ],
+            [
+              444,
+              330
+            ],
+            [
+              442,
+              432
+            ]
+          ],
+          "n": 4,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 0.3
+        }
+      ],
+      "id": 5
+    },
+    {
+      "layout": "pipeline",
+      "badge": "06 • HAVO YO‘LI",
+      "title": "Havo burun orqali qanday o‘tadi",
+      "subtitle": "Nafas olishdan halqumgacha besh bosqich",
+      "diagram": "signal_flow",
+      "steps": [
+        {
+          "num": "1",
+          "label": "Burun dahlizi",
+          "sub": "Qillar chang tutadi"
+        },
+        {
+          "num": "2",
+          "label": "Chig‘anoqlar",
+          "sub": "Isitish va namlash"
+        },
+        {
+          "num": "3",
+          "label": "Kiprikchali epiteliy",
+          "sub": "Shilliq bilan tozalash"
+        },
+        {
+          "num": "4",
+          "label": "Hid sohasi",
+          "sub": "Yuqori yo‘lda retseptorlar"
+        },
+        {
+          "num": "5",
+          "label": "Choana",
+          "sub": "Halqumga o‘tish"
+        }
+      ],
+      "compare": [
+        {
+          "title": "Tekshirish usullari",
+          "accent": "cyan",
+          "desc": "Old rinoskopiya burun ko‘zgusi bilan; orqa rinoskopiya va endoskopiya choana va burun-halqumni, KT esa sinuslarni aniq ko‘rsatadi."
+        },
+        {
+          "title": "Rinomanometriya",
+          "accent": "indigo",
+          "desc": "Burun nafasi qarshiligini o‘lchaydi; olfaktometriya hid bilishni baholaydi."
+        }
+      ],
+      "narration": "Havo burunga kirganda avval burun dahlizidagi qillar yirik changni tutadi. Chig'anoqlarda havo isiydi va namlanadi, kiprikchali epiteliy shilliq bilan mikroblar va changni tozalaydi. Yuqori yo'lda hid retseptorlari hidni qabul qiladi, so'ngra havo choana orqali halqumga o'tadi. Burunni tekshirishda old rinoskopiya burun ko'zgusi bilan o'tkaziladi, orqa rinoskopiya va endoskopiya choanalarni, kompyuter tomografiyasi esa sinuslarni aniq ko'rsatadi.",
+      "id": 6
+    },
+    {
+      "layout": "clinical",
+      "badge": "07 • HAMSHIRALIK AMALIYOTI",
+      "title": "Hamshira uchun muhim nuqtalar",
+      "subtitle": "Burun anatomiyasidan klinik xulosalar",
+      "diagram": "clinical_cards",
+      "alerts": [
+        {
+          "icon": "bleed",
+          "accent": "rose",
+          "tag": "KISSELBAX",
+          "heading": "Epistaksisda qanotlarni bosing",
+          "text": "Burun qanotlarini to‘siqqa 10–15 daqiqa bosing, boshni OLDINGA egdiring.",
+          "foot": "Boshni orqaga tashlamang"
+        },
+        {
+          "icon": "alert",
+          "accent": "rose",
+          "tag": "XAVFLI UCHBURCHAK",
+          "heading": "Furunkulni siqmang",
+          "text": "Yuz venalarida klapan yo‘q va ular kavernoz sinus bilan bog‘langan: siqish tromboz va sepsisga olib keladi.",
+          "foot": "Isitma + ko‘z shishi — shoshilinch"
+        },
+        {
+          "icon": "drop",
+          "accent": "amber",
+          "tag": "BOLALAR",
+          "heading": "Burun yo‘llari tor",
+          "text": "Chaqaloqda burun bitishi emishni qiyinlashtiradi; izotonik eritma va yumshoq tozalash.",
+          "foot": "Vazokonstriktor faqat shifokor buyrug‘i bilan"
+        }
+      ],
+      "narration": "Burun anatomiyasi hamshira uchun amaliy ahamiyatga ega. Burundan qon ketganda burun qanotlari o'n besh daqiqa bosiladi va bosh oldinga egiladi, chunki qon ko'pincha Kisselbax sohasidan keladi. Burun furunkulini hech qachon siqmang, chunki infeksiya venalar orqali kavernoz sinusga o'tishi mumkin. Chaqaloqlarda burun yo'llari tor, burun bitishi emishni qiyinlashtiradi, shuning uchun burunni izotonik eritma bilan yumshatib, ehtiyotkorlik bilan tozalang.",
+      "id": 7
+    },
+    {
+      "layout": "outro",
+      "badge": "08 • XULOSA VA TOPSHIRIQ",
+      "title": "Dars xulosasi va mustaqil ta’lim",
+      "subtitle": "Bilimlarni mustahkamlash uchun asosiy tayanch nuqtalar",
+      "diagram": "outro_rings",
+      "summary": [
+        "4 juft yondosh bo‘shliq: gaymor, peshona, g‘alvirsimon, ponasimon",
+        "O‘rta burun yo‘li — osteomeatal kompleks; Kisselbax — qon ketishning 90% i",
+        "Burun havoni isitadi, namlaydi, tozalaydi; hid va ovoz rezonansini ta’minlaydi"
+      ],
+      "homework": {
+        "label": "MUSTAQIL TA’LIM TOPSHIRIG‘I (1 SOAT)",
+        "topic": "Burun bo‘shlig‘ining himoya, nafas olish va hid bilish funksiyalarining ahamiyati",
+        "eval": "Baholash: og‘zaki so‘rov, klaster va «Bumerang» interfaol usuli."
+      },
+      "narration": "Xulosa. Burunda to'rt juft yondosh bo'shliq bor. O'rta burun yo'li osteomeatal kompleks hisoblanadi. Kisselbax sohasi burundan qon ketishlarning to'qson foizi manbaidir. Burun havoni isitadi, namlaydi va tozalaydi, hid va ovoz rezonansini ta'minlaydi. Mustaqil ta'lim sifatida burun bo'shlig'ining himoya, nafas olish va hid bilish funksiyalari ahamiyatini yozing.",
+      "id": 8
+    }
+  ]
+}

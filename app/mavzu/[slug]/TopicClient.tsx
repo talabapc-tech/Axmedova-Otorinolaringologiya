@@ -7,6 +7,28 @@ import { useApp } from "@/components/AppContext";
 import { VideoCard } from "@/components/VideoCard";
 import { QuizWidget } from "@/components/QuizWidget";
 
+function CaseCard({ cs, t }: { cs: import("@/lib/data").CaseBlock; t: (s: string) => string }) {
+  const [open, setOpen] = useState(false);
+  return (
+    <article className="lg-card" style={{ padding: 22, display: "flex", flexDirection: "column", gap: 10 }}>
+      <span className="badge rose" style={{ alignSelf: "flex-start" }}>{t("VAZIYATLI MASALA")}</span>
+      <h3 style={{ fontSize: 18 }}>{t(cs.title)}</h3>
+      <p style={{ color: "var(--ink-soft)" }}>{t(cs.scenario)}</p>
+      <ol style={{ margin: 0, paddingLeft: 22, color: "var(--ink)", display: "flex", flexDirection: "column", gap: 4 }}>
+        {cs.questions.map((q, i) => <li key={i}>{t(q)}</li>)}
+      </ol>
+      <button type="button" className="pill-btn" style={{ alignSelf: "flex-start" }} onClick={() => setOpen((o) => !o)}>
+        {open ? t("Javobni yashirish") : t("Javobni ko‘rish")}
+      </button>
+      {open && (
+        <div style={{ padding: 14, borderRadius: 14, background: "var(--ok-tint)", fontSize: 14.5 }}>
+          <strong>{t("Javob:")}</strong> {t(cs.answer)}
+        </div>
+      )}
+    </article>
+  );
+}
+
 export function TopicClient({ slug }: { slug: string }) {
   const { t, done, toggleDone } = useApp();
   const idx = TOPICS.findIndex((x) => x.slug === slug);
@@ -90,6 +112,32 @@ export function TopicClient({ slug }: { slug: string }) {
               )}
             </article>
           ))}
+
+          {topic.tables?.map((tb, i) => (
+            <article key={`tb${i}`} className="lg-card" style={{ padding: 22, display: "flex", flexDirection: "column", gap: 12 }}>
+              <h3 style={{ fontSize: 18 }}>📊 {t(tb.title)}</h3>
+              <div style={{ overflowX: "auto" }}>
+                <table style={{ width: "100%", borderCollapse: "collapse", fontSize: 14 }}>
+                  <thead>
+                    <tr>
+                      {tb.head.map((h, k) => (
+                        <th key={k} style={{ textAlign: "left", padding: "10px 12px", borderBottom: "2px solid var(--accent)", color: "var(--accent)", whiteSpace: "nowrap" }}>{t(h)}</th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {tb.rows.map((r, k) => (
+                      <tr key={k}>
+                        {r.map((c, m) => (
+                          <td key={m} style={{ padding: "9px 12px", borderBottom: "1px solid var(--glass-line)", color: m === 0 ? "var(--ink)" : "var(--ink-soft)", fontWeight: m === 0 ? 700 : 400, verticalAlign: "top" }}>{t(c)}</td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </article>
+          ))}
         </div>
       )}
 
@@ -104,6 +152,34 @@ export function TopicClient({ slug }: { slug: string }) {
               </div>
             ))}
           </div>
+
+          {topic.algorithms?.map((al, i) => (
+            <article key={`al${i}`} className="lg-card" style={{ padding: 22, display: "flex", flexDirection: "column", gap: 12 }}>
+              <span className="badge" style={{ alignSelf: "flex-start" }}>{t("ALGORITM")}</span>
+              <h3 style={{ fontSize: 19 }}>{t(al.title)}</h3>
+              <ol style={{ margin: 0, paddingLeft: 22, display: "flex", flexDirection: "column", gap: 7, color: "var(--ink-soft)" }}>
+                {al.steps.map((st, k) => <li key={k}>{t(st)}</li>)}
+              </ol>
+              {al.note && (
+                <div style={{ padding: 12, borderRadius: 14, background: "var(--amber-tint)", fontSize: 14 }}>
+                  <strong>{t("Eslatma:")}</strong> {t(al.note)}
+                </div>
+              )}
+            </article>
+          ))}
+
+          {topic.cases?.map((cs, i) => (
+            <CaseCard key={`cs${i}`} cs={cs} t={t} />
+          ))}
+
+          {topic.selfStudy && topic.selfStudy.length > 0 && (
+            <div className="lg-soft" style={{ padding: 22 }}>
+              <h3 style={{ fontSize: 18, marginBottom: 10 }}>📝 {t("Mustaqil ta’lim uchun yo‘riqnoma")}</h3>
+              <ul style={{ margin: 0, paddingLeft: 20, display: "flex", flexDirection: "column", gap: 6, color: "var(--ink-soft)" }}>
+                {topic.selfStudy.map((x, k) => <li key={k}>{t(x)}</li>)}
+              </ul>
+            </div>
+          )}
 
           <div className="lg-card" style={{ padding: 24, display: "flex", flexDirection: "column", gap: 10 }}>
             <span className="badge amber" style={{ alignSelf: "flex-start" }}>

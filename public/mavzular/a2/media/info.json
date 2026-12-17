@@ -1,0 +1,38 @@
+{
+ "slug": "a2",
+ "duration": 248.09,
+ "chapters": [
+  {
+   "time": 0,
+   "label": "Quloq kasalliklarida hamshiralik ishi"
+  },
+  {
+   "time": 21,
+   "label": "Quloqqa dori tomizish"
+  },
+  {
+   "time": 53,
+   "label": "Tomchi tomizish algoritmi"
+  },
+  {
+   "time": 89,
+   "label": "Isituvchi yarim spirtli kompress"
+  },
+  {
+   "time": 123,
+   "label": "Oltingugurt tiqinini yuvish"
+  },
+  {
+   "time": 159,
+   "label": "Parda perforatsiyasida cheklovlar"
+  },
+  {
+   "time": 187,
+   "label": "Shoshilinch holatlar"
+  },
+  {
+   "time": 217,
+   "label": "Dars xulosasi va mustaqil ta’lim"
+  }
+ ]
+}

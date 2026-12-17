@@ -1,0 +1,385 @@
+{
+  "module": "Otorinolaringologiya",
+  "spec": "50910302 • Hamshiralik ishi",
+  "teacher": "Axmedova Roxila",
+  "org": "Shahrisabz Abu Ali ibn Sino nomidagi jamoat salomatligi texnikumi",
+  "voice": "uz-UZ-MadinaNeural",
+  "rate": "-4%",
+  "slug": "a3",
+  "code": "A-3",
+  "type": "Amaliy",
+  "hours": "4 soat",
+  "title": "Burun kasalliklari va epistaksis",
+  "subtitle": "Furunkul, saramas, epistaksis birinchi yordam va oldingi tamponada",
+  "slides": [
+    {
+      "layout": "hero",
+      "badge": "A-3 • AMALIY MASHG‘ULOT • 4 SOAT",
+      "title": "Epistaksis va burun kasalliklari",
+      "subtitle": "Burun furunkuli, saramas, qon ketishida birinchi yordam va tamponada",
+      "diagram": "nose_hero",
+      "pills": [
+        "Furunkul",
+        "Epistaksis",
+        "Birinchi yordam",
+        "Tamponada"
+      ],
+      "narration": "Assalomu alaykum! Bugungi amaliy mashg'ulot burun kasalliklari va ularda hamshiralik ishiga bag'ishlanadi. Siz old rinoskopiyani, burun furunkuli va saramasi parvarishini, burundan qon ketganda shoshilinch birinchi yordamni va oldingi tamponada bilan bog'liq hamshira vazifalarini o'rganasiz.",
+      "fx": [
+        {
+          "type": "pulse",
+          "x": 320,
+          "y": 310,
+          "r": 118,
+          "grow": 170,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 0.45
+        }
+      ],
+      "tags": [
+        "Shoshilinch yordam",
+        "Amaliyot"
+      ],
+      "id": 1
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "02 • EPISTAKSIS",
+      "title": "Epistaksis: manbalar",
+      "subtitle": "Kisselbax va Vudruf sohalari",
+      "diagram": "nose_septum",
+      "cards": [
+        {
+          "num": "90%",
+          "accent": "rose",
+          "heading": "Old qon ketish",
+          "text": "Kisselbax sohasi; ko‘pincha bosish bilan to‘xtaydi."
+        },
+        {
+          "num": "Orqa",
+          "accent": "amber",
+          "heading": "Vudruf chigali",
+          "text": "Tomoqqa oqadi; keksalarda, gipertoniyada; tamponada kerak bo‘lishi mumkin."
+        },
+        {
+          "num": "Sabab",
+          "accent": "blue",
+          "heading": "Mahalliy va umumiy",
+          "text": "Jarohat, quruq havo, gipertoniya, antikoagulyantlar, qon kasalliklari."
+        }
+      ],
+      "narration": "Epistaksis burundan qon ketishi bo'lib, mustaqil kasallik emas, belgi. Eng ko'p, taxminan to'qson foiz, old qon ketish Kisselbax sohasidan boshlanadi, u ko'pincha bosish bilan to'xtaydi. Orqa qon ketish Vudruf chigalidan bo'lib, qon tomoqqa oqadi, keksalarda va gipertoniyada uchraydi, ko'pincha tamponada talab qiladi. Sabablar: jarohat, barmoq bilan kavlash, quruq havo, gipertoniya, antikoagulyantlar va qon kasalliklari.",
+      "fx": [
+        {
+          "type": "pulse",
+          "x": 262,
+          "y": 326,
+          "r": 30,
+          "grow": 46,
+          "color": [
+            251,
+            113,
+            133
+          ]
+        },
+        {
+          "type": "glow",
+          "x": 600,
+          "y": 300,
+          "r": 30,
+          "color": [
+            251,
+            191,
+            36
+          ]
+        }
+      ],
+      "id": 2
+    },
+    {
+      "layout": "pipeline",
+      "badge": "03 • BIRINCHI YORDAM",
+      "title": "Epistaksisda birinchi yordam",
+      "subtitle": "Shoshilinch algoritm",
+      "diagram": "signal_flow",
+      "steps": [
+        {
+          "num": "1",
+          "label": "Tinchlantirish",
+          "sub": "O‘tirg‘izish"
+        },
+        {
+          "num": "2",
+          "label": "Bosh oldinga",
+          "sub": "Orqaga tashlamang"
+        },
+        {
+          "num": "3",
+          "label": "Qanotlarni bosish",
+          "sub": "10–15 daqiqa"
+        },
+        {
+          "num": "4",
+          "label": "Sovuq",
+          "sub": "Burun va qanshar"
+        },
+        {
+          "num": "5",
+          "label": "Nazorat",
+          "sub": "Bosim, nabz"
+        }
+      ],
+      "compare": [
+        {
+          "title": "Qon yutmaslik",
+          "accent": "cyan",
+          "desc": "Og‘izga tushgan qon yutilmaydi, tupuriladi: qusish va aspiratsiya xavfi kamayadi."
+        },
+        {
+          "title": "Qachon shifokor",
+          "accent": "indigo",
+          "desc": "15–20 daqiqada to‘xtamasa, ko‘p qon yo‘qotilsa, bemor oqarib nabz tezlashsa — tez yordam."
+        }
+      ],
+      "narration": "Epistaksisda birinchi yordam. Bemorni tinchlantirib o'tqazing, boshini oldinga egdiring, hech qachon orqaga tashlamang va yotqizmang. Burun qanotlarini to'siqqa to'xtovsiz o'n besh daqiqa bosib turing, burun va qansharga sovuq qo'ying. Og'izga tushgan qonni yutmay tupurib turishni tushuntiring. Bosim va nabzni o'lchang. Agar qon o'n besh yigirma daqiqada to'xtamasa yoki ko'p qon yo'qotilgan bo'lsa, shifokor yoki tez yordamni chaqiring.",
+      "id": 3
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "04 • FURUNKUL",
+      "title": "Burun furunkuli va xavfli uchburchak",
+      "subtitle": "Asoratlar zanjiri",
+      "diagram": "concept_map",
+      "cards": [
+        {
+          "num": "Siqmang",
+          "accent": "rose",
+          "heading": "Taqiqlangan",
+          "text": "Furunkulni siqish va bosish infeksiyani tarqatadi."
+        },
+        {
+          "num": "Venalar",
+          "accent": "amber",
+          "heading": "Klapansiz venalar",
+          "text": "Burchak venasi orqali kavernoz sinus bilan bog‘langan."
+        },
+        {
+          "num": "Alomat",
+          "accent": "cyan",
+          "heading": "Xavfli belgilar",
+          "text": "Isitma, kuchli bosh og‘rig‘i, ko‘z qovog‘i shishi — shoshilinch."
+        }
+      ],
+      "narration": "Burun furunkuli soch follikulasining yiringli yallig'lanishi. Burun va yuqori lab sohasi xavfli uchburchak hisoblanadi, chunki yuz venalarida klapan yo'q va ular burchak venasi orqali ko'z kosasi va kavernoz sinus bilan bog'langan. Furunkulni siqish, bosish yoki qizdirish infeksiyani kavernoz sinusga o'tkazib, tromboz, meningit va sepsisga olib kelishi mumkin. Isitma, kuchli bosh og'rig'i va ko'z qovog'ining shishishi shoshilinch gospitalizatsiya belgisi.",
+      "fx": [
+        {
+          "type": "pulse",
+          "x": 430,
+          "y": 280,
+          "r": 86,
+          "grow": 60,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 0.5
+        }
+      ],
+      "center": "Burun furunkuli",
+      "nodes": [
+        {
+          "label": "Burchak venasi",
+          "sub": "klapansiz"
+        },
+        {
+          "label": "Kavernoz sinus",
+          "sub": "tromboz"
+        },
+        {
+          "label": "Ko‘z kosasi",
+          "sub": "abssess"
+        },
+        {
+          "label": "Meningit",
+          "sub": "miya pardasi"
+        },
+        {
+          "label": "Sepsis",
+          "sub": "hayot uchun xavf"
+        },
+        {
+          "label": "Siqish",
+          "sub": "TAQIQLANADI"
+        }
+      ],
+      "id": 4
+    },
+    {
+      "layout": "pipeline",
+      "badge": "05 • TAMPONADA",
+      "title": "Oldingi burun tamponadasi",
+      "subtitle": "Shifokor bajaradi, hamshira tayyorlaydi va kuzatadi",
+      "diagram": "signal_flow",
+      "steps": [
+        {
+          "num": "1",
+          "label": "Tayyorgarlik",
+          "sub": "Steril asboblar, doka"
+        },
+        {
+          "num": "2",
+          "label": "Tozalash",
+          "sub": "Qon va ivigan massa"
+        },
+        {
+          "num": "3",
+          "label": "Anesteziya",
+          "sub": "Vazokonstriktor, anestetik"
+        },
+        {
+          "num": "4",
+          "label": "Tampon",
+          "sub": "Qavat-qavat, zich"
+        },
+        {
+          "num": "5",
+          "label": "Kuzatuv",
+          "sub": "Tomoq, nafas, harorat"
+        }
+      ],
+      "compare": [
+        {
+          "title": "Muddat",
+          "accent": "cyan",
+          "desc": "Tampon 24–48 soat qoldiriladi, antibiotik profilaktikasi shifokor buyrug‘i bilan; olishdan oldin namlab yumshatiladi."
+        },
+        {
+          "title": "Orqa tamponada",
+          "accent": "indigo",
+          "desc": "Kasalxonada, shifokor tomonidan; kislorod saturatsiyasi, nabz va bosim monitoringi."
+        }
+      ],
+      "narration": "Oldingi burun tamponadasi qon oddiy usullar bilan to'xtamaganda shifokor tomonidan bajariladi. Hamshira steril asboblar, doka lentasi, vazokonstriktor va anestetikni tayyorlaydi, bemorni o'tqazib tomog'iga qon oqayotganini kuzatadi. Doka lentasi qavatma qavat, pastdan yuqoriga zich joylashtiriladi. Tampon yigirma to'rt qirq sakkiz soat qoldiriladi, antibiotik profilaktikasi shifokor buyrug'i bilan o'tkaziladi. Orqa tamponada faqat kasalxonada va monitoring ostida bajariladi.",
+      "id": 5
+    },
+    {
+      "layout": "split_metrics",
+      "badge": "06 • KUZATUV",
+      "title": "Tamponadadan keyingi kuzatuv",
+      "subtitle": "Hamshira nimani kuzatadi",
+      "diagram": "nose_septum",
+      "metrics": [
+        {
+          "value": "24–48 s",
+          "label": "Tampon muddati",
+          "accent": "cyan"
+        },
+        {
+          "value": "10–15 daq",
+          "label": "Qanotlarni to‘xtovsiz bosish",
+          "accent": "blue"
+        }
+      ],
+      "cards": [
+        {
+          "num": "Belgi",
+          "accent": "amber",
+          "heading": "Tomoqqa qon",
+          "text": "Tez-tez yutinish — orqa qon ketish belgisi."
+        },
+        {
+          "num": "Parvarish",
+          "accent": "cyan",
+          "heading": "Og‘iz bilan nafas",
+          "text": "Lab va og‘izni namlang; tamponni ushlamaslikni tushuntiring."
+        }
+      ],
+      "narration": "Tamponadadan keyin hamshira bemorni diqqat bilan kuzatadi. Tomoq orqasiga qon oqib tushishi, tez-tez yutinish va qusish orqa qon ketish belgisi bo'lishi mumkin. Bemor og'iz orqali nafas oladi, shuning uchun lab va og'iz namlab turiladi. Harorat, bosim, nabz va nafas muntazam o'lchanadi. Bemorga tamponni qo'l bilan ushlamaslik va burunni chayqamaslik tushuntiriladi. Tampon olingandan keyin ham bir ikki soat kuzatuv davom etadi.",
+      "fx": [
+        {
+          "type": "pulse",
+          "x": 262,
+          "y": 326,
+          "r": 30,
+          "grow": 46,
+          "color": [
+            251,
+            113,
+            133
+          ]
+        },
+        {
+          "type": "glow",
+          "x": 600,
+          "y": 300,
+          "r": 30,
+          "color": [
+            251,
+            191,
+            36
+          ]
+        }
+      ],
+      "id": 6
+    },
+    {
+      "layout": "clinical",
+      "badge": "07 • HAMSHIRALIK AMALIYOTI",
+      "title": "Hamshira uchun muhim qoidalar",
+      "subtitle": "Burun kasalliklarida xavfsizlik",
+      "diagram": "clinical_cards",
+      "alerts": [
+        {
+          "icon": "bleed",
+          "accent": "rose",
+          "tag": "SHOSHILINCH YORDAM",
+          "heading": "Boshni orqaga tashlamang!",
+          "text": "Bosh har doim OLDINGA egiladi; qanotlarni to‘xtovsiz 10–15 daqiqa bosing.",
+          "foot": "Furunkulni siqish — taqiqlangan"
+        },
+        {
+          "icon": "alert",
+          "accent": "amber",
+          "tag": "KUZATUV",
+          "heading": "Tomoqqa oqayotgan qon",
+          "text": "Burun oldi quruq-u, bemor yutinsa va tomoqda qon ko‘rinsa — orqa qon ketish: shoshilinch.",
+          "foot": "Bosim va nabzni o‘lchang"
+        },
+        {
+          "icon": "shield",
+          "accent": "rose",
+          "tag": "BATAREYA",
+          "heading": "Burundagi batareya yoki magnit",
+          "text": "Bir necha soatda to‘qimani kuydirishi mumkin: bolani darhol LOR shifokoriga yuboring.",
+          "foot": "O‘zi olishga urinmang"
+        }
+      ],
+      "narration": "Burun kasalliklarida uchta muhim qoida. Birinchi, qon ketganda bosh doim oldinga egiladi, hech qachon orqaga tashlanmaydi. Ikkinchi, tomoqqa qon oqib tushayotgan va bemor tez yutinayotgan bo'lsa, bu orqa qon ketish belgisi, shoshilinch shifokor kerak. Uchinchi, bolaning burnidagi tugma batareya yoki magnit bir necha soatda to'qimani kuydirishi mumkin, shuning uchun uni darhol shifokorga yuboring.",
+      "id": 7
+    },
+    {
+      "layout": "outro",
+      "badge": "08 • XULOSA VA TOPSHIRIQ",
+      "title": "Dars xulosasi va mustaqil ta’lim",
+      "subtitle": "Bilimlarni mustahkamlash uchun asosiy tayanch nuqtalar",
+      "diagram": "outro_rings",
+      "summary": [
+        "Epistaksis: bosh oldinga, qanotlarni 10–15 daqiqa bosish, sovuq, qonni tupurish",
+        "Burun furunkulini siqish — kavernoz sinus trombozi va sepsis xavfi",
+        "Oldingi tampon 24–48 soat; tomoqqa qon oqishi — shoshilinch belgi"
+      ],
+      "homework": {
+        "label": "MUSTAQIL TA’LIM TOPSHIRIG‘I (2 SOAT)",
+        "topic": "Burundan qon ketganda (epistaksis) shoshilinch birinchi tibbiy yordam ko‘rsatish va oldingi tamponada",
+        "eval": "Baholash: shoshilinch yordam ko‘nikmasini baholash, rinoskopiya texnikasi."
+      },
+      "narration": "Xulosa. Epistaksisda bemor o'tqaziladi, bosh oldinga egiladi, burun qanotlari o'n besh daqiqa bosiladi va sovuq qo'yiladi. Burun furunkulini siqish kavernoz sinus trombozi va sepsis xavfini tug'diradi. Oldingi tampon yigirma to'rt qirq sakkiz soat qoldiriladi, tomoqqa qon oqishi esa shoshilinch belgi. Mustaqil ta'lim: epistaksisda birinchi yordam va oldingi tamponada bo'yicha algoritm tayyorlang.",
+      "id": 8
+    }
+  ]
+}

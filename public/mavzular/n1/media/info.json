@@ -1,0 +1,38 @@
+{
+ "slug": "n1",
+ "duration": 271.586,
+ "chapters": [
+  {
+   "time": 0,
+   "label": "Otorinolaringologiya fani"
+  },
+  {
+   "time": 30,
+   "label": "Fanning predmeti va klinik bo‘limlari"
+  },
+  {
+   "time": 66,
+   "label": "Qadimgi dunyo tibbiyoti"
+  },
+  {
+   "time": 99,
+   "label": "Abu Ali ibn Sino va «Tib qonunlari»"
+  },
+  {
+   "time": 133,
+   "label": "Yangi davr kashfiyotlari"
+  },
+  {
+   "time": 171,
+   "label": "O‘zbekistonda LOR xizmatining rivojlanishi"
+  },
+  {
+   "time": 205,
+   "label": "LOR bo‘limida hamshira va xavfsizlik"
+  },
+  {
+   "time": 238,
+   "label": "Dars xulosasi va mustaqil ta’lim"
+  }
+ ]
+}

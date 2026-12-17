@@ -1130,6 +1130,7 @@ function svgInnerEar(t) {
 
 function clinicalIconSvg(kind, t) {
   const pulse = 0.5 + 0.5 * Math.sin(t * 5);
+  if (window.extraIcon) { const r = window.extraIcon(kind, t); if (r) return r; }
   if (kind === "otoscopy") {
     return `<svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#7ee8fa" stroke-width="2.2" stroke-linecap="round">
       <path d="M6 10a6 6 0 1 1 12 0c0 4-3 5-3 8a3 3 0 0 1-5.5 1.6"/>
@@ -1407,12 +1408,10 @@ window.renderFrame = function(frameIdx) {
       chip.style.opacity = clamp(p, 0, 1).toFixed(3);
       chip.style.transform = `translateY(${((1 - p) * 14).toFixed(2)}px)`;
     });
-    document.getElementById("heroRight").innerHTML = svgEarHero(localT);
+    document.getElementById("heroRight").innerHTML = window.heroSvg(slide.diagram, localT, slide);
   } else if (slide.layout === "split_diagram") {
     const dBox = document.getElementById("diagBox");
-    if (slide.diagram === "ear_overview") dBox.innerHTML = svgEarOverview(localT, slide.duration);
-    else if (slide.diagram === "outer_ear") dBox.innerHTML = svgOuterEar(localT);
-    else if (slide.diagram === "inner_ear") dBox.innerHTML = svgInnerEar(localT);
+    dBox.innerHTML = window.diagramSvg(slide.diagram, localT, slide);
 
     const stepDelay = Math.min(3.2, (slide.speechDuration || 12) / (slide.cards.length + 1.2));
     slide.cards.forEach((_, i) => {
@@ -1422,7 +1421,7 @@ window.renderFrame = function(frameIdx) {
       el.style.transform = `translateX(${((1 - p) * 32).toFixed(2)}px) scale(${(0.97 + p * 0.03).toFixed(4)})`;
     });
   } else if (slide.layout === "split_metrics") {
-    document.getElementById("diagBox").innerHTML = svgMiddleEar(localT);
+    document.getElementById("diagBox").innerHTML = window.diagramSvg(slide.diagram || "middle_ear", localT, slide);
     slide.metrics.forEach((_, i) => {
       const p = spring(localT, 0.35 + i * 0.25, 0.7);
       const el = document.getElementById(`mc_${i}`);
@@ -1481,5 +1480,6 @@ window.renderFrame = function(frameIdx) {
 
 window.initEngine = initEngine;
 </script>
+<script src="scene_extra.js"></script>
 </body>
 </html>

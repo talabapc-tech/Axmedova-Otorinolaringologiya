@@ -41,7 +41,7 @@ export function VideoCard({ topic }: { topic: Topic }) {
     <div className="lg-card" style={{ padding: 20, display: "flex", flexDirection: "column", gap: 16 }}>
       <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: 10 }}>
         <div>
-          <span className="badge ok">● 1080p FULL HD • APPLE iOS 26 MOTION</span>
+          <span className="badge ok">● 1080p FULL HD • OVOZ + FON MUSIQASI</span>
           <h3 style={{ marginTop: 8, fontSize: 21 }}>{t(topic.shortTitle)}</h3>
         </div>
         <div className="segmented">
@@ -68,7 +68,7 @@ export function VideoCard({ topic }: { topic: Topic }) {
         </div>
       ) : (
         <div className="lg-soft" style={{ padding: 24, display: "flex", flexDirection: "column", gap: 12 }}>
-          <div style={{ fontWeight: 700, fontSize: 16 }}>{t("O‘zbekcha neyral audio-ma’ruza (MP3, 128 kbps)")}</div>
+          <div style={{ fontWeight: 700, fontSize: 16 }}>{t("O‘zbekcha neyral audio-ma’ruza, fon musiqasi bilan (MP3)")}</div>
           <audio controls style={{ width: "100%" }} preload="metadata">
             <source src={`/mavzular/${topic.slug}/media/audio.mp3`} type="audio/mpeg" />
           </audio>

@@ -1,0 +1,38 @@
+{
+ "slug": "n8",
+ "duration": 259.538,
+ "chapters": [
+  {
+   "time": 0,
+   "label": "Hiqildoqning tuzilishi va vazifalari"
+  },
+  {
+   "time": 23,
+   "label": "Hiqildoq tog‘aylari"
+  },
+  {
+   "time": 61,
+   "label": "Tog‘aylar tizimi"
+  },
+  {
+   "time": 95,
+   "label": "Hiqildoq bo‘shlig‘i va mushaklar"
+  },
+  {
+   "time": 129,
+   "label": "Qon bilan ta’minlanish va innervatsiya"
+  },
+  {
+   "time": 162,
+   "label": "Fonatsiya mexanizmi"
+  },
+  {
+   "time": 199,
+   "label": "Hamshira uchun muhim qoidalar"
+  },
+  {
+   "time": 228,
+   "label": "Dars xulosasi va mustaqil ta’lim"
+  }
+ ]
+}

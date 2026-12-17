@@ -1,0 +1,394 @@
+{
+  "module": "Otorinolaringologiya",
+  "spec": "50910302 • Hamshiralik ishi",
+  "teacher": "Axmedova Roxila",
+  "org": "Shahrisabz Abu Ali ibn Sino nomidagi jamoat salomatligi texnikumi",
+  "voice": "uz-UZ-MadinaNeural",
+  "rate": "-4%",
+  "slug": "n1",
+  "code": "N-1",
+  "type": "Nazariy",
+  "hours": "2 soat",
+  "title": "Otorinolaringologiya fani va rivojlanish tarixi",
+  "subtitle": "Fanning predmeti, bo‘limlari va tarixiy taraqqiyoti",
+  "slides": [
+    {
+      "layout": "hero",
+      "badge": "N-1 • NAZARIY MASHG‘ULOT • 2 SOAT",
+      "title": "Otorinolaringologiya fani",
+      "subtitle": "Quloq, burun, halqum va hiqildoq haqidagi tibbiyot fani va uning tarixi",
+      "diagram": "book_hero",
+      "pills": [
+        "Fan predmeti",
+        "Klinik bo‘limlar",
+        "Ibn Sino merosi",
+        "Zamonaviy LOR"
+      ],
+      "narration": "Assalomu alaykum aziz talabalar! Bugungi darsimiz otorinolaringologiya fani va uning rivojlanish tarixiga bag'ishlanadi. Siz fanning predmeti va klinik bo'limlari, qadimgi dunyo va buyuk bobokalonimiz Abu Ali ibn Sino davridagi bilimlar, yangi davr kashfiyotlari hamda O'zbekistonda LOR xizmatining rivojlanishi bilan tanishasiz. Dars so'ngida hamshiraning LOR bo'limidagi o'rni haqida ham gaplashamiz.",
+      "fx": [
+        {
+          "type": "pulse",
+          "x": 320,
+          "y": 310,
+          "r": 118,
+          "grow": 170,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 0.45
+        }
+      ],
+      "tags": [
+        "LOR • Hamshiralik ishi",
+        "Fan + tarix"
+      ],
+      "id": 1
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "02 • FAN VA BO‘LIMLAR",
+      "title": "Fanning predmeti va klinik bo‘limlari",
+      "subtitle": "Eshitish, nafas, hid, yutish va ovoz funksiyalarini saqlash",
+      "diagram": "concept_map",
+      "cards": [
+        {
+          "num": "01",
+          "accent": "cyan",
+          "heading": "Atamaning ma’nosi",
+          "text": "Otos — quloq, rhinos — burun, larynx — hiqildoq, logos — ta’limot."
+        },
+        {
+          "num": "02",
+          "accent": "blue",
+          "heading": "Maqsad",
+          "text": "Eshitish, muvozanat, nafas, hid bilish va ovoz funksiyalarini saqlash va tiklash."
+        },
+        {
+          "num": "03",
+          "accent": "indigo",
+          "heading": "Keng tarqalgan",
+          "text": "Rinit, angina, otit — aholi murojaatlarining katta qismini tashkil etadi."
+        }
+      ],
+      "narration": "Otorinolaringologiya yunoncha otos — quloq, rhinos — burun, larynx — hiqildoq va logos — ta'limot so'zlaridan tashkil topgan. Bu fan quloq, burun, yondosh bo'shliqlar, halqum va hiqildoq kasalliklarini o'rganadi. Uning asosiy bo'limlari: otologiya, rinologiya, faringologiya, laringologiya, surdologiya va foniatriya. Fanning maqsadi eshitish, muvozanat, nafas olish, hid bilish, yutish va ovoz funksiyalarini saqlash va tiklashdir. Bu kasalliklar juda keng tarqalgan.",
+      "fx": [
+        {
+          "type": "pulse",
+          "x": 430,
+          "y": 280,
+          "r": 86,
+          "grow": 60,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 0.5
+        }
+      ],
+      "center": "LOR fani",
+      "nodes": [
+        {
+          "label": "Otologiya",
+          "sub": "quloq"
+        },
+        {
+          "label": "Rinologiya",
+          "sub": "burun, sinuslar"
+        },
+        {
+          "label": "Faringologiya",
+          "sub": "halqum"
+        },
+        {
+          "label": "Laringologiya",
+          "sub": "hiqildoq"
+        },
+        {
+          "label": "Surdologiya",
+          "sub": "eshitish"
+        },
+        {
+          "label": "Foniatriya",
+          "sub": "ovoz, nutq"
+        }
+      ],
+      "id": 2
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "03 • QADIMGI DAVR",
+      "title": "Qadimgi dunyo tibbiyoti",
+      "subtitle": "Misr papiruslaridan Galengacha",
+      "diagram": "timeline",
+      "cards": [
+        {
+          "num": "Misr",
+          "accent": "cyan",
+          "heading": "Papiruslar",
+          "text": "Edwin Smith va Ebers papiruslarida burun va quloq kasalliklari yozilgan."
+        },
+        {
+          "num": "Yunon",
+          "accent": "blue",
+          "heading": "Gippokrat",
+          "text": "Burun polipi, burundan qon ketishi va quloqdan yiring oqishini tasvirlagan."
+        },
+        {
+          "num": "Rim",
+          "accent": "indigo",
+          "heading": "Tsels va Galen",
+          "text": "Murtak va polipni olib tashlash; qaytuvchi nerv ovoz hosil bo‘lishida muhim."
+        }
+      ],
+      "narration": "Quloq, burun va tomoq kasalliklari haqidagi dastlabki ma'lumotlar qadimgi Misr papiruslarida uchraydi. Edwin Smith papirusida burun suyaklarining sinishi, Ebers papirusida esa quloq og'rig'i va burundan qon ketishini davolash vositalari yozilgan. Gippokrat burun polipini va quloqdan yiring oqishini tasvirlagan. Rim olimi Tsels murtaklar va polipni olib tashlashni, Galen esa hiqildoq mushaklari va qaytuvchi nerv ovoz hosil bo'lishida muhim ekanini ko'rsatgan.",
+      "fx": [],
+      "nodes": [
+        {
+          "label": "XVII asr m.a.",
+          "sub": "Misr papiruslari: burun va quloq"
+        },
+        {
+          "label": "V–IV asr m.a.",
+          "sub": "Gippokrat: polip, qon ketish"
+        },
+        {
+          "label": "I asr",
+          "sub": "Tsels: murtak va polipni olish"
+        },
+        {
+          "label": "II asr",
+          "sub": "Galen: qaytuvchi nerv va ovoz"
+        }
+      ],
+      "id": 3
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "04 • IBN SINO MEROSI",
+      "title": "Abu Ali ibn Sino va «Tib qonunlari»",
+      "subtitle": "Besh kitobda tizimlashtirilgan tibbiy bilimlar",
+      "diagram": "concept_map",
+      "cards": [
+        {
+          "num": "5",
+          "accent": "cyan",
+          "heading": "Besh kitob",
+          "text": "Umumiy qoidalar, oddiy dorilar, a’zolar kasalliklari, umumiy kasalliklar, murakkab dorilar."
+        },
+        {
+          "num": "LOR",
+          "accent": "amber",
+          "heading": "Quloq, burun, tomoq",
+          "text": "Quloq og‘rig‘i, burundan qon ketishi, polip, angina va bo‘g‘ilish bayon etilgan."
+        },
+        {
+          "num": "XI asr",
+          "accent": "indigo",
+          "heading": "Profilaktika",
+          "text": "Toza havo, ovozni asrash va o‘z vaqtida davolash tamoyillari."
+        }
+      ],
+      "narration": "Buyuk bobokalonimiz Abu Ali ibn Sino besh kitobdan iborat Tib qonunlari asarini yaratgan. Unda quloq tuzilishi va eshitish, quloq og'rig'i, quloqdagi shovqin, eshitishning pasayishi bayon etilgan. Burun kasalliklari bobida burundan qon ketishi va polip, tomoq kasalliklarida esa angina va bo'g'ilish batafsil yoritilgan. Ibn Sino sog'lom turmush, toza havo va ovozni asrashga alohida e'tibor bergan. Asar asrlar davomida Sharq va Yevropa universitetlarida o'qitilgan.",
+      "fx": [
+        {
+          "type": "pulse",
+          "x": 430,
+          "y": 280,
+          "r": 86,
+          "grow": 60,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 0.5
+        }
+      ],
+      "center": "Tib qonunlari",
+      "nodes": [
+        {
+          "label": "Quloq",
+          "sub": "og‘riq, shovqin, eshitish"
+        },
+        {
+          "label": "Burun",
+          "sub": "qon ketishi, polip"
+        },
+        {
+          "label": "Tomoq",
+          "sub": "angina, bo‘g‘ilish"
+        },
+        {
+          "label": "Ovoz",
+          "sub": "gigiyena, asrash"
+        },
+        {
+          "label": "Profilaktika",
+          "sub": "toza havo, tartib"
+        }
+      ],
+      "id": 4
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "05 • YANGI DAVR",
+      "title": "Yangi davr kashfiyotlari",
+      "subtitle": "Laringoskopiyadan koxlear implantgacha",
+      "diagram": "timeline",
+      "cards": [
+        {
+          "num": "1854",
+          "accent": "cyan",
+          "heading": "Laringoskopiya",
+          "text": "Manuel Garsia hiqildoq oynasi yordamida hiqildoqni ko‘rdi."
+        },
+        {
+          "num": "1914",
+          "accent": "blue",
+          "heading": "Nobel mukofotlari",
+          "text": "Barany (1914) vestibulyar apparat, Bekeshi (1961) chig‘anoq mexanikasi uchun."
+        },
+        {
+          "num": "XX asr",
+          "accent": "indigo",
+          "heading": "Mikroxirurgiya",
+          "text": "Timpanoplastika, endoskopik sinus jarrohligi va koxlear implant."
+        }
+      ],
+      "narration": "Yangi davrda otorinolaringologiya mustaqil fan bo'ldi. Ming sakkiz yuz ellik to'rtinchi yilda Manuel Garsia hiqildoq oynasi yordamida o'z hiqildog'ini ko'rdi. Ming sakkiz yuz to'qson yettinchi yilda Killian birinchi bronxoskopiyani bajardi. Ming to'qqiz yuz o'n to'rtinchi yilda Barany vestibulyar apparat fiziologiyasi uchun, ming to'qqiz yuz oltmish birinchi yilda Bekeshi chig'anoq mexanikasi uchun Nobel mukofotini oldi. Yigirmanchi asrda timpanoplastika, endoskopik rinosinusojarrohlik va koxlear implantlar yaratildi.",
+      "fx": [],
+      "nodes": [
+        {
+          "label": "1854",
+          "sub": "Garsia: laringoskop"
+        },
+        {
+          "label": "1897",
+          "sub": "Killian: bronxoskopiya"
+        },
+        {
+          "label": "1914",
+          "sub": "Barany: Nobel"
+        },
+        {
+          "label": "1950-yillar",
+          "sub": "Vullshteyn: timpanoplastika"
+        },
+        {
+          "label": "1961",
+          "sub": "Bekeshi: Nobel"
+        },
+        {
+          "label": "1980-yillar",
+          "sub": "FESS, koxlear implant"
+        }
+      ],
+      "id": 5
+    },
+    {
+      "layout": "pipeline",
+      "badge": "06 • O‘ZBEKISTONDA LOR",
+      "title": "O‘zbekistonda LOR xizmatining rivojlanishi",
+      "subtitle": "Kafedralardan zamonaviy markazlargacha",
+      "diagram": "signal_flow",
+      "steps": [
+        {
+          "num": "1",
+          "label": "Tibbiyot institutlari",
+          "sub": "LOR kafedralari"
+        },
+        {
+          "num": "2",
+          "label": "Klinikalar",
+          "sub": "Viloyat va tuman LOR xonalari"
+        },
+        {
+          "num": "3",
+          "label": "Ilmiy markazlar",
+          "sub": "Ixtisoslashtirilgan markazlar"
+        },
+        {
+          "num": "4",
+          "label": "Skrining",
+          "sub": "Chaqaloq eshitishi"
+        },
+        {
+          "num": "5",
+          "label": "Implantatsiya",
+          "sub": "Koxlear implant"
+        }
+      ],
+      "compare": [
+        {
+          "title": "Zamonaviy diagnostika",
+          "accent": "cyan",
+          "desc": "Endoskopiya, audiometriya, timpanometriya, otoakustik emissiya, KT va MRT erta va aniq tashxis qo‘yishga imkon beradi."
+        },
+        {
+          "title": "Zamonaviy davolash",
+          "accent": "indigo",
+          "desc": "Lazer, endoskopik jarrohlik, mikroxirurgiya, eshitish apparatlari va koxlear implantlar bemor hayot sifatini oshiradi."
+        }
+      ],
+      "narration": "O'zbekistonda LOR xizmati tibbiyot oliy o'quv yurtlari qoshidagi kafedralar va klinikalar negizida rivojlangan. Keyinchalik viloyat va tuman shifoxonalarida LOR xonalari va bo'limlari ochildi, ixtisoslashtirilgan ilmiy markazlar tashkil etildi. Hozir yangi tug'ilgan chaqaloqlar eshitishi skrining qilinmoqda, koxlear implantatsiya amalga oshirilmoqda. Diagnostikada endoskopiya, audiometriya, kompyuter tomografiyasi, davolashda esa lazer va mikroxirurgiya qo'llanadi.",
+      "id": 6
+    },
+    {
+      "layout": "clinical",
+      "badge": "07 • HAMSHIRALIK AMALIYOTI",
+      "title": "LOR bo‘limida hamshira va xavfsizlik",
+      "subtitle": "Kasbiy etika va infeksiya nazorati",
+      "diagram": "clinical_cards",
+      "alerts": [
+        {
+          "icon": "heart",
+          "accent": "cyan",
+          "tag": "YAGONA TIZIM",
+          "heading": "Burun, halqum va quloq bog‘liq",
+          "text": "Adenoidlar Yevstaxiy nayini bekitib, bolada otitga olib keladi; burun infeksiyasi halqum va hiqildoqqa tushadi.",
+          "foot": "Burun nafasini tiklash — otitni davolash sharti"
+        },
+        {
+          "icon": "shield",
+          "accent": "rose",
+          "tag": "XAVFSIZLIK",
+          "heading": "Asboblar infeksiya manbai",
+          "text": "Otoskop voronkasi, burun ko‘zgusi va shpatel har bir bemordan keyin dezinfeksiya va sterilizatsiya qilinadi.",
+          "foot": "Mumkin bo‘lsa bir martalik asboblar"
+        },
+        {
+          "icon": "book",
+          "accent": "amber",
+          "tag": "ETIKA",
+          "heading": "Eshitishi zaif bemor bilan muloqot",
+          "text": "Yuziga qarab, sekin va aniq gapiring, shovqinni kamaytiring; muhim ko‘rsatmani yozib bering.",
+          "foot": "Hurmat va tibbiy sirni saqlash"
+        }
+      ],
+      "narration": "Quloq, burun va tomoq bir butun tizim sifatida ishlaydi. Burun nafasi buzilsa, adenoidlar Yevstaxiy nayini bekitib, bolada o'rta otitga sabab bo'ladi. LOR asboblari bemordan bemorga infeksiya o'tkazishi mumkin, shu sababli har bir muolajadan keyin dezinfeksiya va sterilizatsiya qilinadi. Eshitishi zaif bemor bilan sekin, aniq va yuziga qarab gapiring. Bemorning tibbiy sirini saqlash va hurmat bilan muomala qilish hamshiraning asosiy etik burchidir.",
+      "id": 7
+    },
+    {
+      "layout": "outro",
+      "badge": "08 • XULOSA VA TOPSHIRIQ",
+      "title": "Dars xulosasi va mustaqil ta’lim",
+      "subtitle": "Bilimlarni mustahkamlash uchun asosiy tayanch nuqtalar",
+      "diagram": "outro_rings",
+      "summary": [
+        "LOR — quloq, burun, halqum va hiqildoqni o‘rganuvchi yaxlit klinik fan",
+        "Ibn Sino «Tib qonunlari»da LOR kasalliklarini tizimli bayon etgan",
+        "Garsia, Killian, Barany, Vullshteyn, Bekeshi — fanning asosiy kashfiyotchilari"
+      ],
+      "homework": {
+        "label": "MUSTAQIL TA’LIM TOPSHIRIG‘I (1 SOAT)",
+        "topic": "O‘zbekistonda otorinolaringologiya fanining rivojlanishiga hissa qo‘shgan olimlar",
+        "eval": "Baholash: og‘zaki savol-javob, blits-so‘rov, tayanch iboralar tahlili."
+      },
+      "narration": "Xulosa qilamiz. Otorinolaringologiya quloq, burun, halqum va hiqildoqni o'rganuvchi yaxlit klinik fandir. Abu Ali ibn Sino Tib qonunlarida LOR kasalliklarini tizimli bayon etgan. Garsia, Killian, Barany, Vullshteyn va Bekeshi fanning asosiy kashfiyotchilari bo'ldi. Mustaqil ta'lim sifatida O'zbekistonda otorinolaringologiya fanining rivojlanishiga hissa qo'shgan olimlar haqida referat tayyorlang. E'tiboringiz uchun rahmat!",
+      "id": 8
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+ "slug": "n4",
+ "duration": 249.29,
+ "chapters": [
+  {
+   "time": 0,
+   "label": "Burun va yondosh bo‘shliqlar"
+  },
+  {
+   "time": 24,
+   "label": "Burun yondosh bo‘shliqlari"
+  },
+  {
+   "time": 60,
+   "label": "Chig‘anoqlar va burun yo‘llari"
+  },
+  {
+   "time": 90,
+   "label": "Qon bilan ta’minlanish va Kisselbax"
+  },
+  {
+   "time": 122,
+   "label": "Burunning fiziologik vazifalari"
+  },
+  {
+   "time": 155,
+   "label": "Havo burun orqali qanday o‘tadi"
+  },
+  {
+   "time": 187,
+   "label": "Hamshira uchun muhim nuqtalar"
+  },
+  {
+   "time": 220,
+   "label": "Dars xulosasi va mustaqil ta’lim"
+  }
+ ]
+}

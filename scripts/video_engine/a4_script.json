@@ -1,0 +1,429 @@
+{
+  "module": "Otorinolaringologiya",
+  "spec": "50910302 • Hamshiralik ishi",
+  "teacher": "Axmedova Roxila",
+  "org": "Shahrisabz Abu Ali ibn Sino nomidagi jamoat salomatligi texnikumi",
+  "voice": "uz-UZ-MadinaNeural",
+  "rate": "-4%",
+  "slug": "a4",
+  "code": "A-4",
+  "type": "Amaliy",
+  "hours": "4 soat",
+  "title": "Sinusitlarda hamshiralik parvarishi",
+  "subtitle": "Sinusit belgilari, tomchi tomizish, burunni yuvish, punksiya va fizioterapiya",
+  "slides": [
+    {
+      "layout": "hero",
+      "badge": "A-4 • AMALIY MASHG‘ULOT • 4 SOAT",
+      "title": "Sinusitlarda hamshiralik parvarishi",
+      "subtitle": "Gaymorit, frontit, etmoidit: parvarish rejasi, muolajalar va asoratlar",
+      "diagram": "nose_hero",
+      "pills": [
+        "Sinusit",
+        "Tomchi",
+        "Yuvish",
+        "Punksiya"
+      ],
+      "narration": "Assalomu alaykum! Bugungi amaliy mashg'ulot burun yondosh bo'shliqlari kasalliklari bilan og'rigan bemorlarni parvarishlashga bag'ishlanadi. Siz gaymorit, frontit va etmoiditning belgilarini, parvarish rejasini, burunga tomchi tomizish va burunni yuvish texnikasini, gaymor bo'shlig'i punksiyasiga tayyorgarlikni, fizioterapiya qoidalarini va asoratlarni o'rganasiz.",
+      "fx": [
+        {
+          "type": "pulse",
+          "x": 320,
+          "y": 310,
+          "r": 118,
+          "grow": 170,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 0.45
+        }
+      ],
+      "tags": [
+        "Sinusit",
+        "Parvarish"
+      ],
+      "id": 1
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "02 • SINUSITLAR",
+      "title": "Sinusit turlari va og‘riq joyi",
+      "subtitle": "Qaysi sinus zararlangan?",
+      "diagram": "nose_sinus",
+      "cards": [
+        {
+          "num": "Gaymorit",
+          "accent": "cyan",
+          "heading": "Yonoq og‘rig‘i",
+          "text": "Egilganda kuchayadi; yuqori tishlar sohasida; bir tomonlama yiringli ajralma."
+        },
+        {
+          "num": "Frontit",
+          "accent": "amber",
+          "heading": "Peshona og‘rig‘i",
+          "text": "Ko‘z usti yoyi sohasida, ertalab kuchayadi."
+        },
+        {
+          "num": "Etmoidit",
+          "accent": "indigo",
+          "heading": "Ko‘z burchagi",
+          "text": "Burun ildizi va ko‘z kosasi ichki burchagida; asorat xavfi yuqori."
+        }
+      ],
+      "narration": "Sinusit burun yondosh bo'shliqlari shilliq qavatining yallig'lanishi. Gaymoritda yonoq va yuqori tishlar sohasida og'riq bo'ladi, egilganda kuchayadi, yiringli ajralma va harorat kuzatiladi. Frontitda og'riq peshona va ko'z usti yoyi sohasida, ertalab kuchayadi. Etmoiditda og'riq ko'z kosasining ichki burchagida va burun ildizida bo'ladi. Sinusitlar o'tkir, o'tkir osti va surunkali bo'lishi mumkin. Tashxis rinoskopiya, rentgen, kompyuter tomografiyasi va endoskopiya bilan qo'yiladi.",
+      "fx": [
+        {
+          "type": "flow",
+          "pts": [
+            [
+              420,
+              232
+            ],
+            [
+              418,
+              330
+            ],
+            [
+              420,
+              432
+            ]
+          ],
+          "n": 4,
+          "color": [
+            103,
+            232,
+            249
+          ]
+        },
+        {
+          "type": "flow",
+          "pts": [
+            [
+              442,
+              232
+            ],
+            [
+              444,
+              330
+            ],
+            [
+              442,
+              432
+            ]
+          ],
+          "n": 4,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 0.3
+        }
+      ],
+      "id": 2
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "03 • HAMSHIRALIK JARAYONI",
+      "title": "Hamshiralik jarayoni",
+      "subtitle": "Baholash, tashxis, reja, bajarish, baho",
+      "diagram": "concept_map",
+      "cards": [
+        {
+          "num": "Baholash",
+          "accent": "cyan",
+          "heading": "Shikoyat va belgilar",
+          "text": "Og‘riq shkalasi, harorat, burun nafasi, ajralma, uyqu."
+        },
+        {
+          "num": "Tashxis",
+          "accent": "blue",
+          "heading": "Hamshiralik tashxislari",
+          "text": "Burun nafasi buzilishi, yuz og‘rig‘i, isitma, bilim yetishmasligi."
+        },
+        {
+          "num": "Reja",
+          "accent": "indigo",
+          "heading": "Parvarish",
+          "text": "Namlik 40–60 foiz, ko‘p ichimlik, tinch rejim, burunni yuvish."
+        }
+      ],
+      "narration": "Sinusitli bemorda hamshiralik jarayoni besh bosqichdan iborat. Baholashda og'riq, harorat, burun nafasi, ajralma, uyqu va hid bilish hisobga olinadi. Hamshiralik tashxislari: burun nafasining buzilishi, yuz va bosh og'rig'i, isitma, infeksiya tarqalish xavfi va bilim yetishmasligi. Parvarish rejasi: xonani shamollatish va namlash, ko'p iliq ichimlik, tinch rejim, burunni yuvish, dori rejimini nazorat qilish va bemorni o'qitish.",
+      "fx": [
+        {
+          "type": "pulse",
+          "x": 430,
+          "y": 280,
+          "r": 86,
+          "grow": 60,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 0.5
+        }
+      ],
+      "center": "Hamshiralik jarayoni",
+      "nodes": [
+        {
+          "label": "1. Baholash",
+          "sub": "shikoyat, belgilar"
+        },
+        {
+          "label": "2. Tashxis",
+          "sub": "hamshiralik tashxisi"
+        },
+        {
+          "label": "3. Reja",
+          "sub": "maqsad va choralar"
+        },
+        {
+          "label": "4. Bajarish",
+          "sub": "muolajalar"
+        },
+        {
+          "label": "5. Baholash",
+          "sub": "natija"
+        }
+      ],
+      "id": 3
+    },
+    {
+      "layout": "pipeline",
+      "badge": "04 • TOMCHI TOMIZISH",
+      "title": "Burunga tomchi tomizish",
+      "subtitle": "To‘g‘ri bosh holati bilan",
+      "diagram": "signal_flow",
+      "steps": [
+        {
+          "num": "1",
+          "label": "Tekshiruv",
+          "sub": "Buyruq, doza, allergiya"
+        },
+        {
+          "num": "2",
+          "label": "Burunni tozalash",
+          "sub": "Yengil"
+        },
+        {
+          "num": "3",
+          "label": "Bosh holati",
+          "sub": "Tomizilayotgan tomonga"
+        },
+        {
+          "num": "4",
+          "label": "2–3 tomchi",
+          "sub": "Shilliq qavatga tegmasdan"
+        },
+        {
+          "num": "5",
+          "label": "1–2 daqiqa",
+          "sub": "Holatni saqlash"
+        }
+      ],
+      "compare": [
+        {
+          "title": "Purkagich",
+          "accent": "cyan",
+          "desc": "Uchi burunning tashqi devoriga yo‘naltiriladi, to‘siqqa emas — to‘siq shilliq qavati shikastlanmaydi."
+        },
+        {
+          "title": "Izotonik yuvish",
+          "accent": "indigo",
+          "desc": "0,9 foizli NaCl yoki dengiz suvi; bosh oldinga egilgan, og‘iz ochiq, eritma bir teshikka quyiladi, ikkinchidan oqib chiqadi."
+        }
+      ],
+      "narration": "Burunga tomchi tomizish algoritmi. Avval buyruq, doza va allergiya tekshiriladi, burun yengil tozalanadi. Bosh tomizilayotgan burun yarmi tomonga biroz egiladi, pipetka shilliq qavatga tegmasdan ikki uch tomchi tomiziladi va bemor bir ikki daqiqa shu holatda qoladi. Purkagich uchi burunning tashqi devoriga yo'naltiriladi, to'siqqa emas. Burunni izotonik eritma bilan yuvishda bosh oldinga egiladi va og'iz ochiq turadi.",
+      "id": 4
+    },
+    {
+      "layout": "pipeline",
+      "badge": "05 • PUNKSIYA",
+      "title": "Gaymor bo‘shlig‘i punksiyasi",
+      "subtitle": "Hamshiraning tayyorgarlik va kuzatuv vazifasi",
+      "diagram": "signal_flow",
+      "steps": [
+        {
+          "num": "1",
+          "label": "Rozilik",
+          "sub": "Tushuntirish, yozma rozilik"
+        },
+        {
+          "num": "2",
+          "label": "Asboblar",
+          "sub": "Kulikovskiy ignasi, eritma"
+        },
+        {
+          "num": "3",
+          "label": "Anesteziya",
+          "sub": "Shifokor bajaradi"
+        },
+        {
+          "num": "4",
+          "label": "Yuvish",
+          "sub": "Sekin, bosim past"
+        },
+        {
+          "num": "5",
+          "label": "Kuzatuv",
+          "sub": "15–30 daqiqa"
+        }
+      ],
+      "compare": [
+        {
+          "title": "Asoratlar",
+          "accent": "cyan",
+          "desc": "Havo emboliyasi, yonoq va ko‘z kosasiga eritma tushishi, qon ketish, hushdan ketish."
+        },
+        {
+          "title": "Muolajadan keyin",
+          "accent": "indigo",
+          "desc": "Nabz, bosim, burun qon ketishi, yonoq va ko‘z holati; 1–2 soat tinchlik, burunni chayqamaslik."
+        }
+      ],
+      "narration": "Gaymor bo'shlig'i punksiyasini shifokor bajaradi, hamshira tayyorlaydi va kuzatadi. Bemorga muolaja tushuntiriladi, yozma rozilik olinadi, Kulikovskiy ignasi va steril eritmalar tayyorlanadi. Punksiya pastki burun yo'li orqali amalga oshiriladi, yuvish sekin va past bosimda o'tkaziladi. Asoratlar: havo emboliyasi, yonoq va ko'z kosasiga eritma tushishi, qon ketish. Muolajadan keyin o'n besh o'ttiz daqiqa nabz, bosim, qon ketishi va yonoq hamda ko'z holati kuzatiladi.",
+      "id": 5
+    },
+    {
+      "layout": "split_metrics",
+      "badge": "06 • FIZIOTERAPIYA",
+      "title": "Fizioterapiya va ingalyatsiya",
+      "subtitle": "Qachon mumkin, qachon mumkin emas",
+      "diagram": "nose_sinus",
+      "metrics": [
+        {
+          "value": "5–7",
+          "label": "Vazokonstriktor, kun",
+          "accent": "cyan"
+        },
+        {
+          "value": "40–60%",
+          "label": "Xonada havo namligi",
+          "accent": "blue"
+        }
+      ],
+      "cards": [
+        {
+          "num": "Taqiq",
+          "accent": "rose",
+          "heading": "Yiringli bosqich",
+          "text": "Drenaj yo‘q va harorat yuqori bo‘lsa isituvchi muolajalar mumkin emas."
+        },
+        {
+          "num": "Nebulayzer",
+          "accent": "cyan",
+          "heading": "Ingalyatsiya",
+          "text": "Bolalarda bug‘li emas, nebulayzer xavfsizroq."
+        }
+      ],
+      "narration": "Fizioterapiya faqat o'tkir yiringli bosqich o'tgandan va drenaj ta'minlangandan keyin qo'llanadi. Harorat yuqori bo'lsa va yiring chiqishi qiyin bo'lsa, UVCh va boshqa isituvchi muolajalar mumkin emas, chunki jarayon kuchayishi mumkin. Ingalyatsiya shilliq qavatni namlaydi va yumshatadi, bolalarda bug'li ingalyatsiyadan ko'ra nebulayzer xavfsizroq. Vazokonstriktor tomchilar besh yetti kundan oshmasligi, xonada havo namligi qirq oltmish foiz bo'lishi kerak.",
+      "fx": [
+        {
+          "type": "flow",
+          "pts": [
+            [
+              420,
+              232
+            ],
+            [
+              418,
+              330
+            ],
+            [
+              420,
+              432
+            ]
+          ],
+          "n": 4,
+          "color": [
+            103,
+            232,
+            249
+          ]
+        },
+        {
+          "type": "flow",
+          "pts": [
+            [
+              442,
+              232
+            ],
+            [
+              444,
+              330
+            ],
+            [
+              442,
+              432
+            ]
+          ],
+          "n": 4,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 0.3
+        }
+      ],
+      "id": 6
+    },
+    {
+      "layout": "clinical",
+      "badge": "07 • HAMSHIRALIK AMALIYOTI",
+      "title": "Hamshira uchun muhim qoidalar",
+      "subtitle": "Asoratlarni erta aniqlash",
+      "diagram": "clinical_cards",
+      "alerts": [
+        {
+          "icon": "alert",
+          "accent": "rose",
+          "tag": "XAVFLI BELGILAR",
+          "heading": "Ko‘z va miya asoratlari",
+          "text": "Ko‘z qovog‘i shishi, ko‘z olmasi chiqishi, ikki ko‘rish, kuchli bosh og‘rig‘i, bo‘yin qotishi — shoshilinch.",
+          "foot": "Darhol shifokor"
+        },
+        {
+          "icon": "thermo",
+          "accent": "amber",
+          "tag": "FIZIOTERAPIYA",
+          "heading": "Yiringli bosqichda isitmang",
+          "text": "Avval burun o‘tkazuvchanligi tiklanadi; UVCh va Solluks keyin.",
+          "foot": "Drenaj — birinchi o‘rinda"
+        },
+        {
+          "icon": "check",
+          "accent": "cyan",
+          "tag": "PUNKSIYADAN KEYIN",
+          "heading": "Kuzatuv va tinch rejim",
+          "text": "15–30 daqiqa nabz, bosim va yonoq/ko‘z holatini kuzating; burunni chayqamang.",
+          "foot": "Jismoniy zo‘riqishdan saqlaning"
+        }
+      ],
+      "narration": "Sinusitda hamshira asoratlarni erta aniqlashi kerak. Ko'z qovog'ining shishishi, ko'z olmasining chiqishi, ikki ko'rish, kuchli bosh og'rig'i yoki bo'yin qotishi bo'lsa, darhol shifokorni chaqiring. Yiringli bosqichda isituvchi fizioterapiya qo'llanmaydi, avval burun o'tkazuvchanligi tiklanadi. Punksiyadan keyin o'n besh o'ttiz daqiqa kuzating, bemor tinch yotadi va burunni chayqamaydi.",
+      "id": 7
+    },
+    {
+      "layout": "outro",
+      "badge": "08 • XULOSA VA TOPSHIRIQ",
+      "title": "Dars xulosasi va mustaqil ta’lim",
+      "subtitle": "Bilimlarni mustahkamlash uchun asosiy tayanch nuqtalar",
+      "diagram": "outro_rings",
+      "summary": [
+        "Gaymorit — yonoq, frontit — peshona, etmoidit — ko‘z burchagi og‘rig‘i",
+        "Tomchi: bosh tomizilayotgan tomonga egiladi; purkagich — tashqi devorga",
+        "Punksiya: tayyorgarlik va 15–30 daqiqa kuzatuv; yiringli bosqichda isitish yo‘q"
+      ],
+      "homework": {
+        "label": "MUSTAQIL TA’LIM TOPSHIRIG‘I (1 SOAT)",
+        "topic": "Gaymorit va frontitlarda fizioterapevtik muolajalarni o‘tkazishda hamshiraning roli",
+        "eval": "Baholash: hamshiralik parvarishi rejasini tuzish, amaliy ko‘nikma nazorati."
+      },
+      "narration": "Xulosa. Gaymoritda yonoq, frontitda peshona, etmoiditda ko'z burchagi og'riydi. Tomchi tomizishda bosh tomizilayotgan tomonga egiladi, purkagich uchi tashqi devorga yo'naltiriladi. Punksiyadan keyin o'n besh o'ttiz daqiqa kuzatuv o'tkaziladi, yiringli bosqichda isitish muolajalari qo'llanmaydi. Mustaqil ta'lim: gaymorit va frontitlarda fizioterapevtik muolajalarni o'tkazishda hamshiraning roli haqida yozing.",
+      "id": 8
+    }
+  ]
+}

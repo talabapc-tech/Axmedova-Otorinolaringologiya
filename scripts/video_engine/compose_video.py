@@ -243,6 +243,75 @@ def draw_diagram_motion(canvas: Image.Image, slide: dict, local_t: float, diag_r
             d.ellipse([nx - 6, ny - 6, nx + 6, ny + 6], fill=(255, 255, 255, 235))
 
 
+def _svg_to_canvas(item, x, y):
+    """SVG koordinatalarini (viewBox) videodagi piksellarga o‘tkazish."""
+    sr = item.get("svgRect") if item else None
+    if not sr:
+        return None
+    return sr["x"] + x * sr["w"] / sr["vw"], sr["y"] + y * sr["h"] / sr["vh"], sr["w"] / sr["vw"]
+
+
+def draw_fx(canvas, fx_list, local_t, item):
+    """Slide JSON dagi 'fx' ro‘yxatini jonli animatsiya sifatida chizadi (SVG koordinatalarida)."""
+    if not fx_list or not item:
+        return
+    d = ImageDraw.Draw(canvas)
+    for fx in fx_list:
+        kind = fx.get("type")
+        col = tuple(fx.get("color", [103, 232, 249]))
+        if kind == "pulse":
+            m = _svg_to_canvas(item, fx["x"], fx["y"])
+            if not m:
+                continue
+            cx, cy, sc = m
+            for k in range(2):
+                p = ((local_t * fx.get("speed", 0.6)) + k * 0.5) % 1.0
+                r = (fx.get("r", 22) + p * fx.get("grow", 40)) * sc
+                a = int((1.0 - p) * 200)
+                d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=col + (a,), width=3)
+        elif kind == "flow":
+            pts = [_svg_to_canvas(item, px, py) for px, py in fx["pts"]]
+            if any(p is None for p in pts):
+                continue
+            segs = [(pts[i], pts[i + 1]) for i in range(len(pts) - 1)]
+            lens = [math.hypot(b[0] - a[0], b[1] - a[1]) for a, b in segs]
+            tot = sum(lens) or 1.0
+            n = fx.get("n", 5)
+            for k in range(n):
+                u = ((local_t * fx.get("speed", 0.35)) + k / n) % 1.0
+                dist = u * tot
+                for (a, b), ln in zip(segs, lens):
+                    if dist <= ln:
+                        f = dist / ln if ln else 0
+                        px = a[0] + (b[0] - a[0]) * f
+                        py = a[1] + (b[1] - a[1]) * f
+                        al = int(math.sin(u * math.pi) * 235)
+                        rr = fx.get("size", 7) * pts[0][2]
+                        d.ellipse([px - rr * 1.9, py - rr * 1.9, px + rr * 1.9, py + rr * 1.9], fill=col + (al // 4,))
+                        d.ellipse([px - rr, py - rr, px + rr, py + rr], fill=(255, 255, 255, al))
+                        break
+                    dist -= ln
+        elif kind == "glow":
+            m = _svg_to_canvas(item, fx["x"], fx["y"])
+            if not m:
+                continue
+            cx, cy, sc = m
+            b = 0.5 + 0.5 * math.sin(local_t * fx.get("speed", 3.0))
+            r = fx.get("r", 26) * sc * (0.85 + 0.3 * b)
+            d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=col + (int(90 + 140 * b),), width=3)
+        elif kind == "wave":
+            m = _svg_to_canvas(item, fx["x"], fx["y"])
+            if not m:
+                continue
+            cx, cy, sc = m
+            for k in range(3):
+                p = ((local_t * 0.6) + k / 3.0) % 1.0
+                px = cx + p * fx.get("len", 120) * sc
+                al = int(math.sin(p * math.pi) * 220)
+                h = fx.get("h", 22) * sc
+                d.arc([px - 10, cy - h, px + 10, cy + h], start=-55, end=55, fill=col + (al,), width=4)
+
+
 def draw_karaoke_subtitles(canvas: Image.Image, bg_helper: AuroraBG, slide: dict, local_t: float):
     # Composite frosted dock
     canvas.alpha_composite(bg_helper.dock_img, (bg_helper.dock_x0 - 20, bg_helper.dock_y0 - 20))
@@ -423,6 +492,7 @@ def main():
                 fy = math.sin(local_t * 1.45) * 9.0
                 p_hr = spring(local_t, 0.22, 0.90)
                 draw_diagram_motion(canvas, slide, local_t, hr["rect"])
+                draw_fx(canvas, slide.get("fx"), local_t, hr)
                 composite_sprite(canvas, hr["img"], hr["x"], hr["y"] + (1.0 - p_hr) * 28.0 + fy, clamp(p_hr) * fade_out)
 
             elif layout == "split_diagram":
@@ -433,6 +503,7 @@ def main():
                 composite_sprite(canvas, dg["img"], dg["x"], dg["y"] + (1.0 - p_dg) * 24.0, clamp(p_dg) * fade_out)
                 if p_dg > 0.65:
                     draw_diagram_motion(canvas, slide, local_t, dg["rect"])
+                    draw_fx(canvas, slide.get("fx"), local_t, dg)
                 n_cards = len(slide["cards"])
                 step_d = min(3.2, (slide.get("speechDuration") or 15.0) / (n_cards + 1.15))
                 for k in range(n_cards):
@@ -448,6 +519,7 @@ def main():
                 composite_sprite(canvas, dg["img"], dg["x"], dg["y"] + (1.0 - p_dg) * 24.0, clamp(p_dg) * fade_out)
                 if p_dg > 0.65:
                     draw_diagram_motion(canvas, slide, local_t, dg["rect"])
+                    draw_fx(canvas, slide.get("fx"), local_t, dg)
                 for k in range(len(slide["metrics"])):
                     m = sp[f"metric_{k}"]
                     pm = spring(local_t, 0.35 + k * 0.28, 0.72)

@@ -1,0 +1,38 @@
+{
+ "slug": "a5",
+ "duration": 249.482,
+ "chapters": [
+  {
+   "time": 0,
+   "label": "Anginada muolaja algoritmlari"
+  },
+  {
+   "time": 22,
+   "label": "Faringoskopiyada nimani baholaymiz"
+  },
+  {
+   "time": 49,
+   "label": "Tomoqdan bakteriologik surtma"
+  },
+  {
+   "time": 85,
+   "label": "Tomoqni chayish"
+  },
+  {
+   "time": 118,
+   "label": "Ingalyatsiya va murtaklarga dori"
+  },
+  {
+   "time": 151,
+   "label": "Anginali bemor parvarishi"
+  },
+  {
+   "time": 182,
+   "label": "Hamshira uchun muhim qoidalar"
+  },
+  {
+   "time": 215,
+   "label": "Dars xulosasi va mustaqil ta’lim"
+  }
+ ]
+}

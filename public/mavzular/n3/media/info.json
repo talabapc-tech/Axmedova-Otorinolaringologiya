@@ -1,0 +1,38 @@
+{
+ "slug": "n3",
+ "duration": 251.882,
+ "chapters": [
+  {
+   "time": 0,
+   "label": "Quloq kasalliklari"
+  },
+  {
+   "time": 24,
+   "label": "Quloqni tekshirish: otoskopiya"
+  },
+  {
+   "time": 56,
+   "label": "Kamerton sinamalari va audiometriya"
+  },
+  {
+   "time": 89,
+   "label": "Tashqi quloq kasalliklari"
+  },
+  {
+   "time": 120,
+   "label": "O‘tkir o‘rta otit va mastoidit"
+  },
+  {
+   "time": 151,
+   "label": "Eshitish pasayishi darajalari"
+  },
+  {
+   "time": 189,
+   "label": "Hamshira uchun muhim qoidalar"
+  },
+  {
+   "time": 219,
+   "label": "Dars xulosasi va mustaqil ta’lim"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "slug": "n2",
+ "duration": 215.594,
+ "chapters": [
+  {
+   "time": 0,
+   "label": "Quloqning tuzilishi va vazifalari"
+  },
+  {
+   "time": 21,
+   "label": "Quloqning uchta asosiy bo‘limi"
+  },
+  {
+   "time": 44,
+   "label": "Tashqi quloq va tashqi eshituv yo‘li"
+  },
+  {
+   "time": 72,
+   "label": "Eshitish suyakchalari va Yevstaxiy nayi"
+  },
+  {
+   "time": 100,
+   "label": "Chig‘anoq va vestibulyar apparat"
+  },
+  {
+   "time": 130,
+   "label": "Tovush to‘lqinidan nerv impulsigacha"
+  },
+  {
+   "time": 161,
+   "label": "Klinik parvarishda 3 ta oltin qoida"
+  },
+  {
+   "time": 191,
+   "label": "Dars xulosasi va mustaqil ta’lim"
+  }
+ ]
+}

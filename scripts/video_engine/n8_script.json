@@ -1,0 +1,428 @@
+{
+  "module": "Otorinolaringologiya",
+  "spec": "50910302 • Hamshiralik ishi",
+  "teacher": "Axmedova Roxila",
+  "org": "Shahrisabz Abu Ali ibn Sino nomidagi jamoat salomatligi texnikumi",
+  "voice": "uz-UZ-MadinaNeural",
+  "rate": "-4%",
+  "slug": "n8",
+  "code": "N-8",
+  "type": "Nazariy",
+  "hours": "2 soat",
+  "title": "Hiqildoq anatomiyasi va tekshirish",
+  "subtitle": "Tog‘aylar, mushaklar, nervlar, ovoz hosil bo‘lishi va laringoskopiya",
+  "slides": [
+    {
+      "layout": "hero",
+      "badge": "N-8 • NAZARIY MASHG‘ULOT • 2 SOAT",
+      "title": "Hiqildoqning tuzilishi va vazifalari",
+      "subtitle": "Tog‘aylar, mushaklar, fiziologiya va tekshirish usullari",
+      "diagram": "larynx_hero",
+      "pills": [
+        "Tog‘aylar",
+        "Ovoz boylamlari",
+        "Fonatsiya",
+        "Laringoskopiya"
+      ],
+      "narration": "Assalomu alaykum! Bugungi dars hiqildoqqa bag'ishlanadi. Hiqildoqning joylashuvi, tog'aylari, mushaklari va uch qavati, qon bilan ta'minlanishi va innervatsiyasi, nafas olish, himoya va ovoz hosil qilish funksiyalari, bolalar hiqildog'ining xususiyatlari, laringoskopiya va ovoz gigiyenasi haqida gaplashamiz.",
+      "fx": [
+        {
+          "type": "pulse",
+          "x": 320,
+          "y": 310,
+          "r": 118,
+          "grow": 170,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 0.45
+        }
+      ],
+      "tags": [
+        "Hiqildoq",
+        "Ovoz"
+      ],
+      "id": 1
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "02 • TOG‘AYLAR",
+      "title": "Hiqildoq tog‘aylari",
+      "subtitle": "Uchta toq va uchta juft tog‘ay",
+      "diagram": "larynx",
+      "cards": [
+        {
+          "num": "3+3",
+          "accent": "cyan",
+          "heading": "Toq va juft",
+          "text": "Qalqonsimon, uzuksimon, hiqildoq usti; cho‘michsimon, shoxsimon, ponasimon."
+        },
+        {
+          "num": "Odam olmasi",
+          "accent": "blue",
+          "heading": "Qalqonsimon tog‘ay",
+          "text": "Eng katta; erkaklarda burchak o‘tkirroq va oldinga chiqadi."
+        },
+        {
+          "num": "Halqa",
+          "accent": "amber",
+          "heading": "Uzuksimon tog‘ay",
+          "text": "Nafas yo‘lidagi yagona to‘liq halqa; konikotomiya joyi."
+        }
+      ],
+      "narration": "Hiqildoq bo'yinning old tomonida to'rtinchi oltinchi bo'yin umurtqalari ro'parasida joylashgan. Uning skeleti uchta toq va uchta juft tog'aydan iborat. Toq tog'aylar qalqonsimon, uzuksimon va hiqildoq usti tog'ayi. Qalqonsimon tog'ay eng katta, erkaklarda Odam olmasini hosil qiladi. Uzuksimon tog'ay nafas yo'lidagi yagona to'liq halqa. Hiqildoq usti yutinishda hiqildoq kirishini yopadi. Juft tog'aylar cho'michsimon, shoxsimon va ponasimon, cho'michsimon tog'aylarga ovoz boylamlari birikadi.",
+      "fx": [
+        {
+          "type": "flow",
+          "pts": [
+            [
+              430,
+              100
+            ],
+            [
+              430,
+              300
+            ],
+            [
+              430,
+              530
+            ]
+          ],
+          "n": 5,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 0.3
+        },
+        {
+          "type": "glow",
+          "x": 700,
+          "y": 250,
+          "r": 90,
+          "color": [
+            165,
+            243,
+            252
+          ]
+        }
+      ],
+      "id": 2
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "03 • TOG‘AY VAZIFALARI",
+      "title": "Tog‘aylar tizimi",
+      "subtitle": "Har bir tog‘ayning vazifasi",
+      "diagram": "concept_map",
+      "cards": [
+        {
+          "num": "Himoya",
+          "accent": "cyan",
+          "heading": "Hiqildoq usti",
+          "text": "Yutinishda qopqoq kabi yopiladi."
+        },
+        {
+          "num": "Ovoz",
+          "accent": "indigo",
+          "heading": "Cho‘michsimon tog‘ay",
+          "text": "Boylamlarning orqa uchi; yorig‘ni ochadi va yopadi."
+        },
+        {
+          "num": "Shoshilinch",
+          "accent": "rose",
+          "heading": "Uzuksimon-qalqonsimon boylam",
+          "text": "Konikotomiya orqali nafas yo‘li shoshilinch ochiladi."
+        }
+      ],
+      "narration": "Har bir tog'ayning o'z vazifasi bor. Hiqildoq usti qopqoq kabi yopilib, ovqatni nafas yo'liga o'tkazmaydi. Qalqonsimon tog'ay hiqildoqni oldindan himoya qiladi va ovoz boylamlarining old uchi unga birikadi. Cho'michsimon tog'aylar harakatlanib, ovoz yorig'ini ochadi va yopadi. Uzuksimon tog'ay hiqildoq asosi bo'lib, uning ostida traxeya boshlanadi. Hayotiy xavf holatida nafas yo'li uzuksimon qalqonsimon boylam orqali ochiladi, bu konikotomiya.",
+      "fx": [
+        {
+          "type": "pulse",
+          "x": 430,
+          "y": 280,
+          "r": 86,
+          "grow": 60,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 0.5
+        }
+      ],
+      "center": "Hiqildoq tog‘aylari",
+      "nodes": [
+        {
+          "label": "Qalqonsimon",
+          "sub": "eng katta"
+        },
+        {
+          "label": "Uzuksimon",
+          "sub": "yagona halqa"
+        },
+        {
+          "label": "Hiqildoq usti",
+          "sub": "yutinishda yopadi"
+        },
+        {
+          "label": "Cho‘michsimon",
+          "sub": "boylam birikadi"
+        },
+        {
+          "label": "Shoxsimon",
+          "sub": "mayda tog‘ay"
+        },
+        {
+          "label": "Ponasimon",
+          "sub": "mayda tog‘ay"
+        }
+      ],
+      "id": 3
+    },
+    {
+      "layout": "split_metrics",
+      "badge": "04 • BO‘SHLIQ VA MUSHAKLAR",
+      "title": "Hiqildoq bo‘shlig‘i va mushaklar",
+      "subtitle": "Uch qavat va ovoz yorig‘i",
+      "diagram": "larynx",
+      "metrics": [
+        {
+          "value": "3",
+          "label": "Qavat: dahliz, qorincha, boylam osti",
+          "accent": "cyan"
+        },
+        {
+          "value": "1",
+          "label": "Yagona kengaytiruvchi mushak",
+          "accent": "blue"
+        }
+      ],
+      "cards": [
+        {
+          "num": "Yorik",
+          "accent": "indigo",
+          "heading": "Ovoz yorig‘i",
+          "text": "Hiqildoqning eng tor joyi; nafasda ochiq, fonatsiyada yopiq."
+        },
+        {
+          "num": "Bolalar",
+          "accent": "amber",
+          "heading": "Boylam osti qavat",
+          "text": "Bolalarda g‘ovak — shish tez stenoz beradi."
+        }
+      ],
+      "narration": "Hiqildoq bo'shlig'i uch qavatga bo'linadi: yuqorida dahliz qavati, o'rtada qorincha qavati, unda ovoz yorig'i joylashgan, pastda esa boylam osti qavati. Ovoz yorig'i hiqildoqning eng tor joyi. Ichki mushaklar yorig'ni ochadi, yopadi va boylamlarni tarang qiladi. Yagona kengaytiruvchi mushak orqa uzuksimon cho'michsimon mushak, uni xavfsizlik mushagi deb ataymiz. Bolalarda boylam osti qavat g'ovak bo'lgani uchun shish tez rivojlanib, stenozga olib keladi.",
+      "fx": [
+        {
+          "type": "flow",
+          "pts": [
+            [
+              430,
+              100
+            ],
+            [
+              430,
+              300
+            ],
+            [
+              430,
+              530
+            ]
+          ],
+          "n": 5,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 0.3
+        },
+        {
+          "type": "glow",
+          "x": 700,
+          "y": 250,
+          "r": 90,
+          "color": [
+            165,
+            243,
+            252
+          ]
+        }
+      ],
+      "id": 4
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "05 • INNERVATSIYA",
+      "title": "Qon bilan ta’minlanish va innervatsiya",
+      "subtitle": "Adashgan nerv tarmoqlari",
+      "diagram": "concept_map",
+      "cards": [
+        {
+          "num": "Yuqori",
+          "accent": "cyan",
+          "heading": "Yuqori hiqildoq nervi",
+          "text": "Sezuvchi tolalar va uzuksimon-qalqonsimon mushak harakati."
+        },
+        {
+          "num": "Qaytuvchi",
+          "accent": "rose",
+          "heading": "Qaytuvchi nerv",
+          "text": "Barcha boshqa ichki mushaklar harakati; shikasti — bo‘g‘iq ovoz."
+        },
+        {
+          "num": "X juft",
+          "accent": "indigo",
+          "heading": "Adashgan nerv",
+          "text": "Ikkala nerv ham adashgan nervdan ajraladi."
+        }
+      ],
+      "narration": "Hiqildoq adashgan nerv tarmoqlari bilan innervatsiya qilinadi. Yuqori hiqildoq nervi sezuvchi tolalarni va uzuksimon qalqonsimon mushak harakatini ta'minlaydi. Qaytuvchi hiqildoq nervi qolgan barcha ichki mushaklarni harakatlantiradi. Qaytuvchi nerv qalqonsimon bez yaqinidan o'tgani uchun, bez operatsiyasida shikastlansa, ovoz boylami falaji va bo'g'iq ovoz paydo bo'ladi. Ikki tomonlama shikastda nafas yo'li torayib, shoshilinch yordam kerak bo'ladi.",
+      "fx": [
+        {
+          "type": "pulse",
+          "x": 430,
+          "y": 280,
+          "r": 86,
+          "grow": 60,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 0.5
+        }
+      ],
+      "center": "Adashgan nerv (X)",
+      "nodes": [
+        {
+          "label": "Yuqori hiqildoq nervi",
+          "sub": "sezgi + 1 mushak"
+        },
+        {
+          "label": "Qaytuvchi nerv",
+          "sub": "ichki mushaklar"
+        },
+        {
+          "label": "Qon: a. laryngea",
+          "sub": "yuqori va pastki"
+        },
+        {
+          "label": "Falaj",
+          "sub": "bo‘g‘iq ovoz"
+        },
+        {
+          "label": "Ikki tomonlama",
+          "sub": "nafas torayishi"
+        }
+      ],
+      "id": 5
+    },
+    {
+      "layout": "pipeline",
+      "badge": "06 • OVOZ HOSIL BO‘LISHI",
+      "title": "Fonatsiya mexanizmi",
+      "subtitle": "Havo oqimidan nutqqacha",
+      "diagram": "signal_flow",
+      "steps": [
+        {
+          "num": "1",
+          "label": "O‘pka havosi",
+          "sub": "Nafas chiqarish"
+        },
+        {
+          "num": "2",
+          "label": "Boylamlar yopiladi",
+          "sub": "Cho‘michsimon tog‘aylar"
+        },
+        {
+          "num": "3",
+          "label": "Tebranish",
+          "sub": "Ovoz boylamlari"
+        },
+        {
+          "num": "4",
+          "label": "Rezonatorlar",
+          "sub": "Halqum, og‘iz, burun"
+        },
+        {
+          "num": "5",
+          "label": "Artikulyatsiya",
+          "sub": "Til, lab, tanglay"
+        }
+      ],
+      "compare": [
+        {
+          "title": "Asosiy ton chastotasi",
+          "accent": "cyan",
+          "desc": "Erkaklar 100–150 Gs, ayollar 200–250 Gs, bolalar 300–400 Gs; balog‘at yoshida ovoz mutatsiyasi."
+        },
+        {
+          "title": "Tekshirish usullari",
+          "accent": "indigo",
+          "desc": "Ko‘zgu laringoskopiyasi, fibrolaringoskopiya, stroboskopiya, KT va MRT."
+        }
+      ],
+      "narration": "Ovoz hosil bo'lishi, ya'ni fonatsiya, bir necha bosqichdan iborat. O'pkadan chiqayotgan havo oqimi yopilgan ovoz boylamlariga bosim beradi va ularni tebratadi. Tebranish tovush hosil qiladi, halqum, og'iz va burun rezonatorlarida u boyitiladi, til, lab va tanglay yordamida nutqqa aylanadi. Erkaklarda asosiy ton yuz ellik gertsgacha, ayollarda ikki yuz ellik gertsgacha, bolalarda to'rt yuz gertsgacha. Hiqildoq ko'zgu laringoskopiyasi, fibrolaringoskopiya va stroboskopiya bilan tekshiriladi.",
+      "id": 6
+    },
+    {
+      "layout": "clinical",
+      "badge": "07 • HAMSHIRALIK AMALIYOTI",
+      "title": "Hamshira uchun muhim qoidalar",
+      "subtitle": "Laringoskopiya va ovoz gigiyenasi",
+      "diagram": "clinical_cards",
+      "alerts": [
+        {
+          "icon": "hand",
+          "accent": "cyan",
+          "tag": "LARINGOSKOPIYA",
+          "heading": "Ko‘zguni isiting",
+          "text": "Ko‘zguni iliq suvda isiting, bemor «i-i-i» desin, tilni sochiq bilan ushlang.",
+          "foot": "Qo‘l orqasida haroratni tekshiring"
+        },
+        {
+          "icon": "shield",
+          "accent": "rose",
+          "tag": "XAVFSIZLIK",
+          "heading": "Anesteziyadan keyin 1–2 soat ovqat yo‘q",
+          "text": "Himoya refleksi vaqtincha pasayadi — aspiratsiya xavfi.",
+          "foot": "Bemorni ogohlantiring"
+        },
+        {
+          "icon": "heart",
+          "accent": "amber",
+          "tag": "OVOZ GIGIYENASI",
+          "heading": "2 haftadan ortiq bo‘g‘iqlik",
+          "text": "Ayniqsa chekuvchilarda hiqildoq o‘smasini istisno qilish uchun LOR shifokoriga yo‘llang.",
+          "foot": "Chekish va alkogoldan voz keching"
+        }
+      ],
+      "narration": "Hiqildoqni tekshirishda hamshira uchta qoidaga amal qiladi. Birinchi, laringoskopiyadan oldin ko'zguni iliq suvda isiting va bemor i deb tovush chiqarib turishini so'rang. Ikkinchi, halqum va hiqildoq mahalliy anesteziyasidan keyin bir ikki soat ovqat va suv berilmaydi, chunki aspiratsiya xavfi bor. Uchinchi, ovoz ikki haftadan ortiq bo'g'iq qolsa, ayniqsa chekuvchilarda, bemorni LOR shifokoriga yuboring.",
+      "id": 7
+    },
+    {
+      "layout": "outro",
+      "badge": "08 • XULOSA VA TOPSHIRIQ",
+      "title": "Dars xulosasi va mustaqil ta’lim",
+      "subtitle": "Bilimlarni mustahkamlash uchun asosiy tayanch nuqtalar",
+      "diagram": "outro_rings",
+      "summary": [
+        "Hiqildoq: 3 toq va 3 juft tog‘ay; uzuksimon tog‘ay — yagona halqa",
+        "Hiqildoqning uch qavati; bolalarda boylam osti qavat g‘ovak va shishga moyil",
+        "Fonatsiya: boylamlar tebranishi + rezonatorlar + artikulyatsiya"
+      ],
+      "homework": {
+        "label": "MUSTAQIL TA’LIM TOPSHIRIG‘I (1 SOAT)",
+        "topic": "Ovoz gigiyenasi va ovoz boylamlarini kasbiy zararlardan asrash qoidalari",
+        "eval": "Baholash: og‘zaki savol-javob, mustaqil ish taqdimoti (referat)."
+      },
+      "narration": "Xulosa. Hiqildoq uchta toq va uchta juft tog'aydan tashkil topgan, uzuksimon tog'ay yagona to'liq halqa. Hiqildoq uch qavatga bo'linadi, bolalarda boylam osti qavat g'ovak va tez shishadi. Ovoz boylamlarining tebranishi, rezonatorlar va artikulyatsiya birgalikda nutqni hosil qiladi. Mustaqil ta'lim: ovoz gigiyenasi va ovoz boylamlarini kasbiy zararlardan asrash qoidalari bo'yicha referat tayyorlang.",
+      "id": 8
+    }
+  ]
+}

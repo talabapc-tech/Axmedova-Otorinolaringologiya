@@ -1,0 +1,38 @@
+{
+ "slug": "a1",
+ "duration": 240.17,
+ "chapters": [
+  {
+   "time": 0,
+   "label": "Otoskopiya va quloq anatomiyasi"
+  },
+  {
+   "time": 24,
+   "label": "Normal nog‘ora parda"
+  },
+  {
+   "time": 54,
+   "label": "Otoskopiya bosqichlari"
+  },
+  {
+   "time": 91,
+   "label": "O‘tkir o‘rta otit manzarasi"
+  },
+  {
+   "time": 121,
+   "label": "Perforatsiya va retraksiya"
+  },
+  {
+   "time": 149,
+   "label": "Shivir va kamerton sinamalari"
+  },
+  {
+   "time": 180,
+   "label": "Amaliy ko‘nikma qoidalari"
+  },
+  {
+   "time": 209,
+   "label": "Dars xulosasi va mustaqil ta’lim"
+  }
+ ]
+}

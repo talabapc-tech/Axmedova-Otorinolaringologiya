@@ -1,0 +1,318 @@
+{
+  "module": "Otorinolaringologiya",
+  "spec": "50910302 • Hamshiralik ishi",
+  "teacher": "Axmedova Roxila",
+  "org": "Shahrisabz Abu Ali ibn Sino nomidagi jamoat salomatligi texnikumi",
+  "voice": "uz-UZ-MadinaNeural",
+  "rate": "-4%",
+  "slug": "a1",
+  "code": "A-1",
+  "type": "Amaliy",
+  "hours": "4 soat",
+  "title": "Quloq anatomiyasi va otoskopiya",
+  "subtitle": "Mulyajda tuzilmalar, otoskopiya texnikasi, kamerton va shivir sinamalari",
+  "slides": [
+    {
+      "layout": "hero",
+      "badge": "A-1 • AMALIY MASHG‘ULOT • 4 SOAT",
+      "title": "Otoskopiya va quloq anatomiyasi",
+      "subtitle": "Mulyajda tuzilmalarni ko‘rsatish, otoskopiya, shivir va kamerton sinamalari",
+      "diagram": "ear_hero",
+      "pills": [
+        "Mulyaj",
+        "Otoskopiya",
+        "Nog‘ora parda",
+        "Kamerton"
+      ],
+      "narration": "Assalomu alaykum! Bugungi amaliy mashg'ulot quloq anatomiyasi va otoskopiyaga bag'ishlanadi. Siz mulyajda quloq tuzilmalarini ko'rsatasiz, otoskop va voronkalarni tayyorlaysiz, otoskopiyani to'g'ri o'tkazasiz, nog'ora pardaning normal va patologik ko'rinishini baholaysiz hamda shivir va kamerton sinamalarini bajarasiz.",
+      "fx": [
+        {
+          "type": "pulse",
+          "x": 320,
+          "y": 310,
+          "r": 118,
+          "grow": 170,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 0.45
+        }
+      ],
+      "tags": [
+        "Amaliy ko‘nikma",
+        "OSCE"
+      ],
+      "id": 1
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "02 • NORMAL MANZARA",
+      "title": "Normal nog‘ora parda",
+      "subtitle": "Otoskopik orientirlar",
+      "diagram": "tympanic",
+      "cards": [
+        {
+          "num": "01",
+          "accent": "cyan",
+          "heading": "Rang",
+          "text": "Sadafsimon-kulrang, yarim shaffof, tekis."
+        },
+        {
+          "num": "02",
+          "accent": "blue",
+          "heading": "Yorug‘lik konusi",
+          "text": "Old-pastki kvadrantda: o‘ng quloqda soat 5, chap quloqda soat 7."
+        },
+        {
+          "num": "03",
+          "accent": "indigo",
+          "heading": "Bolg‘acha dastasi",
+          "text": "Oq chiziq; yuqori uchida kalta o‘simta nuqta bo‘lib ko‘rinadi."
+        }
+      ],
+      "narration": "Otoskopiyada normal nog'ora parda sadafsimon kulrang, yarim shaffof va tekis. Old pastki kvadrantda yorug'lik konusi ko'rinadi: o'ng quloqda u soat beshga, chap quloqda soat yetti tomonga yo'nalgan. Bolg'acha dastasi oq chiziq shaklida, yuqori uchida kalta o'simta nuqta bo'lib ko'rinadi. Yuqorida kichik bo'shashgan qism, pars flaccida joylashgan. Pardani ikki chiziq bilan to'rt kvadrantga bo'lamiz.",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 430,
+          "y": 280,
+          "r": 200,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 2.0
+        }
+      ],
+      "mode": "normal",
+      "caption": "O‘ng quloq: konus soat 5 da",
+      "id": 2
+    },
+    {
+      "layout": "pipeline",
+      "badge": "03 • OTOSKOPIYA ALGORITMI",
+      "title": "Otoskopiya bosqichlari",
+      "subtitle": "Xavfsiz va to‘g‘ri tekshiruv",
+      "diagram": "signal_flow",
+      "steps": [
+        {
+          "num": "1",
+          "label": "Tayyorgarlik",
+          "sub": "Qo‘l yuvish, voronka"
+        },
+        {
+          "num": "2",
+          "label": "Tushuntirish",
+          "sub": "Rozilik, qulay holat"
+        },
+        {
+          "num": "3",
+          "label": "Supra tortish",
+          "sub": "Kattalar: yuqoriga-orqaga"
+        },
+        {
+          "num": "4",
+          "label": "Voronka",
+          "sub": "Faqat tog‘ayli qismigacha"
+        },
+        {
+          "num": "5",
+          "label": "Baholash",
+          "sub": "Yo‘l va parda"
+        }
+      ],
+      "compare": [
+        {
+          "title": "Bolalarda",
+          "accent": "cyan",
+          "desc": "3 yoshgacha supra pastga va orqaga tortiladi; bola ota-ona tizzasida yumshoq fiksatsiya qilinadi, kichik voronka tanlanadi."
+        },
+        {
+          "title": "Tartib va xavfsizlik",
+          "accent": "indigo",
+          "desc": "Avval sog‘lom quloq, har bir quloq uchun alohida voronka; kichik barmoq bemor yuziga tayanadi."
+        }
+      ],
+      "narration": "Otoskopiya bosqichma bosqich o'tkaziladi. Avval qo'llar yuviladi, mos o'lchamli toza voronka tanlanadi. Bemorga muolaja tushuntiriladi va qulay o'tqaziladi. Quloq suprasi tortiladi: kattalarda yuqoriga va orqaga, uch yoshgacha bolalarda pastga va orqaga. Voronka ko'rish nazorati ostida faqat tog'ayli qismigacha kiritiladi. Avval sog'lom quloq tekshiriladi, har bir quloq uchun alohida voronka ishlatiladi. Kichik barmoq bemor yuziga tayanadi, shunda voronka chuqur kirib ketmaydi.",
+      "id": 3
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "04 • PATOLOGIK MANZARA",
+      "title": "O‘tkir o‘rta otit manzarasi",
+      "subtitle": "Kataral bosqich",
+      "diagram": "tympanic",
+      "cards": [
+        {
+          "num": "Parda",
+          "accent": "rose",
+          "heading": "Giperemiya va bo‘rtish",
+          "text": "Parda qizargan, bo‘rtgan, yorug‘lik konusi yo‘q."
+        },
+        {
+          "num": "Belgi",
+          "accent": "amber",
+          "heading": "Og‘riq va isitma",
+          "text": "Kechasi kuchayuvchi pulsatsion og‘riq."
+        },
+        {
+          "num": "Chora",
+          "accent": "cyan",
+          "heading": "Shifokorga yuboring",
+          "text": "Harorat, og‘riq va ajralma kuzatiladi."
+        }
+      ],
+      "narration": "O'tkir o'rta otitning kataral bosqichida nog'ora parda qizargan va bo'rtgan bo'ladi, yorug'lik konusi yo'qoladi, bolg'acha dastasi ko'rinmay qoladi. Bemor kechasi kuchayadigan pulsatsion og'riq va isitmadan shikoyat qiladi. Bolalarda yig'lash va quloqni ushlash kuzatiladi. Yig'lagandan keyin parda qizarishi mumkinligini esda tuting. Hamshira topilmani yozadi va bemorni shifokorga yuboradi.",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 430,
+          "y": 280,
+          "r": 200,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 2.0
+        }
+      ],
+      "mode": "otitis",
+      "caption": "Otit: giperemiya, konus yo‘q",
+      "id": 4
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "05 • PATOLOGIK MANZARA",
+      "title": "Perforatsiya va retraksiya",
+      "subtitle": "Parda teshigi va tortilishi",
+      "diagram": "tympanic",
+      "cards": [
+        {
+          "num": "Teshik",
+          "accent": "rose",
+          "heading": "Perforatsiya",
+          "text": "Qora teshik; quloqdan yiring chiqishi mumkin; yuvish taqiqlanadi."
+        },
+        {
+          "num": "Tortilish",
+          "accent": "amber",
+          "heading": "Retraksiya",
+          "text": "Parda ichkariga tortilgan — Yevstaxiy nayi buzilgan."
+        },
+        {
+          "num": "Xolesteatoma",
+          "accent": "indigo",
+          "heading": "Pars flaccida",
+          "text": "Yuqori qismda teshik va oq massa — xavfli shakl."
+        }
+      ],
+      "narration": "Nog'ora pardada teshik, ya'ni perforatsiya qora dog' shaklida ko'rinadi, quloqdan yiring chiqishi mumkin. Perforatsiya bo'lsa quloqni yuvish va spirtli tomchi tomizish mumkin emas. Parda ichkariga tortilgan bo'lsa, bu Yevstaxiy nayi funksiyasining buzilishini bildiradi. Pardaning yuqori qismida teshik va oq massa ko'rinsa, bu xolesteatoma belgisi bo'lishi mumkin va shifokor ko'rigi shart.",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 430,
+          "y": 280,
+          "r": 200,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 2.0
+        }
+      ],
+      "mode": "perf",
+      "caption": "Perforatsiya",
+      "id": 5
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "06 • ESHITISH SINAMALARI",
+      "title": "Shivir va kamerton sinamalari",
+      "subtitle": "Rinne va Veber amaliyoti",
+      "diagram": "audiogram",
+      "cards": [
+        {
+          "num": "6 m",
+          "accent": "cyan",
+          "heading": "Shivir",
+          "text": "Me’yorda shivir 6 metrdan eshitiladi."
+        },
+        {
+          "num": "Rinne",
+          "accent": "blue",
+          "heading": "So‘rg‘ichsimon o‘simta → quloq oldi",
+          "text": "Havo uzoqroq eshitilsa (+), suyak uzoqroq bo‘lsa (–)."
+        },
+        {
+          "num": "Veber",
+          "accent": "indigo",
+          "heading": "Bosh tepasi",
+          "text": "Tovush qaysi quloqda baland ekanini so‘rang."
+        }
+      ],
+      "narration": "Shivirlab so'zlash sinamasida bemor tekshiruvchiga yon tomoni bilan turadi, ikkinchi quloq yopiladi, tekshiruvchi ikki xonali sonlarni shivirlab aytadi. Me'yorda shivir olti metrdan eshitiladi. Kamerton sinamalarida Rinne uchun oyoqcha so'rg'ichsimon o'simtaga, keyin quloq oldiga qo'yiladi. Veber uchun kamerton bosh tepasiga qo'yiladi va bemor tovush qaysi quloqda baland ekanini aytadi. Natijalar birgalikda talqin qilinadi.",
+      "fx": [],
+      "mode": "conductive",
+      "id": 6
+    },
+    {
+      "layout": "clinical",
+      "badge": "07 • HAMSHIRALIK AMALIYOTI",
+      "title": "Amaliy ko‘nikma qoidalari",
+      "subtitle": "Otoskopiyada xavfsizlik",
+      "diagram": "clinical_cards",
+      "alerts": [
+        {
+          "icon": "check",
+          "accent": "cyan",
+          "tag": "AMALIY KO‘NIKMA",
+          "heading": "Avval sog‘lom quloq",
+          "text": "Infeksiyani sog‘lom quloqqa o‘tkazmaslik uchun har bir quloq uchun alohida voronka.",
+          "foot": "Bir martalik voronka — chiqindi konteyneriga"
+        },
+        {
+          "icon": "hand",
+          "accent": "amber",
+          "tag": "TEXNIKA",
+          "heading": "Kichik barmoq tayanchi",
+          "text": "Bemor boshini siljitsa ham voronka chuqurga kirib ketmaydi.",
+          "foot": "Voronka faqat tog‘ayli qismigacha"
+        },
+        {
+          "icon": "alert",
+          "accent": "rose",
+          "tag": "XAVFSIZLIK",
+          "heading": "Og‘riq — to‘xtash signali",
+          "text": "Kuchli og‘riq yoki bosh aylanishida tekshiruvni to‘xtating.",
+          "foot": "Suyakli qism juda sezgir"
+        }
+      ],
+      "narration": "Otoskopiyada uchta muhim qoida. Birinchi, avval sog'lom quloq tekshiriladi va har bir quloq uchun alohida voronka ishlatiladi. Ikkinchi, otoskopni ushlagan qo'lning kichik barmog'ini bemor yuziga tayang, shunda voronka chuqur kirib ketmaydi. Uchinchi, bemor kuchli og'riq yoki bosh aylanishini sezsa, tekshiruvni to'xtating, chunki tashqi eshituv yo'lining suyakli qismi juda sezgir.",
+      "id": 7
+    },
+    {
+      "layout": "outro",
+      "badge": "08 • XULOSA VA TOPSHIRIQ",
+      "title": "Dars xulosasi va mustaqil ta’lim",
+      "subtitle": "Bilimlarni mustahkamlash uchun asosiy tayanch nuqtalar",
+      "diagram": "outro_rings",
+      "summary": [
+        "Normal parda: sadafsimon-kulrang, yorug‘lik konusi old-pastki kvadrantda",
+        "Otoskopiya: supra kattalarda yuqoriga-orqaga, 3 yoshgacha pastga-orqaga",
+        "Avval sog‘lom quloq; Rinne va Veber birga talqin qilinadi"
+      ],
+      "homework": {
+        "label": "MUSTAQIL TA’LIM TOPSHIRIG‘I (2 SOAT)",
+        "topic": "Otoskopiya o‘tkazish texnikasi va quloq pardasining normal ko‘rinishini o‘rganish",
+        "eval": "Baholash: amaliy ko‘nikmani namoyish etish (otoskopiya), og‘zaki so‘rov."
+      },
+      "narration": "Xulosa. Normal nog'ora parda sadafsimon kulrang bo'lib, old pastki kvadrantda yorug'lik konusi ko'rinadi. Otoskopiyada supra kattalarda yuqoriga va orqaga, uch yoshgacha bolalarda pastga va orqaga tortiladi. Avval sog'lom quloq tekshiriladi. Rinne va Veber sinamalari birgalikda talqin qilinadi. Mustaqil ta'lim: otoskopiya texnikasini mashq qiling va pardaning normal ko'rinishini o'rganing.",
+      "id": 8
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+ "slug": "a6",
+ "duration": 246.626,
+ "chapters": [
+  {
+   "time": 0,
+   "label": "Halqum kasalliklarida hamshiralik ishi"
+  },
+  {
+   "time": 26,
+   "label": "Paratonzillyar abssess"
+  },
+  {
+   "time": 59,
+   "label": "Adenotomiya va tonzillektomiya"
+  },
+  {
+   "time": 90,
+   "label": "Operatsiyadan keyingi parvarish"
+  },
+  {
+   "time": 123,
+   "label": "Halqum orti abssessi"
+  },
+  {
+   "time": 153,
+   "label": "Yot jism va kuyish"
+  },
+  {
+   "time": 183,
+   "label": "Hamshira uchun muhim qoidalar"
+  },
+  {
+   "time": 214,
+   "label": "Dars xulosasi va mustaqil ta’lim"
+  }
+ ]
+}

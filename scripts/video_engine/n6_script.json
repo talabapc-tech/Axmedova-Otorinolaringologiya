@@ -1,0 +1,418 @@
+{
+  "module": "Otorinolaringologiya",
+  "spec": "50910302 • Hamshiralik ishi",
+  "teacher": "Axmedova Roxila",
+  "org": "Shahrisabz Abu Ali ibn Sino nomidagi jamoat salomatligi texnikumi",
+  "voice": "uz-UZ-MadinaNeural",
+  "rate": "-4%",
+  "slug": "n6",
+  "code": "N-6",
+  "type": "Nazariy",
+  "hours": "2 soat",
+  "title": "Halqum anatomiyasi va LOR asboblari",
+  "subtitle": "Halqum bo‘limlari, limfadenoid halqa, faringoskopiya va uskunalar",
+  "slides": [
+    {
+      "layout": "hero",
+      "badge": "N-6 • NAZARIY MASHG‘ULOT • 2 SOAT",
+      "title": "Halqumning tuzilishi va vazifalari",
+      "subtitle": "Uch bo‘lim, limfadenoid halqa, tekshirish usullari va LOR asboblari",
+      "diagram": "throat_hero",
+      "pills": [
+        "Halqum bo‘limlari",
+        "6 murtak",
+        "Faringoskopiya",
+        "LOR asboblari"
+      ],
+      "narration": "Assalomu alaykum! Bugungi dars halqumga bag'ishlanadi. Halqumning uchta bo'limi, devor qatlamlari, Pirogov Valdeyer limfadenoid halqasi va tanglay murtaklari, halqum atrofi bo'shliqlari, fiziologik vazifalari, faringoskopiya texnikasi hamda zamonaviy LOR asbob uskunalari va ularni sterilizatsiya qilish haqida gaplashamiz.",
+      "fx": [
+        {
+          "type": "pulse",
+          "x": 320,
+          "y": 310,
+          "r": 118,
+          "grow": 170,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 0.45
+        }
+      ],
+      "tags": [
+        "Halqum",
+        "Asboblar"
+      ],
+      "id": 1
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "02 • HALQUM BO‘LIMLARI",
+      "title": "Halqumning uch bo‘limi",
+      "subtitle": "Burun-halqum, og‘iz-halqum, hiqildoq-halqum",
+      "diagram": "pharynx",
+      "cards": [
+        {
+          "num": "01",
+          "accent": "cyan",
+          "heading": "Burun-halqum",
+          "text": "Choanadan yumshoq tanglaygacha; adenoid va Yevstaxiy nayi teshiklari."
+        },
+        {
+          "num": "02",
+          "accent": "indigo",
+          "heading": "Og‘iz-halqum",
+          "text": "Yumshoq tanglaydan hiqildoq usti suyagigacha; tanglay murtaklari."
+        },
+        {
+          "num": "03",
+          "accent": "amber",
+          "heading": "Hiqildoq-halqum",
+          "text": "Qizilo‘ngachgacha; noksimon cho‘ntaklarda yot jismlar qoladi."
+        }
+      ],
+      "narration": "Halqum o'n ikki o'n to'rt santimetr uzunlikdagi mushak fibroz naycha bo'lib, bosh suyagi asosidan oltinchi bo'yin umurtqasigacha davom etadi va qizilo'ngachga o'tadi. U uch bo'limga bo'linadi. Burun halqum choanadan yumshoq tanglaygacha, unda adenoid va Yevstaxiy nayi teshiklari joylashgan. Og'iz halqum yumshoq tanglaydan hiqildoq usti suyagigacha, unda tanglay murtaklari bor. Hiqildoq halqum qizilo'ngachgacha, uning noksimon cho'ntaklarida yot jismlar qolib ketadi.",
+      "fx": [
+        {
+          "type": "flow",
+          "pts": [
+            [
+              200,
+              255
+            ],
+            [
+              330,
+              250
+            ],
+            [
+              470,
+              236
+            ],
+            [
+              545,
+              300
+            ],
+            [
+              535,
+              400
+            ],
+            [
+              528,
+              515
+            ]
+          ],
+          "n": 6,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 0.28
+        }
+      ],
+      "id": 2
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "03 • LIMFADENOID HALQA",
+      "title": "Pirogov–Valdeyer limfadenoid halqasi",
+      "subtitle": "Olti murtak — immun himoya darvozasi",
+      "diagram": "concept_map",
+      "cards": [
+        {
+          "num": "6",
+          "accent": "cyan",
+          "heading": "Olti murtak",
+          "text": "2 tanglay, 2 nay, 1 halqum (adenoid) va 1 til murtagi."
+        },
+        {
+          "num": "IgA",
+          "accent": "blue",
+          "heading": "Immun himoya",
+          "text": "Limfotsitlar va antitanalar ishlab chiqariladi, ayniqsa bolalikda."
+        },
+        {
+          "num": "Xavf",
+          "accent": "amber",
+          "heading": "Surunkali o‘choq",
+          "text": "Surunkali yallig‘lanishda murtaklar infeksiya o‘chog‘iga aylanadi."
+        }
+      ],
+      "narration": "Halqumning kirish qismida limfoid to'qimadan iborat Pirogov Valdeyer limfadenoid halqasi joylashgan. U olti murtakdan iborat: ikkita tanglay murtagi, ikkita nay murtagi, bitta halqum yoki adenoid murtagi va bitta til murtagi. Halqa kirib kelayotgan infeksiya va allergenlar bilan birinchi uchrashadi, immunitetning shakllanishida, ayniqsa bolalarda, muhim rol o'ynaydi. Surunkali yallig'lanishda esa murtaklar infeksiya o'chog'iga aylanishi mumkin.",
+      "fx": [
+        {
+          "type": "pulse",
+          "x": 430,
+          "y": 280,
+          "r": 86,
+          "grow": 60,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 0.5
+        }
+      ],
+      "center": "Pirogov–Valdeyer halqasi",
+      "nodes": [
+        {
+          "label": "Tanglay",
+          "sub": "2 ta"
+        },
+        {
+          "label": "Nay",
+          "sub": "2 ta"
+        },
+        {
+          "label": "Halqum",
+          "sub": "1 ta, adenoid"
+        },
+        {
+          "label": "Til",
+          "sub": "1 ta"
+        },
+        {
+          "label": "Immun himoya",
+          "sub": "IgA, limfotsit"
+        },
+        {
+          "label": "Surunkali o‘choq",
+          "sub": "tonzillit"
+        }
+      ],
+      "id": 3
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "04 • TANGLAY MURTAGI",
+      "title": "Tanglay murtagi tuzilishi",
+      "subtitle": "Kriptalar, kapsula va qon ta’minoti",
+      "diagram": "tonsils",
+      "cards": [
+        {
+          "num": "10–20",
+          "accent": "cyan",
+          "heading": "Kripta (lakuna)",
+          "text": "Chuqur tarmoqlangan; oziq qoldiqlari va mikroblar to‘planadi."
+        },
+        {
+          "num": "I–III",
+          "accent": "blue",
+          "heading": "Murtak kattaligi",
+          "text": "Yoylar va o‘rta chiziq oralig‘iga nisbatan uch darajada baholanadi."
+        },
+        {
+          "num": "IX",
+          "accent": "indigo",
+          "heading": "Innervatsiya",
+          "text": "Til-halqum nervi; og‘riq quloqqa tarqalishi mumkin."
+        }
+      ],
+      "narration": "Tanglay murtagi tanglay yoylari orasidagi chuqurchada joylashgan bodom shaklidagi limfoid a'zo. Uning yuzasida o'n yigirmata kripta bor, ular chuqur tarmoqlangan, shuning uchun oziq qoldiqlari va mikroblar to'planadi. Murtak kapsula bilan o'ralgan, qon bilan yuz arteriyasi tarmoqlaridan ta'minlanadi, shilliq qavati til halqum nervi bilan innervatsiya qilinadi. Murtaklar kattaligi uch darajada baholanadi.",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 316,
+          "y": 290,
+          "r": 60,
+          "color": [
+            251,
+            113,
+            133
+          ]
+        },
+        {
+          "type": "glow",
+          "x": 544,
+          "y": 290,
+          "r": 60,
+          "color": [
+            251,
+            113,
+            133
+          ]
+        }
+      ],
+      "mode": "normal",
+      "caption": "Normal murtaklar",
+      "id": 4
+    },
+    {
+      "layout": "split_metrics",
+      "badge": "05 • FIZIOLOGIYA",
+      "title": "Halqumning fiziologik funksiyalari",
+      "subtitle": "Yutish, nafas, himoya, nutq va eshitish",
+      "diagram": "pharynx",
+      "metrics": [
+        {
+          "value": "5",
+          "label": "Asosiy funksiya",
+          "accent": "cyan"
+        },
+        {
+          "value": "3",
+          "label": "Yutish fazasi: og‘iz, halqum, qizilo‘ngach",
+          "accent": "blue"
+        }
+      ],
+      "cards": [
+        {
+          "num": "Yutish",
+          "accent": "cyan",
+          "heading": "Aspiratsiyadan himoya",
+          "text": "Yumshoq tanglay burun-halqumni, hiqildoq usti hiqildoqni yopadi."
+        },
+        {
+          "num": "Immun",
+          "accent": "amber",
+          "heading": "Murtaklar",
+          "text": "Himoya, rezonans va Yevstaxiy nayi orqali quloq ventilyatsiyasi."
+        }
+      ],
+      "narration": "Halqumning beshta vazifasi bor: yutish, nafas olish, himoya, nutq rezonatori va eshitish. Yutish uch fazada o'tadi: og'iz, halqum va qizilo'ngach fazalari. Halqum fazasida yumshoq tanglay burun halqumni, hiqildoq usti esa hiqildoqni yopadi, shuning uchun ovqat nafas yo'liga tushmaydi. Murtaklar immun himoyani ta'minlaydi, Yevstaxiy nayi orqali esa o'rta quloq havo bilan ta'minlanadi.",
+      "fx": [
+        {
+          "type": "flow",
+          "pts": [
+            [
+              200,
+              255
+            ],
+            [
+              330,
+              250
+            ],
+            [
+              470,
+              236
+            ],
+            [
+              545,
+              300
+            ],
+            [
+              535,
+              400
+            ],
+            [
+              528,
+              515
+            ]
+          ],
+          "n": 6,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 0.28
+        }
+      ],
+      "id": 5
+    },
+    {
+      "layout": "pipeline",
+      "badge": "06 • FARINGOSKOPIYA",
+      "title": "Faringoskopiya bosqichlari",
+      "subtitle": "Og‘iz-halqumni to‘g‘ri ko‘rish algoritmi",
+      "diagram": "signal_flow",
+      "steps": [
+        {
+          "num": "1",
+          "label": "Tayyorgarlik",
+          "sub": "Qo‘l yuvish, yoritish"
+        },
+        {
+          "num": "2",
+          "label": "Tushuntirish",
+          "sub": "Bemor og‘zini ochadi"
+        },
+        {
+          "num": "3",
+          "label": "Shpatel",
+          "sub": "Tilning oldingi 2/3"
+        },
+        {
+          "num": "4",
+          "label": "«A-a-a»",
+          "sub": "Tanglay ko‘tariladi"
+        },
+        {
+          "num": "5",
+          "label": "Baholash",
+          "sub": "Murtak, yoy, orqa devor"
+        }
+      ],
+      "compare": [
+        {
+          "title": "Asosiy xato",
+          "accent": "cyan",
+          "desc": "Shpatelni til ildiziga tegizish qayt qilish refleksini qo‘zg‘atadi va ko‘rishni imkonsiz qiladi."
+        },
+        {
+          "title": "Asboblar",
+          "accent": "indigo",
+          "desc": "Peshona reflektori, shpatel, halqum ko‘zgusi, endoskop; har bemordan keyin dezinfeksiya, yuvish va sterilizatsiya."
+        }
+      ],
+      "narration": "Faringoskopiya bosqichma bosqich o'tkaziladi. Avval qo'llar yuviladi va yoritish sozlanadi, bemorga muolaja tushuntiriladi, u og'zini keng ochadi. Shpatel tilning oldingi uchdan ikki qismiga yumshoq bosiladi, til ildiziga tegmaslik kerak, aks holda qayt qilish refleksi paydo bo'ladi. Bemor a deb tovush chiqaradi, yumshoq tanglay ko'tariladi va murtaklar, yoylar va halqum orqa devori baholanadi. Asboblar har bir bemordan keyin dezinfeksiya, yuvish va sterilizatsiyadan o'tkaziladi.",
+      "id": 6
+    },
+    {
+      "layout": "clinical",
+      "badge": "07 • HAMSHIRALIK AMALIYOTI",
+      "title": "Hamshira uchun muhim qoidalar",
+      "subtitle": "Halqumni tekshirishda xavfsizlik",
+      "diagram": "clinical_cards",
+      "alerts": [
+        {
+          "icon": "check",
+          "accent": "cyan",
+          "tag": "FARINGOSKOPIYA",
+          "heading": "Shpatelni to‘g‘ri qo‘yish",
+          "text": "Tilning oldingi 2/3 qismiga yumshoq bosing; bemor burun orqali xotirjam nafas olsin.",
+          "foot": "Til ildiziga tegmang"
+        },
+        {
+          "icon": "shield",
+          "accent": "rose",
+          "tag": "INFEKSIYA NAZORATI",
+          "heading": "Bir martalik shpatel",
+          "text": "Har bir bemor uchun alohida shpatel; qayta ishlatiladigan asboblar dezinfeksiya va sterilizatsiya qilinadi.",
+          "foot": "Qo‘lqop va niqob kiying"
+        },
+        {
+          "icon": "alert",
+          "accent": "amber",
+          "tag": "DIFTERIYA XUSHYORLIGI",
+          "heading": "Karash — bakteriologik surtma",
+          "text": "Murtaklarda karash bo‘lsa, antibiotikdan oldin burun va tomoqdan surtma oling.",
+          "foot": "Shifokorga xabar bering"
+        }
+      ],
+      "narration": "Halqumni tekshirishda uchta muhim qoida. Birinchisi, shpatelni tilning oldingi qismiga yumshoq qo'ying, til ildiziga tegmang. Ikkinchisi, har bir bemor uchun alohida shpatel ishlating, asboblarni dezinfeksiya va sterilizatsiya qiling, qo'lqop va niqob kiying. Uchinchisi, murtaklarda karash aniqlansa, difteriyani istisno qilish uchun antibiotik boshlashdan oldin burun va tomoqdan bakteriologik surtma oling va shifokorga xabar bering.",
+      "id": 7
+    },
+    {
+      "layout": "outro",
+      "badge": "08 • XULOSA VA TOPSHIRIQ",
+      "title": "Dars xulosasi va mustaqil ta’lim",
+      "subtitle": "Bilimlarni mustahkamlash uchun asosiy tayanch nuqtalar",
+      "diagram": "outro_rings",
+      "summary": [
+        "Halqum 3 bo‘lim: burun-, og‘iz- va hiqildoq-halqum; uzunligi 12–14 sm",
+        "Limfadenoid halqa 6 murtakdan iborat: 2 tanglay, 2 nay, 1 halqum, 1 til",
+        "Faringoskopiyada shpatel tilning oldingi 2/3 qismiga qo‘yiladi"
+      ],
+      "homework": {
+        "label": "MUSTAQIL TA’LIM TOPSHIRIG‘I (1 SOAT)",
+        "topic": "Halqumning limfadenoid halqasi (Pirogov–Valdeyer halqasi) va uning immunologik ahamiyati",
+        "eval": "Baholash: savol-javob, LOR asboblarini nomlash va vazifasini izohlash."
+      },
+      "narration": "Xulosa. Halqum uch bo'limdan iborat va uzunligi o'n ikki o'n to'rt santimetr. Limfadenoid halqa oltita murtakdan tashkil topgan: ikkita tanglay, ikkita nay, bitta halqum va bitta til murtagi. Faringoskopiyada shpatel tilning oldingi uchdan ikki qismiga qo'yiladi. Mustaqil ta'lim: Pirogov Valdeyer halqasi va uning immunologik ahamiyati haqida axborot tayyorlang.",
+      "id": 8
+    }
+  ]
+}

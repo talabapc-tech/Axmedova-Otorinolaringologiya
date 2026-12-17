@@ -1,0 +1,387 @@
+{
+  "module": "Otorinolaringologiya",
+  "spec": "50910302 • Hamshiralik ishi",
+  "teacher": "Axmedova Roxila",
+  "org": "Shahrisabz Abu Ali ibn Sino nomidagi jamoat salomatligi texnikumi",
+  "voice": "uz-UZ-MadinaNeural",
+  "rate": "-4%",
+  "slug": "a5",
+  "code": "A-5",
+  "type": "Amaliy",
+  "hours": "4 soat",
+  "title": "Anginada muolaja algoritmlari",
+  "subtitle": "Faringoskopiya, BL surtma, chayish, ingalyatsiya va izolyatsiya",
+  "slides": [
+    {
+      "layout": "hero",
+      "badge": "A-5 • AMALIY MASHG‘ULOT • 4 SOAT",
+      "title": "Anginada muolaja algoritmlari",
+      "subtitle": "Faringoskopiya, bakteriologik surtma, tomoq chayish, ingalyatsiya",
+      "diagram": "throat_hero",
+      "pills": [
+        "Faringoskopiya",
+        "BL surtma",
+        "Chayish",
+        "Ingalyatsiya"
+      ],
+      "narration": "Assalomu alaykum! Bugungi amaliy mashg'ulotda anginali bemorni parvarishlash va muolajalarni o'rganamiz: faringoskopiya, tomoq va burundan bakteriologik surtma olish, tomoqni chayish, ingalyatsiya, murtaklarga dori surtish, izolyatsiya qoidalari va difteriya shubhasida shoshilinch choralar.",
+      "fx": [
+        {
+          "type": "pulse",
+          "x": 320,
+          "y": 310,
+          "r": 118,
+          "grow": 170,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 0.45
+        }
+      ],
+      "tags": [
+        "Muolajalar",
+        "Parvarish"
+      ],
+      "id": 1
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "02 • FARINGOSKOPIYA",
+      "title": "Faringoskopiyada nimani baholaymiz",
+      "subtitle": "Murtaklar, yoylar, orqa devor",
+      "diagram": "tonsils",
+      "cards": [
+        {
+          "num": "I–III",
+          "accent": "cyan",
+          "heading": "Murtak o‘lchami",
+          "text": "Yoylar va o‘rta chiziq oralig‘iga nisbatan baholanadi."
+        },
+        {
+          "num": "Karash",
+          "accent": "amber",
+          "heading": "Rang va joylashuv",
+          "text": "Sariq-oq yoki kulrang; murtak chegarasida yoki undan tashqarida."
+        },
+        {
+          "num": "Devor",
+          "accent": "blue",
+          "heading": "Orqa devor",
+          "text": "Qizarish, granulalar, shilliq oqib tushishi."
+        }
+      ],
+      "narration": "Faringoskopiyada bemor og'zini keng ochadi, shpatel tilning oldingi uchdan ikki qismiga bosiladi, bemor a deb tovush chiqaradi. Baholanadi: shilliq qavat rangi, yumshoq tanglay va uvula, tanglay yoylari, murtaklar o'lchami birdan uchgacha, ularning rangi, kriptalardagi tiqin va karash, halqum orqa devori. Karash bo'lsa uning rangi, joylashuvi va ko'chish xususiyati yoziladi.",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 316,
+          "y": 290,
+          "r": 60,
+          "color": [
+            251,
+            113,
+            133
+          ]
+        },
+        {
+          "type": "glow",
+          "x": 544,
+          "y": 290,
+          "r": 60,
+          "color": [
+            251,
+            113,
+            133
+          ]
+        }
+      ],
+      "mode": "angina",
+      "caption": "Anginada murtaklar",
+      "id": 2
+    },
+    {
+      "layout": "pipeline",
+      "badge": "03 • BL SURTMA",
+      "title": "Tomoqdan bakteriologik surtma",
+      "subtitle": "Difteriya va streptokokkni aniqlash",
+      "diagram": "signal_flow",
+      "steps": [
+        {
+          "num": "1",
+          "label": "Rozilik, yo‘llanma",
+          "sub": "Ism, yosh, tashxis"
+        },
+        {
+          "num": "2",
+          "label": "Shpatel",
+          "sub": "Tilni bosing"
+        },
+        {
+          "num": "3",
+          "label": "Tampon",
+          "sub": "Til va tishga tegmasdan"
+        },
+        {
+          "num": "4",
+          "label": "Probirka",
+          "sub": "Darhol, steril"
+        },
+        {
+          "num": "5",
+          "label": "Yetkazish",
+          "sub": "2 soat ichida"
+        }
+      ],
+      "compare": [
+        {
+          "title": "Qachon olinadi",
+          "accent": "cyan",
+          "desc": "Antibiotik, chayish va dori surtishdan oldin; tomoq va burundan alohida tamponlar bilan."
+        },
+        {
+          "title": "Shoshilinch",
+          "accent": "indigo",
+          "desc": "Difteriya shubhasida namuna «Shoshilinch» belgisi bilan yuboriladi, bemor izolyatsiya qilinadi, epidemiologga xabar beriladi."
+        }
+      ],
+      "narration": "Tomoqdan bakteriologik surtma antibiotik, chayish va dori surtishdan oldin olinadi. Bemorga muolaja tushuntirilib, yo'llanma to'ldiriladi. Shpatel tilni bosadi, steril tampon til, lab va tishlarga tegmasdan murtaklar, yoylar va karash bor joydan aylantirib surtiladi, so'ngra darhol steril probirkaga solinadi. Burundan alohida tampon ishlatiladi. Namuna ikki soat ichida laboratoriyaga yetkaziladi. Difteriya shubhasida namuna shoshilinch belgisi bilan yuboriladi.",
+      "id": 3
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "04 • CHAYISH",
+      "title": "Tomoqni chayish",
+      "subtitle": "Eritmalar va texnika",
+      "diagram": "concept_map",
+      "cards": [
+        {
+          "num": "5–6",
+          "accent": "cyan",
+          "heading": "Kuniga marta",
+          "text": "Ovqatdan keyin; har safar 100–150 ml eritma."
+        },
+        {
+          "num": "36–40°",
+          "accent": "amber",
+          "heading": "Eritma harorati",
+          "text": "Juda issiq yoki sovuq emas."
+        },
+        {
+          "num": "30 daq",
+          "accent": "blue",
+          "heading": "Ovqat va suv yo‘q",
+          "text": "Chayish yoki dori surtgandan keyin 30 daqiqa."
+        }
+      ],
+      "narration": "Tomoqni chayish mexanik tozalash va antiseptik ta'sir beradi. Kuniga besh olti marta, ovqatdan keyin, o'ttiz olti qirq darajali eritma bilan chayiladi. Eritmalar: furatsillin bir beshming nisbatda, sho'r soda eritmasi, romashka va kalendula damlamasi. Bemor boshini biroz orqaga egib, a tovushi bilan eritmani tomoq orqa devoriga tegizib o'n besh yigirma soniya chayadi va tupuradi. Chayishdan keyin o'ttiz daqiqa ovqat va suv iste'mol qilinmaydi.",
+      "fx": [
+        {
+          "type": "pulse",
+          "x": 430,
+          "y": 280,
+          "r": 86,
+          "grow": 60,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 0.5
+        }
+      ],
+      "center": "Tomoq chayish",
+      "nodes": [
+        {
+          "label": "Furatsillin",
+          "sub": "1:5000"
+        },
+        {
+          "label": "Sho‘r-soda",
+          "sub": "1 stakan suvga"
+        },
+        {
+          "label": "Romashka",
+          "sub": "damlama"
+        },
+        {
+          "label": "Kalendula",
+          "sub": "damlama"
+        },
+        {
+          "label": "Xlorgeksidin",
+          "sub": "0,05%, shifokor"
+        },
+        {
+          "label": "30 daqiqa",
+          "sub": "ovqat va suv yo‘q"
+        }
+      ],
+      "id": 4
+    },
+    {
+      "layout": "split_metrics",
+      "badge": "05 • INGALYATSIYA",
+      "title": "Ingalyatsiya va murtaklarga dori",
+      "subtitle": "Nebulayzer, mahalliy antiseptik",
+      "diagram": "tonsils",
+      "metrics": [
+        {
+          "value": "5–10",
+          "label": "Daqiqa — ingalyatsiya davomiyligi",
+          "accent": "cyan"
+        },
+        {
+          "value": "38°C",
+          "label": "Undan yuqori haroratda ingalyatsiya yo‘q",
+          "accent": "rose"
+        }
+      ],
+      "cards": [
+        {
+          "num": "Bolalar",
+          "accent": "amber",
+          "heading": "Bug‘ kuydiradi",
+          "text": "Bolalarda nebulayzer; issiq bug‘ ustida ingalyatsiya tavsiya etilmaydi."
+        },
+        {
+          "num": "Surtish",
+          "accent": "cyan",
+          "heading": "Antiseptik surtish",
+          "text": "Steril tampon bilan yumshoq; keyin 30 daqiqa ovqat yo‘q."
+        }
+      ],
+      "narration": "Ingalyatsiya dori moddalarini nafas yo'llariga yetkazadi. Nebulayzer bilan besh o'n daqiqa, ovqatdan bir bir yarim soat keyin o'tkaziladi, keyin o'ttiz oltmish daqiqa gaplashmaslik va sovuqqa chiqmaslik tavsiya etiladi. Harorat o'ttiz sakkiz darajadan yuqori bo'lsa, qon ketsa, ingalyatsiya qilinmaydi. Bolalarda issiq bug'dan kuyish xavfi bor. Murtaklarga antiseptik surtish shifokor buyrug'i bilan steril tampon yordamida yumshoq bajariladi.",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 316,
+          "y": 290,
+          "r": 60,
+          "color": [
+            251,
+            113,
+            133
+          ]
+        },
+        {
+          "type": "glow",
+          "x": 544,
+          "y": 290,
+          "r": 60,
+          "color": [
+            251,
+            113,
+            133
+          ]
+        }
+      ],
+      "mode": "chronic",
+      "caption": "Surunkali tonzillit",
+      "id": 5
+    },
+    {
+      "layout": "pipeline",
+      "badge": "06 • PARVARISH",
+      "title": "Anginali bemor parvarishi",
+      "subtitle": "Rejim, parhez va izolyatsiya",
+      "diagram": "signal_flow",
+      "steps": [
+        {
+          "num": "1",
+          "label": "Izolyatsiya",
+          "sub": "Alohida idish, niqob"
+        },
+        {
+          "num": "2",
+          "label": "Yotoq rejimi",
+          "sub": "3–5 kun"
+        },
+        {
+          "num": "3",
+          "label": "Ichimlik",
+          "sub": "Kuniga 2–3 litr"
+        },
+        {
+          "num": "4",
+          "label": "Parhez",
+          "sub": "Yumshoq, iliq"
+        },
+        {
+          "num": "5",
+          "label": "Nazorat",
+          "sub": "Harorat, puls"
+        }
+      ],
+      "compare": [
+        {
+          "title": "Parhez",
+          "accent": "cyan",
+          "desc": "Achchiq, shirin, juda issiq va sovuq ovqatlardan saqlanish; bulon, pyure, yogurt, iliq choy va kompot."
+        },
+        {
+          "title": "Profilaktika",
+          "accent": "indigo",
+          "desc": "Burun nafasini tiklash, chiniqish, tish va surunkali o‘choqlarni sanatsiya qilish, yiliga 2 marta LOR nazorati."
+        }
+      ],
+      "narration": "Anginali bemorni parvarishlash izolyatsiyadan boshlanadi: alohida idish tovoq, sochiq, niqob, xonani tez tez shamollatish va nam tozalash. Uch besh kun yotoq rejimi, kuniga ikki uch litr iliq ichimlik beriladi. Ovqat yumshoq, iliq va vitaminlarga boy bo'lishi kerak. Harorat va puls kuniga uch to'rt marta o'lchanadi. Profilaktika uchun burun nafasi tiklanadi, chiniqish va tish kasalliklarini davolash tavsiya etiladi.",
+      "id": 6
+    },
+    {
+      "layout": "clinical",
+      "badge": "07 • HAMSHIRALIK AMALIYOTI",
+      "title": "Hamshira uchun muhim qoidalar",
+      "subtitle": "Shoshilinch va profilaktik choralar",
+      "diagram": "clinical_cards",
+      "alerts": [
+        {
+          "icon": "alert",
+          "accent": "rose",
+          "tag": "DIFTERIYA SHUBHASI",
+          "heading": "Zich kulrang karash",
+          "text": "Izolyatsiya qiling, BL surtma oling, shifokorga va epidemiologga xabar bering.",
+          "foot": "Kontaktlarni aniqlang"
+        },
+        {
+          "icon": "check",
+          "accent": "cyan",
+          "tag": "BL SURTMA",
+          "heading": "Tilga tegmang, antibiotikdan oldin oling",
+          "text": "Steril tampon, 2 soat ichida laboratoriyaga, yo‘llanma to‘liq yozilgan.",
+          "foot": "Burun va tomoq — alohida tampon"
+        },
+        {
+          "icon": "heart",
+          "accent": "amber",
+          "tag": "ASORAT",
+          "heading": "Bir tomonlama kuchli og‘riq, trizm",
+          "text": "Paratonzillyar abssess ehtimoli: og‘iz ochilmaydi, uvula siljigan — shoshilinch shifokor.",
+          "foot": "Chayish va ingalyatsiya o‘rniga ko‘rik"
+        }
+      ],
+      "narration": "Anginada uchta muhim qoida. Birinchi, murtaklarda zich kulrang karash bo'lsa, difteriya shubhasi bor: bemorni izolyatsiya qiling, bakteriologik surtma oling va shifokor hamda epidemiologga xabar bering. Ikkinchi, surtma olishda tilga tegmang, antibiotikdan oldin oling va ikki soat ichida laboratoriyaga yetkazing. Uchinchi, bir tomonlama kuchli og'riq, og'iz ochilmasligi va uvula siljishi paratonzillyar abssess belgisi, shoshilinch shifokor ko'rigi zarur.",
+      "id": 7
+    },
+    {
+      "layout": "outro",
+      "badge": "08 • XULOSA VA TOPSHIRIQ",
+      "title": "Dars xulosasi va mustaqil ta’lim",
+      "subtitle": "Bilimlarni mustahkamlash uchun asosiy tayanch nuqtalar",
+      "diagram": "outro_rings",
+      "summary": [
+        "Faringoskopiya: shpatel tilning oldingi 2/3 qismiga; murtak I–III daraja",
+        "BL surtma antibiotikdan oldin, tilga tegmasdan, 2 soatda laboratoriyaga",
+        "Chayish kuniga 5–6 marta, 36–40 daraja; keyin 30 daqiqa ovqat va suv yo‘q"
+      ],
+      "homework": {
+        "label": "MUSTAQIL TA’LIM TOPSHIRIG‘I (1 SOAT)",
+        "topic": "Anginada tomoqni chayish, ingalyatsiya qilish va murtaklarga dori surtish texnikasi",
+        "eval": "Baholash: faringoskopiya o‘tkazish, muolaja algoritmini baholash, test."
+      },
+      "narration": "Xulosa. Faringoskopiyada shpatel tilning oldingi uchdan ikki qismiga qo'yiladi. Bakteriologik surtma antibiotikdan oldin, tilga tegmasdan olinadi va ikki soat ichida laboratoriyaga yetkaziladi. Tomoq kuniga besh olti marta chayiladi, keyin o'ttiz daqiqa ovqat va suv iste'mol qilinmaydi. Difteriya shubhasida bemor izolyatsiya qilinadi. Mustaqil ta'lim: tomoq chayish, ingalyatsiya va murtaklarga dori surtish texnikasini mashq qiling.",
+      "id": 8
+    }
+  ]
+}

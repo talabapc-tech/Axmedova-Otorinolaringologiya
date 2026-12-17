@@ -1,0 +1,346 @@
+{
+  "module": "Otorinolaringologiya",
+  "spec": "50910302 • Hamshiralik ishi",
+  "teacher": "Axmedova Roxila",
+  "org": "Shahrisabz Abu Ali ibn Sino nomidagi jamoat salomatligi texnikumi",
+  "voice": "uz-UZ-MadinaNeural",
+  "rate": "-4%",
+  "slug": "a2",
+  "code": "A-2",
+  "type": "Amaliy",
+  "hours": "4 soat",
+  "title": "Quloq muolajalari va parvarish",
+  "subtitle": "Tomchi tomizish, kompress, quloqni yuvish, yot jism va shoshilinch holatlar",
+  "slides": [
+    {
+      "layout": "hero",
+      "badge": "A-2 • AMALIY MASHG‘ULOT • 4 SOAT",
+      "title": "Quloq kasalliklarida hamshiralik ishi",
+      "subtitle": "Tomchi tomizish, isituvchi kompress, quloqni yuvish va shoshilinch yordam",
+      "diagram": "ear_hero",
+      "pills": [
+        "Tomchi",
+        "Kompress",
+        "Yuvish",
+        "Yot jism"
+      ],
+      "narration": "Assalomu alaykum! Bugungi amaliy mashg'ulotda quloq kasalliklari bilan og'rigan bemorlarni parvarishlash muolajalarini o'rganamiz: quloqqa dori tomizish, isituvchi kompress qo'yish, tashqi eshituv yo'lini yuvish, quloqdagi yot jism va quloqdan qon yoki likvor oqqanda shoshilinch yordam.",
+      "fx": [
+        {
+          "type": "pulse",
+          "x": 320,
+          "y": 310,
+          "r": 118,
+          "grow": 170,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 0.45
+        }
+      ],
+      "tags": [
+        "Amaliy muolajalar",
+        "Parvarish"
+      ],
+      "id": 1
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "02 • TOMCHI TOMIZISH",
+      "title": "Quloqqa dori tomizish",
+      "subtitle": "Harorat, holat va texnika",
+      "diagram": "outer_ear",
+      "cards": [
+        {
+          "num": "36–37°",
+          "accent": "amber",
+          "heading": "Faqat iliq eritma",
+          "text": "Sovuq tomchi vestibulyar apparatni ta’sirlab bosh aylantiradi."
+        },
+        {
+          "num": "Holat",
+          "accent": "cyan",
+          "heading": "Kasal quloq tepada",
+          "text": "Bemor sog‘lom yonboshiga yotadi; supra kattalarda yuqoriga-orqaga."
+        },
+        {
+          "num": "Tragus",
+          "accent": "blue",
+          "heading": "Tragusni bosing",
+          "text": "Tomchi chuqurga o‘tadi; bemor 5–10 daqiqa yotadi."
+        }
+      ],
+      "narration": "Quloqqa dori tomizishdan oldin eritma tana haroratigacha, ya'ni o'ttiz olti o'ttiz yetti darajagacha isitiladi, chunki sovuq tomchi vestibulyar apparatni ta'sirlab, bosh aylanishi va ko'ngil aynishini chaqiradi. Bemor sog'lom yonboshiga yotadi, kasal quloq tepada bo'ladi. Supra kattalarda yuqoriga va orqaga tortiladi, uch besh tomchi eshituv yo'li devoriga tomiziladi, tragus bir necha marta bosiladi. Bemor besh o'n daqiqa shu holatda yotadi.",
+      "fx": [],
+      "id": 2
+    },
+    {
+      "layout": "pipeline",
+      "badge": "03 • ALGORITM",
+      "title": "Tomchi tomizish algoritmi",
+      "subtitle": "Bexato bajarish ketma-ketligi",
+      "diagram": "signal_flow",
+      "steps": [
+        {
+          "num": "1",
+          "label": "Buyruq tekshiruvi",
+          "sub": "Dori, doza, allergiya"
+        },
+        {
+          "num": "2",
+          "label": "Isitish",
+          "sub": "36–37 daraja"
+        },
+        {
+          "num": "3",
+          "label": "Holat",
+          "sub": "Kasal quloq tepada"
+        },
+        {
+          "num": "4",
+          "label": "Tomizish",
+          "sub": "3–5 tomchi, devorga"
+        },
+        {
+          "num": "5",
+          "label": "Tragus",
+          "sub": "Bosish, 5–10 daq."
+        }
+      ],
+      "compare": [
+        {
+          "title": "Qarshi ko‘rsatma",
+          "accent": "cyan",
+          "desc": "Perforatsiyada spirtli yoki ototoksik tomchilar tomizilmaydi; yot jism yoki qon/likvor oqishida tomizish mumkin emas."
+        },
+        {
+          "title": "Turunda",
+          "accent": "indigo",
+          "desc": "Ajralma bor bo‘lsa avval quruq tualet qilinadi; so‘ng dori namlangan turunda 2–3 soatga qoldiriladi."
+        }
+      ],
+      "narration": "Tomchi tomizish algoritmi. Avval shifokor buyrug'i, dori nomi, dozasi va bemorning allergiyasi tekshiriladi. Dori o'ttiz olti o'ttiz yetti darajagacha isitiladi. Bemor kerakli holatga keltiriladi. Pipetka devor yaqinida ushlanib uch besh tomchi tomiziladi, pipetka quloqqa tegmaydi. Keyin tragus bosiladi va bemor besh o'n daqiqa yotadi. Perforatsiyada spirtli tomchilar tomizilmaydi. Ajralma bo'lsa, avval turunda bilan quruq tualet qilinadi.",
+      "id": 3
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "04 • KOMPRESS",
+      "title": "Isituvchi yarim spirtli kompress",
+      "subtitle": "Uch qavatli kompress",
+      "diagram": "concept_map",
+      "cards": [
+        {
+          "num": "3",
+          "accent": "cyan",
+          "heading": "Qavat",
+          "text": "Nam doka, kompress qog‘ozi, paxta; bint bilan mahkamlanadi."
+        },
+        {
+          "num": "6–8 s",
+          "accent": "blue",
+          "heading": "Muddat",
+          "text": "Teri tekshiriladi; qizarish me’yor, kuyish — olinadi."
+        },
+        {
+          "num": "Qarshi",
+          "accent": "rose",
+          "heading": "Qo‘llanmaydi",
+          "text": "Yiring oqayotgan, teri yallig‘langan yoki isitma yuqori bo‘lsa."
+        }
+      ],
+      "narration": "Isituvchi yarim spirtli kompress uch qavatdan iborat. Ichki qavat quloq suprasi uchun teshigi bor, yarim spirtli eritmaga namlangan va yaxshi siqilgan doka. O'rta qavat kompress qog'ozi yoki kleyonka, tashqi qavat paxta. Barcha qavatlar bint bilan mahkam, lekin qisib qo'ymasdan boshga bog'lanadi. Kompress olti sakkiz soat qoldiriladi. Quloqdan yiring oqayotgan bo'lsa, teri yallig'langan yoki harorat yuqori bo'lsa, kompress qo'llanmaydi.",
+      "fx": [
+        {
+          "type": "pulse",
+          "x": 430,
+          "y": 280,
+          "r": 86,
+          "grow": 60,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 0.5
+        }
+      ],
+      "center": "Kompress",
+      "nodes": [
+        {
+          "label": "1-qavat",
+          "sub": "nam doka, teshikli"
+        },
+        {
+          "label": "2-qavat",
+          "sub": "kompress qog‘ozi"
+        },
+        {
+          "label": "3-qavat",
+          "sub": "paxta qatlami"
+        },
+        {
+          "label": "Bint",
+          "sub": "mahkam, siqmasdan"
+        },
+        {
+          "label": "Muddat",
+          "sub": "6–8 soat"
+        },
+        {
+          "label": "Qarshi ko‘rsatma",
+          "sub": "yiring, teri yallig‘i"
+        }
+      ],
+      "id": 4
+    },
+    {
+      "layout": "pipeline",
+      "badge": "05 • QULOQNI YUVISH",
+      "title": "Oltingugurt tiqinini yuvish",
+      "subtitle": "Jane shpritsi bilan xavfsiz usul",
+      "diagram": "signal_flow",
+      "steps": [
+        {
+          "num": "1",
+          "label": "Yumshatish",
+          "sub": "3–4 kun tomchi"
+        },
+        {
+          "num": "2",
+          "label": "Parda butunligi",
+          "sub": "Shifokor tekshiradi"
+        },
+        {
+          "num": "3",
+          "label": "Eritma",
+          "sub": "37 daraja, 150–200 ml"
+        },
+        {
+          "num": "4",
+          "label": "Oqim",
+          "sub": "Yuqori-orqa devorga"
+        },
+        {
+          "num": "5",
+          "label": "Nazorat",
+          "sub": "Otoskopiya, eshitish"
+        }
+      ],
+      "compare": [
+        {
+          "title": "Qachon yuvish mumkin emas",
+          "accent": "cyan",
+          "desc": "Perforatsiya, o‘tkir otit, quloq operatsiyasi anamnezi, o‘simlik urug‘i (no‘xat, loviya) tushgan holat."
+        },
+        {
+          "title": "Muolaja paytida",
+          "accent": "indigo",
+          "desc": "Bosh aylanishi, og‘riq yoki ko‘ngil aynishi paydo bo‘lsa, yuvishni darhol to‘xtating."
+        }
+      ],
+      "narration": "Oltingugurt tiqinini yuvish ikki bosqichda o'tkaziladi. Avval tiqin uch to'rt kun davomida yumshatiladi. Yuvishdan oldin shifokor nog'ora parda butunligini tekshiradi. Yuvish uchun to'ng'ich yuz ellik ikki yuz millilitrli Jane shpritsiga o'ttiz yetti darajali eritma tortiladi. Oqim eshituv yo'lining yuqori orqa devoriga yo'naltiriladi, nog'ora pardaga to'g'ridan to'g'ri emas. Perforatsiya bo'lsa yuvish mumkin emas. Muolajadan keyin otoskopiya takrorlanadi va eshitish baholanadi.",
+      "id": 5
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "06 • PERFORATSIYA",
+      "title": "Parda perforatsiyasida cheklovlar",
+      "subtitle": "Nega yuvish va spirtli tomchi mumkin emas",
+      "diagram": "tympanic",
+      "cards": [
+        {
+          "num": "Teshik",
+          "accent": "rose",
+          "heading": "Perforatsiya",
+          "text": "Eritma o‘rta quloqqa tushib, infeksiya va bosh aylanishi chaqiradi."
+        },
+        {
+          "num": "Spirt",
+          "accent": "amber",
+          "heading": "Spirtli tomchi",
+          "text": "Og‘riq beradi va ototoksik ta’sir ko‘rsatishi mumkin."
+        },
+        {
+          "num": "Turunda",
+          "accent": "cyan",
+          "heading": "Quruq tualet",
+          "text": "Ajralma turunda bilan olinadi, quloq suvdan asraladi."
+        }
+      ],
+      "narration": "Nog'ora pardada teshik bo'lsa, quloqni yuvish va spirtli tomchilar tomizish mumkin emas. Yuvish eritmasi o'rta quloqqa tushib infeksiya va bosh aylanishini chaqiradi. Spirtli tomchilar kuchli og'riq beradi va ototoksik ta'sir ko'rsatishi mumkin. Bunday bemorlarda quloq quruq turunda bilan tozalanadi, cho'milganda quloq suvdan himoya qilinadi va shifokor tanlagan xavfsiz tomchilar qo'llanadi.",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 430,
+          "y": 280,
+          "r": 200,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 2.0
+        }
+      ],
+      "mode": "perf",
+      "caption": "Perforatsiya — yuvish mumkin emas",
+      "id": 6
+    },
+    {
+      "layout": "clinical",
+      "badge": "07 • HAMSHIRALIK AMALIYOTI",
+      "title": "Shoshilinch holatlar",
+      "subtitle": "Quloqdagi yot jism va jarohat",
+      "diagram": "clinical_cards",
+      "alerts": [
+        {
+          "icon": "alert",
+          "accent": "rose",
+          "tag": "SHOSHILINCH",
+          "heading": "Quloqdan qon yoki likvor",
+          "text": "Yuvmang, tomchi tomizmang; steril salfetka bilan yengil yoping, boshi ko‘tarilgan holatda shifokorni chaqiring.",
+          "foot": "Zich tampon qilinmaydi"
+        },
+        {
+          "icon": "drop",
+          "accent": "amber",
+          "tag": "YOT JISM",
+          "heading": "Hasharot va o‘simlik urug‘i",
+          "text": "Hasharotga iliq moy tomizing; no‘xat va loviya — suv yo‘q, shifokorga.",
+          "foot": "O‘zi olishga urinmang"
+        },
+        {
+          "icon": "heart",
+          "accent": "cyan",
+          "tag": "FURUNKUL",
+          "heading": "Siqmang, quloqni yuvmang",
+          "text": "Chaynashda og‘riq — furunkul belgisi; quruq issiqlik va shifokor buyrug‘i bilan antibiotik.",
+          "foot": "Yiringlasa shifokor kesadi"
+        }
+      ],
+      "narration": "Quloq muolajalarida shoshilinch holatlarni bilish zarur. Quloqdan qon yoki tiniq suyuqlik oqsa, quloqni yuvmang, tomchi tomizmang, steril salfetka bilan yengil yoping va shifokorni chaqiring. Quloqqa hasharot tushsa, iliq o'simlik moyi tomiziladi. No'xat yoki loviya tushgan bo'lsa suv ishlatmang, chunki urug' shishadi. Furunkulni siqmang va yuvmang, chaynashdagi og'riq furunkul belgisi.",
+      "id": 7
+    },
+    {
+      "layout": "outro",
+      "badge": "08 • XULOSA VA TOPSHIRIQ",
+      "title": "Dars xulosasi va mustaqil ta’lim",
+      "subtitle": "Bilimlarni mustahkamlash uchun asosiy tayanch nuqtalar",
+      "diagram": "outro_rings",
+      "summary": [
+        "Quloq tomchisi faqat 36–37 daraja; sovuq tomchi bosh aylantiradi",
+        "Kompress: 3 qavat, 6–8 soat; yiring oqayotgan quloqqa qo‘yilmaydi",
+        "Perforatsiyada yuvish va spirtli tomchi taqiqlanadi; qon/likvor — shoshilinch"
+      ],
+      "homework": {
+        "label": "MUSTAQIL TA’LIM TOPSHIRIG‘I (2 SOAT)",
+        "topic": "Quloqqa dori tomizish, isituvchi kompress qo‘yish va tashqi eshituv yo‘lini yuvish algoritmi",
+        "eval": "Baholash: hamshiralik muolajasi algoritmini bajarish, vaziyatli masala."
+      },
+      "narration": "Xulosa. Quloq tomchisi faqat o'ttiz olti o'ttiz yetti darajada tomiziladi. Kompress uch qavatdan iborat va olti sakkiz soat qo'yiladi, yiring oqayotgan quloqqa qo'yilmaydi. Perforatsiyada quloqni yuvish va spirtli tomchi taqiqlanadi. Quloqdan qon yoki likvor oqsa, shoshilinch yordam kerak. Mustaqil ta'lim: quloqqa tomchi tomizish, kompress va quloqni yuvish algoritmlarini mashq qiling.",
+      "id": 8
+    }
+  ]
+}

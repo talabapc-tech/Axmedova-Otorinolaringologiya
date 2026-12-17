@@ -1,42 +1,10 @@
-export interface QuizItem {
-  q: string;
-  options: string[];
-  answer: number;
-  explain: string;
-}
+import type { Topic, QuizItem, VideoChapter, LectureSection } from "./types";
+import { CONTENT } from "./content";
+import { MEDIA } from "./media";
+import { GLOSSARY_EXTRA, LITERATURE as LIT } from "./content/extras";
 
-export interface VideoChapter {
-  time: number;
-  label: string;
-  tag: string;
-}
-
-export interface LectureSection {
-  heading: string;
-  paragraphs: string[];
-  bullets?: string[];
-}
-
-export interface Topic {
-  slug: string;
-  code: string;
-  num: number;
-  kind: "Nazariy" | "Amaliy";
-  hours: number;
-  title: string;
-  shortTitle: string;
-  independentTask: string;
-  independentHours: number;
-  assessment: string;
-  hasVideo?: boolean;
-  videoDuration?: string;
-  videoChapters?: VideoChapter[];
-  objectives: string[];
-  plan: string[];
-  sections: LectureSection[];
-  nursingPearls: { tag: string; title: string; text: string; tone: "cyan" | "amber" | "rose" }[];
-  quiz: QuizItem[];
-}
+export type { Topic, QuizItem, VideoChapter, LectureSection };
+export type { TableBlock, AlgorithmBlock, CaseBlock, Pearl, TopicContent } from "./types";
 
 export const MODULE = {
   title: "Otorinolaringologiya",
@@ -58,7 +26,7 @@ export const MODULE = {
   },
 };
 
-export const TOPICS: Topic[] = [
+const BASE_TOPICS: Topic[] = [
   {
     slug: "n1",
     code: "N-1",
@@ -873,7 +841,7 @@ export const TOPICS: Topic[] = [
   },
 ];
 
-export const GLOSSARY: { term: string; def: string; group: string }[] = [
+const BASE_GLOSSARY: { term: string; def: string; group: string }[] = [
   { term: "Adenoidlar", def: "Halqum murtagining patologik kattalashishi (ko‘proq bolalarda burun nafasini qiyinlashtiradi).", group: "A" },
   { term: "Angina (O‘tkir tonzillit)", def: "Tanglay murtaklarining o‘tkir yuqumli-yallig‘lanish kasalligi.", group: "A" },
   { term: "Anosmiya", def: "Hid bilish qobiliyatining to‘liq yo‘qolishi.", group: "A" },
@@ -918,13 +886,23 @@ export const GLOSSARY: { term: string; def: string; group: string }[] = [
   { term: "Yevstaxiy nayi", def: "O‘rta quloq bo‘shlig‘ini burun-halqum bilan bog‘lab, bosimni tenglashtiruvchi eshituv nayi.", group: "Y" },
 ];
 
-export const EXAM_BANK: QuizItem[] = [
-  ...TOPICS.flatMap((t) => t.quiz),
-];
 
-export const LITERATURE = [
-  "Xasanov S. A., Qodirov Sh. K. Otorinolaringologiya: tibbiyot kollejlari va texnikumlari uchun darslik. – Toshkent.",
-  "Palchun V. T., Magomedov M. M., Luchixin L. A. Otorinolaringologiya. – Moskva: GEOTAR-Media.",
-  "Hamshiralik ishi asoslari va klinik parvarish standartlari. – Toshkent: O‘zR SSV, 2024.",
-  "Shahrisabz Abu Ali ibn Sino nomidagi jamoat salomatligi texnikumi: «Otorinolaringologiya» fani taqvimiy-mavzular rejasi (2026–2027).",
-];
+export const TOPICS: Topic[] = BASE_TOPICS.map((t) => {
+  const c = CONTENT[t.slug];
+  const m = MEDIA[t.slug];
+  const base: Topic = c ? { ...t, ...c } : t;
+  return m ? { ...base, hasVideo: true, videoDuration: m.duration, videoChapters: m.chapters } : { ...base, hasVideo: false, videoDuration: undefined, videoChapters: undefined };
+});
+
+const GLOSS_SEEN = new Set(BASE_GLOSSARY.map((g) => g.term.toLowerCase()));
+export const GLOSSARY: { term: string; def: string; group: string }[] = [
+  ...BASE_GLOSSARY,
+  ...GLOSSARY_EXTRA.filter((g) => !GLOSS_SEEN.has(g.term.toLowerCase())).map((g) => ({
+    ...g,
+    group: g.term.charAt(0).toUpperCase(),
+  })),
+].sort((a, b) => a.term.localeCompare(b.term, "uz"));
+
+export const EXAM_BANK: QuizItem[] = TOPICS.flatMap((t) => t.quiz);
+
+export const LITERATURE = LIT;

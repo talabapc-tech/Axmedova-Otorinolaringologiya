@@ -1,0 +1,309 @@
+{
+  "module": "Otorinolaringologiya",
+  "spec": "50910302 • Hamshiralik ishi",
+  "teacher": "Axmedova Roxila",
+  "org": "Shahrisabz Abu Ali ibn Sino nomidagi jamoat salomatligi texnikumi",
+  "voice": "uz-UZ-MadinaNeural",
+  "rate": "-4%",
+  "slug": "n3",
+  "code": "N-3",
+  "type": "Nazariy",
+  "hours": "2 soat",
+  "title": "Quloq kasalliklari va surdologiya",
+  "subtitle": "Quloqni tekshirish usullari, otitlar, ichki quloq kasalliklari va eshitishni protezlash",
+  "slides": [
+    {
+      "layout": "hero",
+      "badge": "N-3 • NAZARIY MASHG‘ULOT • 2 SOAT",
+      "title": "Quloq kasalliklari",
+      "subtitle": "Tekshirish usullari, otitlar, ichki quloq kasalliklari va surdologiya",
+      "diagram": "ear_hero",
+      "pills": [
+        "Otoskopiya",
+        "Kamerton",
+        "Otitlar",
+        "Surdologiya"
+      ],
+      "narration": "Assalomu alaykum! Bugungi mavzu quloqni tekshirish usullari, tashqi, o'rta va ichki quloq kasalliklari hamda surdologiya asoslariga bag'ishlanadi. Siz otoskopiya, kamerton sinamalari va audiometriyani, o'tkir va surunkali o'rta otitni, ichki quloq kasalliklarini, eshitish darajalarini va eshitishni protezlash usullarini o'rganasiz.",
+      "fx": [
+        {
+          "type": "pulse",
+          "x": 320,
+          "y": 310,
+          "r": 118,
+          "grow": 170,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 0.45
+        }
+      ],
+      "tags": [
+        "Tashxis + davo",
+        "Surdologiya"
+      ],
+      "id": 1
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "02 • TEKSHIRISH USULLARI",
+      "title": "Quloqni tekshirish: otoskopiya",
+      "subtitle": "Nog‘ora parda — tashxisning asosiy ko‘zgusi",
+      "diagram": "tympanic",
+      "cards": [
+        {
+          "num": "01",
+          "accent": "cyan",
+          "heading": "Anamnez",
+          "text": "Quloq og‘rig‘i, ajralma, eshitish pasayishi, shovqin, bosh aylanishi, ototoksik dorilar."
+        },
+        {
+          "num": "02",
+          "accent": "blue",
+          "heading": "Otoskopiya",
+          "text": "Normal parda sadafsimon-kulrang; yorug‘lik konusi va bolg‘acha dastasi aniq."
+        },
+        {
+          "num": "03",
+          "accent": "indigo",
+          "heading": "Shivir",
+          "text": "Me’yorda shivir 6 metr masofadan eshitiladi."
+        }
+      ],
+      "narration": "Quloqni tekshirish shikoyat va anamnezdan boshlanadi: quloq og'rig'i, quloqdan ajralma, eshitish pasayishi, quloqda shovqin, bosh aylanishi, ototoksik dorilar va shovqinli ish. Keyin quloq suprasi, quloq oldi va orqasi ko'riladi, tragusga bosiladi. Otoskopiyada normal nog'ora parda sadafsimon-kulrang, yorug'lik konusi va bolg'acha dastasi aniq ko'rinadi. Shivirlab so'zlashda sog'lom quloq shivirni olti metr masofadan eshitadi.",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 430,
+          "y": 280,
+          "r": 200,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 2.0
+        }
+      ],
+      "mode": "normal",
+      "caption": "Normal nog‘ora parda",
+      "id": 2
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "03 • KAMERTON VA AUDIOMETRIYA",
+      "title": "Kamerton sinamalari va audiometriya",
+      "subtitle": "Konduktiv va neyrosensor pasayishni ajratish",
+      "diagram": "audiogram",
+      "cards": [
+        {
+          "num": "Rinne",
+          "accent": "cyan",
+          "heading": "Havo va suyak",
+          "text": "Me’yorda havo uzoqroq eshitiladi (+); konduktivda suyak uzoqroq (–)."
+        },
+        {
+          "num": "Veber",
+          "accent": "blue",
+          "heading": "Lateralizatsiya",
+          "text": "Konduktivda kasal quloqqa, neyrosensorda sog‘lom quloqqa."
+        },
+        {
+          "num": "0–25 dB",
+          "accent": "indigo",
+          "heading": "Audiometriya",
+          "text": "Eshitish chegarasi me’yorda 25 desibelgacha."
+        }
+      ],
+      "narration": "Rinne sinamasi havo va suyak o'tkazuvchanligini solishtiradi. Me'yorda havo orqali tovush uzoqroq eshitiladi, bu musbat Rinne. Konduktiv eshitish pasayishida suyak orqali uzoqroq eshitiladi, bu manfiy Rinne. Veber sinamasida kamerton bosh tepasiga qo'yiladi: konduktiv pasayishda tovush kasal quloqqa, neyrosensorda esa sog'lom quloqqa yo'naladi. Tonal audiometriyada me'yoriy eshitish chegarasi nol dan yigirma besh desibelgacha.",
+      "fx": [],
+      "mode": "conductive",
+      "id": 3
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "04 • TASHQI QULOQ",
+      "title": "Tashqi quloq kasalliklari",
+      "subtitle": "Oltingugurt tiqini, furunkul, otomikoz",
+      "diagram": "outer_ear",
+      "cards": [
+        {
+          "num": "Tiqin",
+          "accent": "cyan",
+          "heading": "Oltingugurt tiqini",
+          "text": "Quloq bitishi; avval yumshatiladi, parda butun bo‘lsa yuviladi."
+        },
+        {
+          "num": "Furunkul",
+          "accent": "amber",
+          "heading": "Tashqi quloq furunkuli",
+          "text": "Chaynash va tragusga bosishda kuchli og‘riq; siqish taqiqlanadi."
+        },
+        {
+          "num": "Zamburug‘",
+          "accent": "indigo",
+          "heading": "Otomikoz",
+          "text": "Qichish va kulrang-qora pardalar; zamburug‘ga qarshi davo."
+        }
+      ],
+      "narration": "Tashqi quloq kasalliklariga oltingugurt tiqini, tashqi eshituv yo'li furunkuli va otomikoz kiradi. Oltingugurt tiqinida quloq bitadi va eshitish pasayadi. Davosi: avval tiqin yumshatiladi, so'ng nog'ora parda butun bo'lsa, iliq eritma bilan yuviladi. Furunkulda chaynash va tragusga bosishda kuchli og'riq bo'ladi, uni siqish mumkin emas. Otomikoz zamburug'li shikastlanish bo'lib, qichish va kulrang-qora pardalar bilan kechadi.",
+      "fx": [],
+      "id": 4
+    },
+    {
+      "layout": "split_metrics",
+      "badge": "05 • O‘RTA QULOQ",
+      "title": "O‘tkir o‘rta otit va mastoidit",
+      "subtitle": "Uch bosqich va asoratlar",
+      "diagram": "tympanic",
+      "metrics": [
+        {
+          "value": "3",
+          "label": "Bosqich: kataral, yiringli, reparativ",
+          "accent": "blue"
+        },
+        {
+          "value": "2–3 hafta",
+          "label": "Reparativ bosqichgacha davomiylik",
+          "accent": "cyan"
+        }
+      ],
+      "cards": [
+        {
+          "num": "Kataral",
+          "accent": "amber",
+          "heading": "Kuchli og‘riq, isitma",
+          "text": "Parda giperemik va bo‘rtgan; kechasi og‘riq kuchayadi."
+        },
+        {
+          "num": "Teshik",
+          "accent": "blue",
+          "heading": "Perforatsiya va yiring",
+          "text": "Yiring chiqqach og‘riq va isitma keskin pasayadi."
+        }
+      ],
+      "narration": "O'tkir o'rta otit uch bosqichda kechadi. Birinchi kataral bosqichda kechasi kuchayuvchi pulsatsion og'riq, isitma va eshitish pasayishi kuzatiladi, parda qizargan va bo'rtgan. Ikkinchi bosqichda parda teshilib, quloqdan yiring oqadi, og'riq va isitma kamayadi. Uchinchi reparativ bosqichda teshik bitadi va eshitish tiklanadi. Quloq orqasida og'riq va shish mastoiditni bildiradi va shoshilinch shifokor ko'rigini talab qiladi.",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 430,
+          "y": 280,
+          "r": 200,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 2.0
+        }
+      ],
+      "mode": "otitis",
+      "caption": "Kataral bosqich: giperemiya",
+      "id": 5
+    },
+    {
+      "layout": "pipeline",
+      "badge": "06 • ESHITISH DARAJALARI",
+      "title": "Eshitish pasayishi darajalari",
+      "subtitle": "Tonal audiometriya natijalari bo‘yicha tasnif",
+      "diagram": "signal_flow",
+      "steps": [
+        {
+          "num": "1",
+          "label": "Me’yor",
+          "sub": "0–25 dB"
+        },
+        {
+          "num": "2",
+          "label": "I daraja",
+          "sub": "26–40 dB"
+        },
+        {
+          "num": "3",
+          "label": "II daraja",
+          "sub": "41–55 dB"
+        },
+        {
+          "num": "4",
+          "label": "III daraja",
+          "sub": "56–70 dB"
+        },
+        {
+          "num": "5",
+          "label": "IV daraja",
+          "sub": "71–90 dB, karlik > 91"
+        }
+      ],
+      "compare": [
+        {
+          "title": "Konduktiv pasayish",
+          "accent": "cyan",
+          "desc": "Tashqi va o‘rta quloq: tiqin, perforatsiya, otit, otoskleroz. Rinne manfiy, Veber kasal quloqqa."
+        },
+        {
+          "title": "Neyrosensor pasayish",
+          "accent": "indigo",
+          "desc": "Chig‘anoq va VIII nerv: shovqin, ototoksik dori, Menyer, presbiakuziya. Veber sog‘lom quloqqa; eshitish apparati va koxlear implant."
+        }
+      ],
+      "narration": "Eshitish pasayishi darajasi tonal audiometriyada aniqlanadi. Me'yorda chegara yigirma besh desibelgacha. Birinchi darajada yigirma olti dan qirq desibelgacha, ikkinchi darajada qirq bir dan ellik besh desibelgacha, uchinchi darajada ellik olti dan yetmish desibelgacha, to'rtinchi darajada yetmish bir dan to'qson desibelgacha, to'qson bir desibeldan yuqorisi karlik hisoblanadi. Konduktiv pasayishda tovush o'tkazish buziladi, neyrosensorda tovushni qabul qilish. Og'ir hollarda eshitish apparati yoki koxlear implant qo'llanadi.",
+      "id": 6
+    },
+    {
+      "layout": "clinical",
+      "badge": "07 • HAMSHIRALIK AMALIYOTI",
+      "title": "Hamshira uchun muhim qoidalar",
+      "subtitle": "Quloq kasalliklarida xavfsiz muolaja",
+      "diagram": "clinical_cards",
+      "alerts": [
+        {
+          "icon": "alert",
+          "accent": "rose",
+          "tag": "OGOHLANTIRISH",
+          "heading": "Quloqdan qon yoki likvor",
+          "text": "Bosh jarohatidan keyin quloqdan qon yoki tiniq suyuqlik oqsa, yuvish va tomchi QAT’IYAN taqiqlanadi; steril salfetka va shifokor.",
+          "foot": "Bosh suyagi asosi sinishi mumkin"
+        },
+        {
+          "icon": "shield",
+          "accent": "amber",
+          "tag": "PERFORATSIYA",
+          "heading": "Teshilgan pardada yuvish mumkin emas",
+          "text": "Nog‘ora parda teshigi bo‘lsa, quloqni yuvmang va spirtli tomchi tomizmang.",
+          "foot": "Infeksiya o‘rta quloqqa o‘tadi"
+        },
+        {
+          "icon": "alert",
+          "accent": "cyan",
+          "tag": "ASORAT",
+          "heading": "Otitda bosh og‘rig‘i va qusish",
+          "text": "Kuchli bosh og‘rig‘i, qusish, ensa qattiqligi yoki yuz asimmetriyasi — meningit va yuz nervi parezi belgisi.",
+          "foot": "Darhol shifokor"
+        }
+      ],
+      "narration": "Hamshira uchun uchta muhim qoida. Birinchi, bosh jarohatidan keyin quloqdan qon yoki tiniq suyuqlik oqsa, quloqni yuvish va tomchi tomizish qat'iyan taqiqlanadi, steril salfetka qo'yib shifokorni chaqiring. Ikkinchi, nog'ora pardada teshik bo'lsa, quloqni yuvmang. Uchinchi, otit fonida kuchli bosh og'rig'i, qusish yoki yuz asimmetriyasi paydo bo'lsa, bu og'ir asorat belgisi, darhol shifokorga murojaat qiling.",
+      "id": 7
+    },
+    {
+      "layout": "outro",
+      "badge": "08 • XULOSA VA TOPSHIRIQ",
+      "title": "Dars xulosasi va mustaqil ta’lim",
+      "subtitle": "Bilimlarni mustahkamlash uchun asosiy tayanch nuqtalar",
+      "diagram": "outro_rings",
+      "summary": [
+        "Rinne va Veber konduktiv va neyrosensor pasayishni ajratadi",
+        "O‘tkir o‘rta otit 3 bosqichda kechadi; mastoidit shoshilinch holat",
+        "Eshitish darajasi audiometriyada: 25 dB gacha me’yor, 91 dB dan yuqori karlik"
+      ],
+      "homework": {
+        "label": "MUSTAQIL TA’LIM TOPSHIRIG‘I (1 SOAT)",
+        "topic": "Eshitish o‘tkirligini kamertonlar va audiometriya yordamida aniqlash usullari",
+        "eval": "Baholash: test savollari, muammoli vaziyatli masalalar yechish."
+      },
+      "narration": "Xulosa. Rinne va Veber sinamalari konduktiv va neyrosensor eshitish pasayishini ajratadi. O'tkir o'rta otit uch bosqichda kechadi, quloq orqasidagi shish esa mastoidit belgisi bo'lib, shoshilinch yordam talab qiladi. Eshitish chegarasi yigirma besh desibelgacha me'yor, to'qson bir desibeldan yuqori karlik hisoblanadi. Mustaqil ta'lim: eshitish o'tkirligini kamertonlar va audiometriya yordamida aniqlash usullarini o'rganing.",
+      "id": 8
+    }
+  ]
+}

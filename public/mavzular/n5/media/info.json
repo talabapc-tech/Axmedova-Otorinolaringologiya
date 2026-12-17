@@ -1,0 +1,38 @@
+{
+ "slug": "n5",
+ "duration": 263.138,
+ "chapters": [
+  {
+   "time": 0,
+   "label": "O‘tkir va surunkali rinitlar"
+  },
+  {
+   "time": 22,
+   "label": "Rinit tasnifi"
+  },
+  {
+   "time": 54,
+   "label": "O‘tkir rinitning uch bosqichi"
+  },
+  {
+   "time": 89,
+   "label": "Surunkali kataral, gipertrofik va atrofik rinit"
+  },
+  {
+   "time": 127,
+   "label": "Allergik va vazomotor rinit"
+  },
+  {
+   "time": 163,
+   "label": "Rinitni davolash bosqichlari"
+  },
+  {
+   "time": 197,
+   "label": "Hamshira uchun muhim qoidalar"
+  },
+  {
+   "time": 230,
+   "label": "Dars xulosasi va mustaqil ta’lim"
+  }
+ ]
+}

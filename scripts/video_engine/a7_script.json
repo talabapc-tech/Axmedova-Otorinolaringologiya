@@ -1,0 +1,412 @@
+{
+  "module": "Otorinolaringologiya",
+  "spec": "50910302 • Hamshiralik ishi",
+  "teacher": "Axmedova Roxila",
+  "org": "Shahrisabz Abu Ali ibn Sino nomidagi jamoat salomatligi texnikumi",
+  "voice": "uz-UZ-MadinaNeural",
+  "rate": "-4%",
+  "slug": "a7",
+  "code": "A-7",
+  "type": "Amaliy",
+  "hours": "2 soat",
+  "title": "Hiqildoq stenozi, yot jism va traxeostoma",
+  "subtitle": "Stenoz bosqichlari, Geymlix usuli, traxeostoma parvarishi",
+  "slides": [
+    {
+      "layout": "hero",
+      "badge": "A-7 • AMALIY MASHG‘ULOT • 4 SOAT",
+      "title": "Hiqildoq stenozi va traxeostoma",
+      "subtitle": "Shoshilinch yordam: stenoz bosqichlari, yot jism va traxeostoma parvarishi",
+      "diagram": "larynx_hero",
+      "pills": [
+        "Stenoz",
+        "Geymlix",
+        "Traxeostoma",
+        "OSCE"
+      ],
+      "narration": "Assalomu alaykum! Bugungi yakuniy amaliy mashg'ulot hiqildoqni tekshirish, hiqildoq shikastlari, o'tkir stenozda shoshilinch yordam, nafas yo'llariga yot jism tushganda Geymlix usuli va traxeostoma parvarishiga bag'ishlanadi. Bu ko'nikmalar bemor hayotini saqlab qolishi mumkin.",
+      "fx": [
+        {
+          "type": "pulse",
+          "x": 320,
+          "y": 310,
+          "r": 118,
+          "grow": 170,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 0.45
+        }
+      ],
+      "tags": [
+        "Shoshilinch yordam",
+        "Yakuniy nazorat"
+      ],
+      "id": 1
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "02 • STENOZ BOSQICHLARI",
+      "title": "Hiqildoq stenozining 4 bosqichi",
+      "subtitle": "Kompensatsiyadan asfiksiyagacha",
+      "diagram": "airway",
+      "cards": [
+        {
+          "num": "I–II",
+          "accent": "amber",
+          "heading": "Kompensatsiya, subkompensatsiya",
+          "text": "Zo‘riqishda, so‘ng tinch holatda stridor; yordamchi mushaklar ishtirok etadi."
+        },
+        {
+          "num": "III",
+          "accent": "rose",
+          "heading": "Dekompensatsiya",
+          "text": "Sianoz, bezovtalik yoki apatiya, ter bosadi, nabz tez."
+        },
+        {
+          "num": "IV",
+          "accent": "rose",
+          "heading": "Asfiksiya",
+          "text": "Nafas to‘xtab-to‘xtab, ong yo‘qoladi — shoshilinch traxeostomiya."
+        }
+      ],
+      "narration": "O'tkir hiqildoq stenozi to'rt bosqichda kechadi. Birinchi bosqich kompensatsiya: zo'riqishda shovqinli inspirator nafas, tinch holatda hansirash yo'q. Ikkinchi, subkompensatsiya: tinch holatda ham stridor, yordamchi mushaklar ishtirok etadi, teri oqaradi. Uchinchi, dekompensatsiya: sianoz, bezovtalik yoki apatiya, ter bosadi, nabz tez. To'rtinchi, asfiksiya: nafas to'xtab to'xtab, ong yo'qoladi. Uchinchi to'rtinchi bosqichda shoshilinch intubatsiya yoki traxeostomiya kerak.",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 130,
+          "y": 230,
+          "r": 90,
+          "color": [
+            94,
+            234,
+            212
+          ],
+          "speed": 2.5
+        },
+        {
+          "type": "glow",
+          "x": 330,
+          "y": 230,
+          "r": 90,
+          "color": [
+            253,
+            230,
+            138
+          ],
+          "speed": 3.0
+        },
+        {
+          "type": "glow",
+          "x": 530,
+          "y": 230,
+          "r": 90,
+          "color": [
+            253,
+            186,
+            116
+          ],
+          "speed": 3.5
+        },
+        {
+          "type": "glow",
+          "x": 730,
+          "y": 230,
+          "r": 90,
+          "color": [
+            251,
+            113,
+            133
+          ],
+          "speed": 4.0
+        }
+      ],
+      "id": 2
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "03 • BOLALARDA STENOZ",
+      "title": "Soxta krup va epiglottit",
+      "subtitle": "Bolalarda nafas yo‘li shoshilinch holatlari",
+      "diagram": "larynx",
+      "cards": [
+        {
+          "num": "Krup",
+          "accent": "amber",
+          "heading": "Akillagan yo‘tal",
+          "text": "Bo‘g‘iq ovoz, inspirator stridor; tinchlantirish, nam kislorod, steroid."
+        },
+        {
+          "num": "Epiglottit",
+          "accent": "rose",
+          "heading": "Yutolmaslik, so‘lak oqishi",
+          "text": "Qo‘zg‘atmang, tomoqqa qaramang, yotqizmang."
+        },
+        {
+          "num": "Bola",
+          "accent": "cyan",
+          "heading": "Tik holatda ushlang",
+          "text": "Ota-ona bag‘rida; yig‘lash stenozni kuchaytiradi."
+        }
+      ],
+      "narration": "Bolalarda soxta krup virusli infeksiya fonida kechasi to'satdan boshlanadi: akillagan yo'tal, bo'g'iq ovoz va inspirator stridor. Bolani tinchlantirish, tik holatda ushlash, nam kislorod va shifokor buyrug'i bilan glyukokortikoid beriladi. Epiglottitda yuqori harorat, yutolmaslik, so'lak oqishi va bolaning oldinga egilgan holati kuzatiladi. Bunda bolani qo'zg'atmaslik, tomoqqa shpatel bilan qaramaslik va yotqizmaslik kerak, chunki asfiksiya rivojlanishi mumkin.",
+      "fx": [
+        {
+          "type": "flow",
+          "pts": [
+            [
+              430,
+              100
+            ],
+            [
+              430,
+              300
+            ],
+            [
+              430,
+              530
+            ]
+          ],
+          "n": 5,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 0.3
+        },
+        {
+          "type": "glow",
+          "x": 700,
+          "y": 250,
+          "r": 90,
+          "color": [
+            165,
+            243,
+            252
+          ]
+        }
+      ],
+      "id": 3
+    },
+    {
+      "layout": "pipeline",
+      "badge": "04 • GEYMLIX USULI",
+      "title": "Nafas yo‘li yot jism bilan bekilganda",
+      "subtitle": "Kattalar va 1 yoshdan katta bolalar",
+      "diagram": "signal_flow",
+      "steps": [
+        {
+          "num": "1",
+          "label": "Aniqlash",
+          "sub": "Gapira olmaydi, yo‘talmaydi"
+        },
+        {
+          "num": "2",
+          "label": "Tez yordam",
+          "sub": "Chaqiring"
+        },
+        {
+          "num": "3",
+          "label": "Orqadan",
+          "sub": "Belidan o‘rang"
+        },
+        {
+          "num": "4",
+          "label": "Mushtlab bosish",
+          "sub": "Kindik va to‘sh o‘rtasi"
+        },
+        {
+          "num": "5",
+          "label": "Takrorlash",
+          "sub": "Chiqquncha yoki hushsiz"
+        }
+      ],
+      "compare": [
+        {
+          "title": "Chaqaloqlarda",
+          "accent": "cyan",
+          "desc": "5 urish kurak oralig‘iga va 5 ko‘krak bosimi almashtiriladi; qorin bosilmaydi."
+        },
+        {
+          "title": "Hushsiz bemor",
+          "accent": "indigo",
+          "desc": "Yerga yotqizing, tez yordam, yurak-o‘pka reanimatsiyasi: ko‘krak bosimi, har safar og‘izni tekshiring."
+        }
+      ],
+      "narration": "Nafas yo'llari yot jism bilan to'liq bekilganda bemor gapira olmaydi, yo'talmaydi, qo'llari bilan bo'ynini ushlaydi, lablari ko'karadi. Geymlix usuli: tez yordamni chaqiring, bemor orqasidan o'rab, mushtlangan qo'lni kindik va ko'krak suyagi o'rtasiga qo'ying va tez, kuchli, yuqoriga yo'nalgan harakat bilan bosing. Yot jism chiqquncha yoki bemor hushini yo'qotguncha takrorlang. Chaqaloqlarda qorin bosilmaydi, besh marta kurak oralig'iga urish va besh marta ko'krak bosimi almashtiriladi.",
+      "id": 4
+    },
+    {
+      "layout": "pipeline",
+      "badge": "05 • TRAXEOSTOMA PARVARISHI",
+      "title": "Traxeostomali bemor parvarishi",
+      "subtitle": "Nafas yo‘lini ochiq va toza saqlash",
+      "diagram": "signal_flow",
+      "steps": [
+        {
+          "num": "1",
+          "label": "Ichki kanula",
+          "sub": "Har 4–6 soatda tozalash"
+        },
+        {
+          "num": "2",
+          "label": "Aspiratsiya",
+          "sub": "10–15 soniya, steril kateter"
+        },
+        {
+          "num": "3",
+          "label": "Stoma terisi",
+          "sub": "Tozalash, steril salfetka"
+        },
+        {
+          "num": "4",
+          "label": "Namlash",
+          "sub": "Nam va isitilgan havo"
+        },
+        {
+          "num": "5",
+          "label": "Tasma",
+          "sub": "1–2 barmoq sig‘adi"
+        }
+      ],
+      "compare": [
+        {
+          "title": "Shoshilinch to‘plam",
+          "accent": "cyan",
+          "desc": "Zaxira kanula, kengaytirgich, aspirator, kislorod va Ambu qop doim yotoq yonida."
+        },
+        {
+          "title": "Kanula tiqilsa",
+          "accent": "indigo",
+          "desc": "Ichki kanulani darhol chiqarib tozalang yoki almashtiring, aspiratsiya qiling, kislorod bering, shifokorni chaqiring."
+        }
+      ],
+      "narration": "Traxeostomali bemorni parvarishlashda nafas yo'lini ochiq va toza saqlash asosiy maqsad. Ichki kanula har to'rt olti soatda yoki zarurat bo'lsa tez tez olinib tozalanadi. Aspiratsiya steril kateter bilan o'n besh soniyadan oshmasdan bajariladi, oldin kislorod beriladi. Stoma atrofi terisi tozalanib, steril salfetka almashtiriladi, havo namlanadi, tasma bir ikki barmoq sig'adigan darajada bog'lanadi. Yotoq yonida doim zaxira kanula, aspirator, kislorod va Ambu qop bo'lishi kerak.",
+      "id": 5
+    },
+    {
+      "layout": "split_diagram",
+      "badge": "06 • SHOSHILINCH HOLATLAR",
+      "title": "Traxeostoma shoshilinch holatlari",
+      "subtitle": "Tezkor harakat algoritmi",
+      "diagram": "concept_map",
+      "cards": [
+        {
+          "num": "Tiqilish",
+          "accent": "rose",
+          "heading": "Sekret tiqini",
+          "text": "Ichki kanulani chiqarib tozalash, aspiratsiya, kislorod."
+        },
+        {
+          "num": "Tushish",
+          "accent": "amber",
+          "heading": "Kanula tushib ketdi",
+          "text": "Stomani ochiq saqlang, zaxira kanulani tayyorlang, shifokor."
+        },
+        {
+          "num": "Qon",
+          "accent": "cyan",
+          "heading": "Qon ketish, emfizema",
+          "text": "Teri ostida havo yoki qon ketishida shifokorni chaqiring."
+        }
+      ],
+      "narration": "Traxeostomali bemorda shoshilinch holatlar tez harakatni talab qiladi. Kanula sekret tiqini bilan tiqilsa, ichki kanulani darhol chiqarib tozalang yoki yangisi bilan almashtiring, aspiratsiya qiling va kislorod bering. Kanula tushib ketsa, bemorni tinchlantiring, stomani ochiq saqlang, zaxira kanulani tayyorlang va shifokorni chaqiring. Qon ketishi yoki teri ostida havo paydo bo'lsa ham shifokorni chaqirish kerak.",
+      "fx": [
+        {
+          "type": "pulse",
+          "x": 430,
+          "y": 280,
+          "r": 86,
+          "grow": 60,
+          "color": [
+            103,
+            232,
+            249
+          ],
+          "speed": 0.5
+        }
+      ],
+      "center": "Traxeostoma",
+      "nodes": [
+        {
+          "label": "Tiqilish",
+          "sub": "ichki kanula"
+        },
+        {
+          "label": "Tushib ketish",
+          "sub": "zaxira kanula"
+        },
+        {
+          "label": "Qon ketish",
+          "sub": "shifokor"
+        },
+        {
+          "label": "Emfizema",
+          "sub": "teri ostida havo"
+        },
+        {
+          "label": "Infeksiya",
+          "sub": "stoma terisi"
+        }
+      ],
+      "id": 6
+    },
+    {
+      "layout": "clinical",
+      "badge": "07 • HAMSHIRALIK AMALIYOTI",
+      "title": "Hamshira uchun muhim qoidalar",
+      "subtitle": "Hayot saqlovchi harakatlar",
+      "diagram": "clinical_cards",
+      "alerts": [
+        {
+          "icon": "airway",
+          "accent": "rose",
+          "tag": "HAYOTIY SHOSHILINCH",
+          "heading": "Inspirator hansirash — signal!",
+          "text": "Shovqinli stridor, bo‘yin chuqurchasi tortilishi va sianoz stenoz belgisi: kislorod, shifokor, traxeostomiya to‘plami.",
+          "foot": "Bolani qo‘zg‘atmang"
+        },
+        {
+          "icon": "check",
+          "accent": "amber",
+          "tag": "ASPIRATSIYA",
+          "heading": "10–15 soniya qoidasi",
+          "text": "Steril bir martalik kateter, oldin kislorod; takrorlashdan oldin bemor nafas olsin.",
+          "foot": "Gipoksiya belgisida to‘xtating"
+        },
+        {
+          "icon": "hand",
+          "accent": "cyan",
+          "tag": "GEYMLIX",
+          "heading": "Chaqaloqda qorin bosilmaydi",
+          "text": "5 urish va 5 ko‘krak bosimi almashtiriladi; hushsiz bo‘lsa reanimatsiya.",
+          "foot": "Tez yordamni chaqiring"
+        }
+      ],
+      "narration": "Hiqildoq stenozi va yot jismda uchta hayotiy qoida. Birinchi, shovqinli inspirator nafas, bo'yin chuqurchalarining tortilishi va ko'karish stenoz belgisi, darhol kislorod bering va shifokorni chaqiring. Ikkinchi, traxeostomada aspiratsiya o'n besh soniyadan oshmasin, steril kateter ishlating. Uchinchi, chaqaloqda qorin bosilmaydi, besh urish va besh ko'krak bosimi almashtiriladi, hushsiz bo'lsa reanimatsiya boshlanadi.",
+      "id": 7
+    },
+    {
+      "layout": "outro",
+      "badge": "08 • XULOSA VA TOPSHIRIQ",
+      "title": "Dars xulosasi va mustaqil ta’lim",
+      "subtitle": "Bilimlarni mustahkamlash uchun asosiy tayanch nuqtalar",
+      "diagram": "outro_rings",
+      "summary": [
+        "Stenoz 4 bosqich: kompensatsiya, subkompensatsiya, dekompensatsiya, asfiksiya",
+        "Geymlix: orqadan, kindik va to‘sh o‘rtasiga, yuqoriga bosim; chaqaloqda urish + ko‘krak bosimi",
+        "Traxeostoma: ichki kanula 4–6 soatda, aspiratsiya 10–15 soniya, zaxira kanula yonida"
+      ],
+      "homework": {
+        "label": "MUSTAQIL TA’LIM TOPSHIRIG‘I (1 SOAT)",
+        "topic": "Hiqildoq stenozida shoshilinch yordam ko‘rsatish va traxeostomani parvarishlash",
+        "eval": "Baholash: yakuniy amaliy ko‘nikmalar nazorati (OSCE), vaziyatli masalalar."
+      },
+      "narration": "Xulosa. Hiqildoq stenozi to'rt bosqichda kechadi, uchinchi to'rtinchi bosqichda shoshilinch traxeostomiya yoki intubatsiya kerak. Geymlix usuli nafas yo'li yot jism bilan bekilganda hayot saqlaydi, chaqaloqlarda esa urish va ko'krak bosimi qo'llanadi. Traxeostomada ichki kanula muntazam tozalanadi, aspiratsiya o'n besh soniyadan oshmaydi. Mustaqil ta'lim: stenozda shoshilinch yordam va traxeostoma parvarishi chek-listini tayyorlang.",
+      "id": 8
+    }
+  ]
+}
