@@ -1,11 +1,12 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { Fragment, useState } from "react";
 import Link from "next/link";
 import { TOPICS } from "@/lib/data";
 import { useApp } from "@/components/AppContext";
 import { VideoCard } from "@/components/VideoCard";
 import { QuizWidget } from "@/components/QuizWidget";
+import { MaterialsTab } from "@/components/MaterialsTab";
 
 function CaseCard({ cs, t }: { cs: import("@/lib/data").CaseBlock; t: (s: string) => string }) {
   const [open, setOpen] = useState(false);
@@ -37,7 +38,7 @@ export function TopicClient({ slug }: { slug: string }) {
   const next = idx < TOPICS.length - 1 ? TOPICS[idx + 1] : null;
   const isDone = done.includes(topic.slug);
 
-  const [tab, setTab] = useState<"video" | "lecture" | "practice" | "quiz">(
+  const [tab, setTab] = useState<"video" | "lecture" | "materials" | "practice" | "quiz">(
     topic.hasVideo ? "video" : "lecture"
   );
 
@@ -73,6 +74,9 @@ export function TopicClient({ slug }: { slug: string }) {
         <button type="button" className={`seg-btn ${tab === "lecture" ? "active" : ""}`} onClick={() => setTab("lecture")}>
           📖 {t("Ma’ruza")}
         </button>
+        <button type="button" className={`seg-btn ${tab === "materials" ? "active" : ""}`} onClick={() => setTab("materials")}>
+          🧩 {t("Materiallar")}
+        </button>
         <button type="button" className={`seg-btn ${tab === "practice" ? "active" : ""}`} onClick={() => setTab("practice")}>
           🩺 {t("Klinika & Mustaqil ish")}
         </button>
@@ -100,7 +104,13 @@ export function TopicClient({ slug }: { slug: string }) {
           </div>
 
           {topic.sections.map((sec, i) => (
-            <article key={i} className="lg-card" style={{ padding: 24, display: "flex", flexDirection: "column", gap: 12 }}>
+            <Fragment key={i}>
+            {sec.plan !== undefined && sec.plan !== topic.sections[i - 1]?.plan && (
+              <h2 style={{ fontSize: 22, color: "var(--accent)", marginTop: i === 0 ? 0 : 12 }}>
+                {sec.plan + 1}-savol. {t(topic.plan[sec.plan])}
+              </h2>
+            )}
+            <article className="lg-card" style={{ padding: 24, display: "flex", flexDirection: "column", gap: 12 }}>
               <h2 style={{ fontSize: 21 }}>{t(sec.heading)}</h2>
               {sec.paragraphs.map((p, j) => (
                 <p key={j} style={{ color: "var(--ink-soft)", fontSize: 16 }}>{t(p)}</p>
@@ -111,6 +121,7 @@ export function TopicClient({ slug }: { slug: string }) {
                 </ul>
               )}
             </article>
+            </Fragment>
           ))}
 
           {topic.tables?.map((tb, i) => (
@@ -140,6 +151,8 @@ export function TopicClient({ slug }: { slug: string }) {
           ))}
         </div>
       )}
+
+      {tab === "materials" && <MaterialsTab slug={topic.slug} />}
 
       {tab === "practice" && (
         <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>

@@ -15,6 +15,18 @@ export interface LectureSection {
   heading: string;
   paragraphs: string[];
   bullets?: string[];
+  /** Mavzu rejasidagi punkt tartibi (0 dan). ext orqali to‘ldiriladi */
+  plan?: number;
+}
+
+/** Rejani jamlash va matnni kengaytirish: asl bo‘limlarni reja punktlariga biriktiradi va qo‘shimcha bo‘limlar qo‘shadi */
+export interface TopicExt {
+  /** Yangi (jamlangan) reja punktlari */
+  plan: string[];
+  /** Asl bo‘limlarning (tartib bo‘yicha) reja punktiga mosligi, 0 dan */
+  planOf: number[];
+  /** Qo‘shimcha bo‘limlar; har birida `plan` ko‘rsatiladi */
+  extra: LectureSection[];
 }
 
 export interface TableBlock {
